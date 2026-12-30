@@ -2,7 +2,7 @@ vector_index:
   campaign: turtle-island-ca-prairies-metis-master-litigation
   file_range: 0001-0050
   total_vectors: 50
-  last_updated: '2026-12-30T05:47:08Z'
+  last_updated: '2026-12-30T06:07:53Z'
   status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
   vectors:
   - vector_id: MET-VEC-0001

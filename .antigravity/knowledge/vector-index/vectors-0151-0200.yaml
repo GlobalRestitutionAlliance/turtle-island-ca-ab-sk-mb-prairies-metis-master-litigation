@@ -2,7 +2,7 @@ vector_index:
   campaign: turtle-island-ca-prairies-metis-master-litigation
   file_range: 0151-0200
   total_vectors: 50
-  last_updated: '2026-12-30T05:47:08Z'
+  last_updated: '2026-12-30T06:07:53Z'
   status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
   vectors:
   - vector_id: MET-VEC-0151
@@ -1390,7 +1390,7 @@ vector_index:
     year_end: 2011
     era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
     category: Alberta Metis Settlements & Provincial Regimes
-    description: In Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37, [2011] 3 S.C.R. 370,
+    description: In Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37, [2011] 2 S.C.R. 670,
       the SCC upheld provisions of Alberta's Metis Settlements Act barring dual membership as both a Metis Settlement member
       and an Indian Act status Indian — holding under Charter s. 15(2) that the distinction constituted an ameliorative program
       preserving distinct Metis identity and culture.
@@ -1424,7 +1424,7 @@ vector_index:
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 296de84ab3d9f459561ae003564aca6e4bdbb3208b4cdd6664fb1b55a59f520b
+    record_sha256: 8edeb91fe89db0ab6704a0491650e837432f9c4d01542d735d0b4ba80ddf0140
   - vector_id: MET-VEC-0183
     vector_name: 2007-09-13 UNDRIP Adoption (A/RES/61/295) & Canada's Initial 'NO' Vote
     historical_date: '2007-09-13'

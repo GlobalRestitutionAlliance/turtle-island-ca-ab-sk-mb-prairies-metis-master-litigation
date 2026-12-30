@@ -1417,7 +1417,7 @@ VECTORS_PART2 = [
         "2011-07-21 Alberta v. Cunningham (2011 SCC 37) — Metis Settlements Membership Boundaries",
         "2011-07-21", 2011, 2011, E12,
         "Alberta Metis Settlements & Provincial Regimes",
-        "In Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37, [2011] 3 S.C.R. 370, the SCC upheld provisions of Alberta's Metis Settlements Act barring dual membership as both a Metis Settlement member and an Indian Act status Indian — holding under Charter s. 15(2) that the distinction constituted an ameliorative program preserving distinct Metis identity and culture.",
+        "In Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37, [2011] 2 S.C.R. 670, the SCC upheld provisions of Alberta's Metis Settlements Act barring dual membership as both a Metis Settlement member and an Indian Act status Indian — holding under Charter s. 15(2) that the distinction constituted an ameliorative program preserving distinct Metis identity and culture.",
         ["Supreme Court of Canada", "Peavine Metis Settlement", "Cunningham Claimants", "Government of Alberta"],
         "Protected Settlement land-base governance from boundary dilution while highlighting painful statutory Indian-vs-Metis bifurcation.",
         "Safeguard distinct Metis collective land governance under s. 15(2) Charter deference.",
