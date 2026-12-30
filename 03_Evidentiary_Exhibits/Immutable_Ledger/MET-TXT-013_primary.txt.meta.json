@@ -1,0 +1,13 @@
+{
+  "source_id": "MET-TXT-013",
+  "title": "1670 HBC Royal Charter & Supplemental Charters (Gutenberg #40509)",
+  "requested_url": "https://www.gutenberg.org/cache/epub/40509/pg40509.txt",
+  "final_url": "https://www.gutenberg.org/cache/epub/40509/pg40509.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 80945,
+  "sha256": "9e91158f419944c495837e44fbaefee1387c2f736369af9292b64a732e7b12bf",
+  "captured_at": "2026-12-30T06:05:17Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-013_primary.txt"
+}

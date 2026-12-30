@@ -1,0 +1,12 @@
+{
+  "source_id": "MET-GAP-025",
+  "title": "IA Search: Dominion Lands Act & Scrip & St. Paul",
+  "requested_url": "https://archive.org/advancedsearch.php?q=%28%22Dominion+Lands+Act%22+1872+OR+%22Half-Breed+Scrip%22+OR+%22St.+Paul+des+Metis%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=25&output=json",
+  "final_url": "https://archive.org/advancedsearch.php?q=%28%22Dominion+Lands+Act%22+1872+OR+%22Half-Breed+Scrip%22+OR+%22St.+Paul+des+Metis%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=25&output=json",
+  "http_status": 200,
+  "bytes": 4207,
+  "sha256": "f355c1c647fbd89eb5031ca925c183f930bd4ee0848b2eb614580a9246efb0b4",
+  "captured_at": "2026-12-30T06:05:07Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-GAP-025_open.json"
+}

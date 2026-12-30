@@ -1,0 +1,12 @@
+{
+  "source_id": "MET-GAP-020",
+  "title": "ICESCR Full Text (Univ. of Minnesota Human Rights Library)",
+  "requested_url": "https://hrlibrary.umn.edu/instree/b2esc.htm",
+  "final_url": "https://hrlibrary.umn.edu/instree/b2esc.htm",
+  "http_status": 200,
+  "bytes": 29072,
+  "sha256": "411a2b19609784c9e463cf45bd50dff30b4e4e916c3c40405703e1ec8d857f28",
+  "captured_at": "2026-12-30T06:05:05Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-GAP-020_open.html"
+}

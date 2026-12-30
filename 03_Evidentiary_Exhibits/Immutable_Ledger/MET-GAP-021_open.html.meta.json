@@ -1,0 +1,12 @@
+{
+  "source_id": "MET-GAP-021",
+  "title": "Royal Proclamation 1763 (Yale Avalon Project)",
+  "requested_url": "https://avalon.law.yale.edu/18th_century/proc1763.asp",
+  "final_url": "https://avalon.law.yale.edu/18th_century/proc1763.asp",
+  "http_status": 200,
+  "bytes": 16519,
+  "sha256": "2e317d22c199c4e7f5a376acd42d1f6f3515ca1d46b032e0cf52691153945edc",
+  "captured_at": "2026-12-30T06:05:06Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-GAP-021_open.html"
+}

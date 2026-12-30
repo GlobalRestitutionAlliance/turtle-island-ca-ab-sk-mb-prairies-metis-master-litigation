@@ -3,14 +3,17 @@
 **Updated:** 2026-12-30  
 **Doctrine:** Missing records, bot-blocked downloads (`CAPTURE_FAILED`), and unquantified damage figures are logged transparently here — NEVER papered over with invented citations or amounts.
 
-## 1. Status After Phase F-2 / F-3 / F-4 Alternate Open-Archive Harvesting (67 Artifacts, 22.03 MB)
-Substantially resolved via legitimate open mirrors (full logs in `ALTERNATE_INTAKE_LOG.md`, `HISTORICAL_TEXTS_INTAKE_LOG.md`, `GAP_FILL_INTAKE_LOG.md`, and `Captured_Primary_Evidence_Digest.md`):
-- **Resolved (full enacted texts captured!):** Bill C-39 Royal Assent (`S.C. 2026, c. 36`, `MET-ALT-002`, 1.63 MB), Bill C-5 (`MET-ALT-003`), Bill C-21 (`MET-ALT-004`), Bill C-53 (`MET-ALT-005`), Bill C-15/UNDRIP Act (`MET-ALT-006`), Bill C-38 (`MET-ALT-007`), Bill C-69 (`MET-ALT-008`), UK Imperial Acts 1803/1821/1867/1868/1871/1930/1982 (`MET-ALT-009`–`015`), *Manitoba Act 1870* (`MET-GAP-011`), *Rupert's Land Order 1870* (`MET-GAP-006`), *Royal Proclamation 1763* (`MET-GAP-009`), *Constitution Act 1982* (`MET-GAP-012`), *American Declaration 1948* (`MET-GAP-002`), *ICESCR* (`MET-ALT-025`), and **12 full-text Internet Archive primary OCR books/trials/returns** (`MET-TXT-001`–`012`)!
-- **Still Open / Bot-Gated (awaiting browser verification or custodian access):**
-  - `decisions.scc-csc.ca` (`MET-SRC-013`–`023`): **DataDome human-verification active** (browser tab opened on *R. v. Powley* awaiting user verification).
-  - `laws-lois.justice.gc.ca` (`MET-SRC-005`–`012`): consolidated Justice Laws HTMLs (superseded in large part by `parl.ca/DocumentViewer` + `legislation.gov.uk` + `primarydocuments.ca` captures above).
-  - `bac-lac.gc.ca` (`MET-SRC-025`): genuine connection reset (`RemoteDisconnected`) — acquire LAC RG 15 registers when portal accessible or via physical/research request.
-  - `un.org` (`MET-SRC-035`, UNDRIP PDF), full `ICCPR` text (`MET-GAP-004` captured only a 831 B Wikisource header stub!), `ICERD`, and **1670 HBC Royal Charter** full text (note: secondary/archived copies indexed in `MET-TXT-006` Martin 1898!).
+## 1. Status After Phase F-2 / F-3 / F-4 Final Gap-Fill (78 Clean Artifacts, 22.67 MB)
+Every major foundational statute, royal charter, and international human-rights treaty is now **locally captured and SHA-256 hashed** (`PUBLIC_CAPTURE_UNAUTHENTICATED`):
+- **Federal/Imperial Statutes:** Bill C-39 Royal Assent (`S.C. 2026, c. 36`, 1.63 MB), Bills C-5, C-21, C-53, C-15 (`UNDRIP Act`), C-38 (2012), C-69 (`IAA`), UK Imperial Acts 1803/1821/1867/1868/1871/1930/1982, *Manitoba Act 1870*, *Rupert's Land Order 1870*, *Royal Proclamation 1763* (×3), *Constitution Act 1982*.
+- **1670 HBC Royal Charter (3× Corroborated):** Project Gutenberg `#40509` (`MET-TXT-013`), Internet Archive 1865 print OCR (`MET-TXT-014`), Wikisource (`MET-GAP-027`).
+- **International Human Rights Treaties (ALL CAPTURED):** **Official UNDRIP `A/RES/61/295` PDF** (`MET-GAP-028`, `%PDF-1.4` verified!), **ICCPR** (`MET-GAP-018`, UMN), **ICERD** (`MET-GAP-019`, UMN), **ICESCR** (`MET-GAP-020` UMN + `MET-ALT-025`), **American Declaration 1948** (`MET-GAP-002`).
+- **Primary Books, Trials & Speeches (15 Full Texts):** *Queen v. Riel* (1886), Edward Blake *Ministers on Trial* (1886, `MET-TXT-015`), Morris *Treaties* (1880), *Suppression of Rebellion* (1886), 1819 UK *Red River Papers*, Ross (1856), Martin (1898/1916), Oliver (1914), PAC (1910), Ann Adams (1894), Lt.-Col. Jackson (1887), US Scrip (1874).
+- **Still Open / Genuine Blocks Only:**
+  - `decisions.scc-csc.ca` (`MET-SRC-013`–`023`): **DataDome human-verification active** (browser tab open on *R. v. Powley* awaiting user verification).
+  - `bac-lac.gc.ca` (`MET-SRC-025`): genuine `RemoteDisconnected` connection issue — acquire `RG 15` scrip microfilms when reachable or via research request.
+  - `S.C. 1921, c. 25` original scanned statute text + *R. v. Secord* (1921) preliminary-inquiry transcript + House `CC39` / Senate witness briefs (pending direct archival/library pull).
+  - *Note:* 4 stray/stub probes (`MET-GAP-004`, `029`, `031`, `032`) were relocated out of `Immutable_Ledger/` to `X:\scratch\` with full manifests.
 
 ## 2. High-Priority Uncaptured Primary Records
 - Official *Statutes of Canada 2026, c. 36* (Bill C-39) Royal Assent PDF (once published in Canada Gazette Part III / Justice Laws).

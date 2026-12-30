@@ -94,8 +94,8 @@
 - **`MET-TXT-012`** (`MET-TXT-012_lordselkirkswork00martrich_ocr.txt`, 680,032 B, SHA-256 `02464421a0a1e6e7…`): `Selkirk`=1660, `Hudson's Bay`=0, `Seven Oaks`=0, `Coltman`=63
 
 ## IV. Total `Immutable_Ledger/` Capture Footprint
-- **Total raw primary/alternate artifacts captured:** **67** files
-- **Total raw bytes preserved (verbatim SHA-256):** **23,095,467 bytes (22.03 MB)**
+- **Total raw primary/alternate artifacts captured:** **78** files
+- **Total raw bytes preserved (verbatim SHA-256):** **23,773,913 bytes (22.67 MB)**
 - **Authentication status:** ALL `PUBLIC_CAPTURE_UNAUTHENTICATED` (zero `VERIFIED` prior to Phase H human counsel review).
 
 ## V. Indexed Catalogs & Academic Databases

@@ -1,0 +1,12 @@
+{
+  "source_id": "MET-GAP-018",
+  "title": "ICCPR Full Text (Univ. of Minnesota Human Rights Library)",
+  "requested_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
+  "final_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
+  "http_status": 200,
+  "bytes": 51016,
+  "sha256": "3eec813d9a36f41f3a8c11aed015e6c428b29db9b6bc266700ce3b74888978a6",
+  "captured_at": "2026-12-30T06:05:05Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-GAP-018_open.html"
+}

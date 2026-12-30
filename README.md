@@ -22,7 +22,7 @@ This repository anchors on **Bill C-39 (*Building Canada Strong Act*, `S.C. 2026
 | **Evidentiary Vectors (`MET-VEC-0001`–`0240`)** | **240** | 5 YAML shards; 14 eras (1608–2026); 18 strata; 10-point Doctrine |
 | **Bidirectional Graph Edges** | **615** | 100% symmetric verified (`0` dangling, `0` asymmetric) |
 | **Traceable Actor/Node Matrix Entities** | **707** | `699` Tier-1 (structured records) + `8` Tier-2 (corporate successors/institutions) |
-| **Phase F / F-2 / F-3 / F-4 Captures** | **67 artifacts (22.03 MB)** | Primary portals (`12/36`) + Alternate open archives (`36/50`) + Full-text IA OCR books/trials (`12/12`) + Gap-fill (`7/17`) — all raw bytes + SHA-256 sidecars (`Immutable_Ledger/`) |
+| **Phase F / F-2 / F-3 / F-4 Captures** | **78 clean artifacts (22.67 MB)** | Primary portals (`12/36`) + Alternate open archives (`36/50`) + Full-text IA/Gutenberg OCR books & trials (`15`) + UN/UMN/Yale/PrimaryDocs treaties & statutes (`15`, incl. official **UNDRIP `A/RES/61/295` PDF**, **1670 HBC Charter ×3**, **ICCPR**, **ICERD**, **ICESCR**, **Manitoba Act 1870**, **Bill C-39 Royal Assent 1.63 MB**) — zero stub/bogus probes |
 | **Vector Status Breakdown** | **84 / 156 / 0** | `84` `PUBLIC_CAPTURE_UNAUTHENTICATED` · `156` `PENDING_PRIMARY_SOURCE` · `0` `VERIFIED` |
 | **Thematic Stratum Crosswalks** | **14 × (CSV/MD/DOCX)** | 42 stratum files + Master Crosswalk (CSV/MD/DOCX) |
 | **Litigation Drafts (`01`–`07`)** | **18 × (MD + DOCX)** | 36 counsel-gated formal-register deliverables |
