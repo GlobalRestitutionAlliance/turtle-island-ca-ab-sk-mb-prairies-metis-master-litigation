@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-035",
+  "title": "UN Declaration on the Rights of Indigenous Peoples (UNDRIP, A/RES/61/295)",
+  "requested_url": "https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf",
+  "final_url": "https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf",
+  "http_status": 403,
+  "bytes": 919,
+  "captured_at": "2026-12-30T05:39:04Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 919 bytes"
+}

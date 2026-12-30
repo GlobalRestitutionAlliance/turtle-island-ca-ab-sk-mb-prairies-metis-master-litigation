@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-006",
+  "title": "Constitution Act, 1982 — Section 35 Rights of the Aboriginal Peoples",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/Const/page-13.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/Const/page-13.html",
+  "http_status": 403,
+  "bytes": 21886,
+  "captured_at": "2026-12-30T05:38:58Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21886 bytes"
+}

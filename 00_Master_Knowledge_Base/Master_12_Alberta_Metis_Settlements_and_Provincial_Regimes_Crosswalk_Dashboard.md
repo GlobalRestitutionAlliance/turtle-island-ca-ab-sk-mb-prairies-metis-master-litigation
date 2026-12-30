@@ -1,0 +1,12 @@
+# Alberta Metis Settlements & Provincial Regimes — Stratum Crosswalk Dashboard
+
+**Generated:** 2026-12-30 | **Matched Vectors:** 5 | **Status:** `DRAFT_FOR_COUNSEL_REVIEW`  
+**Doctrine:** 10-point Vector/Node Construction Doctrine (multi-actor, follow-the-money, motive/quid-pro-quo, beneficiaries, timeline, bidirectional wiring).
+
+| Vector ID | Years | Event / Instrument | Status | Key Actors | Money / Instrument Trace | Linked |
+| :--- | :---: | :--- | :--- | :--- | :--- | :---: |
+| `MET-VEC-0142` | 1934–1936 | 1934-1936 Ewing Royal Commission (Alberta) on Half-Breed Conditions | `PUBLIC_CAPTURE_UNAUTHENTICATED` | Justice Albert F. Ewing, Government of Alberta, L'Association des Metis de l'Alberta, Big Five Leaders | Documented pervasive poverty and zero asset ownership across northern Alberta Metis communities. | 4 |
+| `MET-VEC-0143` | 1938–1989 | 1938 Alberta Metis Population Betterment Act — 12 Colonies & Paternalistic Control | `PUBLIC_CAPTURE_UNAUTHENTICATED` | Alberta Legislature, Alberta Department of Welfare / Lands, 12 Original Metis Colonies, Metis Associations | Crown retained subsurface oil/gas/mineral title during Betterment Act era; 4 colonies rescinded (Cold Lake Air Weapons Range/Crown forestry context — verify exact OIC dates). | 6 |
+| `MET-VEC-0144` | 1940–1960 | 1940s-1960s Unilateral Dissolution of Wolf Lake, Touchwood, Marlboro & Cold Lake Colonies | `PUBLIC_CAPTURE_UNAUTHENTICATED` | Government of Alberta, Department of National Defence (Cold Lake context), Displaced Settlement Families | Loss of 4 colony land bases and associated timber/agricultural/mineral potential — exact acreage/value PENDING_PRIMARY_SOURCE. | 3 |
+| `MET-VEC-0172` | 1990 | 1990 Alberta-Metis Settlements Accord & Metis Settlements Act (1.25M Acres) | `PUBLIC_CAPTURE_UNAUTHENTICATED` | Government of Alberta, Metis Settlements General Council (MSGC), 8 Alberta Metis Settlements, Alberta Legislature | 1.25M acres fee-simple surface title + transitional Accord funding (~$310M historically reported; verify statutory schedule PENDING_PRIMARY_SOURCE); subsurface minerals largely retained by Crown. | 3 |
+| `MET-VEC-0182` | 2011 | 2011-07-21 Alberta v. Cunningham (2011 SCC 37) — Metis Settlements Membership Boundaries | `PENDING_PRIMARY_SOURCE` | Supreme Court of Canada, Peavine Metis Settlement, Cunningham Claimants, Government of Alberta | Protected Settlement land-base governance from boundary dilution while highlighting painful statutory Indian-vs-Metis bifurcation. | 2 |

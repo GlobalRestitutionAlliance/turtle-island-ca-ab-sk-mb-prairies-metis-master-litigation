@@ -1,0 +1,24 @@
+{
+  "source_id": "MET-SRC-027",
+  "title": "HBC Archives Portal — Royal Charter 1670 & Fur Trade Records",
+  "portal_name": "Hudson's Bay Company Archives (Archives of Manitoba)",
+  "source_family": "provincial_archive",
+  "era": "1670-1900",
+  "requested_url": "https://www.gov.mb.ca/chc/archives/hbca/",
+  "final_url": "https://www.gov.mb.ca/chc/archives/hbca/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 29110,
+  "truncated_at_cap": false,
+  "sha256": "8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061",
+  "captured_at": "2026-12-30T05:39:01Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:38:56 GMT",
+    "Last-Modified": "Tue, 17 Nov 2026 20:45:55 GMT",
+    "Content-Type": "text/html",
+    "Server": "na"
+  }
+}

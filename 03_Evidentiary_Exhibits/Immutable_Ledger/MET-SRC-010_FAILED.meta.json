@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-010",
+  "title": "Jobs, Growth and Long-term Prosperity Act (S.C. 2012, c. 19 — Bill C-38)",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/2012_19/FullText.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/2012_19/FullText.html",
+  "http_status": 403,
+  "bytes": 21967,
+  "captured_at": "2026-12-30T05:38:58Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21967 bytes"
+}

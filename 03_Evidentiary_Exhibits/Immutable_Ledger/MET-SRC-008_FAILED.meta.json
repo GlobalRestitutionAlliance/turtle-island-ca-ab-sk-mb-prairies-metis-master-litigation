@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-008",
+  "title": "Constitution Act, 1867 — Section 91(24) Federal Jurisdiction",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/Const/page-1.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/Const/page-1.html",
+  "http_status": 403,
+  "bytes": 21885,
+  "captured_at": "2026-12-30T05:38:58Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21885 bytes"
+}

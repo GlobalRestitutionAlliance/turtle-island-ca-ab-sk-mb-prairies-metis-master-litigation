@@ -1,0 +1,23 @@
+{
+  "source_id": "MET-SRC-024",
+  "title": "Report on Metis Scrip / Historic Land Grievances Portal",
+  "portal_name": "Senate of Canada (Standing Senate Committee on Aboriginal Peoples)",
+  "source_family": "parliamentary_committee",
+  "era": "2023-2026",
+  "requested_url": "https://sencanada.ca/en/committees/appa/",
+  "final_url": "https://sencanada.ca/en/committees/appa/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 76063,
+  "truncated_at_cap": false,
+  "sha256": "ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e",
+  "captured_at": "2026-12-30T05:39:00Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html",
+  "response_headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Server": "Microsoft-IIS/10.0",
+    "Date": "Wed, 30 Dec 2026 05:38:54 GMT"
+  }
+}

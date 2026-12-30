@@ -1,0 +1,7 @@
+rule_set: ethical-guardrails
+status: BINDING
+rules:
+- Trauma-informed handling of residential/boarding school, Sixties Scoop, and MMIWG evidence.
+- Zero publication of private claimant PII, medical files, or privileged communications in public repos.
+- Mandatory adverse-precedent candor (Mikisew Cree 2018, Blais 2003, Lameman 2008, Hirsekorn 2013).
+- Respect Indigenous data sovereignty and OCAP/OCAS principles for community oral histories.

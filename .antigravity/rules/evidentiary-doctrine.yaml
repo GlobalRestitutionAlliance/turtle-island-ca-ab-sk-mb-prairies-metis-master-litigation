@@ -1,0 +1,8 @@
+rule_set: evidentiary-doctrine
+status: BINDING
+rules:
+- 'NO_FABRICATION: Never invent citations, docket numbers, archival IDs, quotes, or dollar figures.'
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF.
+- Separate record_sha256 from source_artifact_hash (null unless local file exists and hashes cleanly).
+- Restitution pool remains strictly UNQUANTIFIED pending vetted forensic-economic methodology.
+- Backup before overwriting existing repo files (99_Archives_and_Manifests/pre_bolster_backup/).

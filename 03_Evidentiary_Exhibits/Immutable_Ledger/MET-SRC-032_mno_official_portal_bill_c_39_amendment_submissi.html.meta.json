@@ -1,0 +1,25 @@
+{
+  "source_id": "MET-SRC-032",
+  "title": "MNO Official Portal — Bill C-39 Amendment Submissions",
+  "portal_name": "Metis Nation of Ontario (MNO)",
+  "source_family": "metis_governance",
+  "era": "2025-2026",
+  "requested_url": "https://www.metisnation.org/",
+  "final_url": "https://www.metisnation.org/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 103176,
+  "truncated_at_cap": false,
+  "sha256": "28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3",
+  "captured_at": "2026-12-30T05:39:03Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-032_mno_official_portal_bill_c_39_amendment_submissi.html",
+  "response_headers": {
+    "Content-Type": "text/html; charset=UTF-8",
+    "etag": "\"96164-1798606354;gz\"",
+    "Content-Length": "24441",
+    "date": "Wed, 30 Dec 2026 05:38:58 GMT",
+    "server": "LiteSpeed"
+  }
+}

@@ -1,8 +1,149 @@
-# Skill registry — ACTIVE_SCAFFOLD entries only.
 campaign: turtle-island-ca-prairies-metis-master-litigation
-generated_at: 2026-12-28T21:22:56Z
+generated_at: '2026-12-30T05:49:17Z'
+count: 36
+status_note: All entries ACTIVE_SCAFFOLD; honest count matching YAML spec files on disk.
 skills:
-  - id: "forum-compliance-monitoring"
-    status: ACTIVE_SCAFFOLD
-  - id: "source-retrieval-and-custody-protocol"
-    status: ACTIVE_SCAFFOLD
+- id: skill-retroactive-genealogy
+  status: ACTIVE_SCAFFOLD
+  description: Trace modern legislation backward to colonial statutory/charter predecessors.
+  spec_file: skill-retroactive-genealogy.yaml
+- id: skill-bill-c39-clause-mapping
+  status: ACTIVE_SCAFFOLD
+  description: Map S.C. 2026, c. 36 omnibus amendments across IAA/BCA/CER/CNSC/CNWA/SARA/Fisheries/CLC.
+  spec_file: skill-bill-c39-clause-mapping.yaml
+- id: skill-legisinfo-velocity-audit
+  status: ACTIVE_SCAFFOLD
+  description: Compute verified parliamentary calendar-day velocity differentials from hashed parl.ca HTML.
+  spec_file: skill-legisinfo-velocity-audit.yaml
+- id: skill-hbc-charter-analysis
+  status: ACTIVE_SCAFFOLD
+  description: Deconstruct 1670 Royal Charter and 1869 Deed of Surrender sovereign-fiction terms.
+  spec_file: skill-hbc-charter-analysis.yaml
+- id: skill-manitoba-act-s31-audit
+  status: ACTIVE_SCAFFOLD
+  description: Audit s. 31/32 allotment delay records against MMF v. Canada (2013 SCC 14).
+  spec_file: skill-manitoba-act-s31-audit.yaml
+- id: skill-scrip-discount-sampling
+  status: ACTIVE_SCAFFOLD
+  description: Design unbiased statistical sampling over LAC RG 15 scrip ledgers.
+  spec_file: skill-scrip-discount-sampling.yaml
+- id: skill-poa-fraud-pattern-detection
+  status: ACTIVE_SCAFFOLD
+  description: Identify undated 'X'-mark assignments, impersonation, and notary concentration patterns.
+  spec_file: skill-poa-fraud-pattern-detection.yaml
+- id: skill-1921-limitation-forensics
+  status: ACTIVE_SCAFFOLD
+  description: Analyze S.C. 1921, c. 25, s. 20 retroactive bar and equitable tolling implications.
+  spec_file: skill-1921-limitation-forensics.yaml
+- id: skill-corporate-lineage-tracing
+  status: ACTIVE_SCAFFOLD
+  description: Trace historical HBC/BMO/CPR/Union Bank/Imperial Bank entities to modern successors.
+  spec_file: skill-corporate-lineage-tracing.yaml
+- id: skill-follow-the-money-mapping
+  status: ACTIVE_SCAFFOLD
+  description: Document funding origins, instruments, subsidies, spreads, and custody chains.
+  spec_file: skill-follow-the-money-mapping.yaml
+- id: skill-beneficiary-matrix-analysis
+  status: ACTIVE_SCAFFOLD
+  description: Construct explicit winners, losers, and successor-beneficiary schedules per vector.
+  spec_file: skill-beneficiary-matrix-analysis.yaml
+- id: skill-bidirectional-graph-wiring
+  status: ACTIVE_SCAFFOLD
+  description: Enforce 100% symmetric linked_vectors edges across YAML vector shards.
+  spec_file: skill-bidirectional-graph-wiring.yaml
+- id: skill-timeline-regeneration
+  status: ACTIVE_SCAFFOLD
+  description: Regenerate forward (1608-2026) and retroactive (2026-1608) timelines automatically.
+  spec_file: skill-timeline-regeneration.yaml
+- id: skill-actor-node-classification
+  status: ACTIVE_SCAFFOLD
+  description: Extract and categorize Tier-1/Tier-2 actor nodes with occurrence counts and spans.
+  spec_file: skill-actor-node-classification.yaml
+- id: skill-source-family-corroboration
+  status: ACTIVE_SCAFFOLD
+  description: Flag single-family claims pending cross-family archival/judicial corroboration.
+  spec_file: skill-source-family-corroboration.yaml
+- id: skill-sha256-sidecar-ingestion
+  status: ACTIVE_SCAFFOLD
+  description: Capture public sources with raw-byte SHA-256 and full HTTP provenance .meta.json.
+  spec_file: skill-sha256-sidecar-ingestion.yaml
+- id: skill-manifest-parity-check
+  status: ACTIVE_SCAFFOLD
+  description: Verify VERIFICATION_KEYS/sha256_manifest.txt with strict LF and zero drift.
+  spec_file: skill-manifest-parity-check.yaml
+- id: skill-cea-authentication-triage
+  status: ACTIVE_SCAFFOLD
+  description: Map Canada Evidence Act ss. 17-30, 35, 39 rules to exhibit authentication gates.
+  spec_file: skill-cea-authentication-triage.yaml
+- id: skill-oral-history-protocol
+  status: ACTIVE_SCAFFOLD
+  description: Prepare Delgamuukw/Powley-compliant Elder testimony and Michif translation workflows.
+  spec_file: skill-oral-history-protocol.yaml
+- id: skill-powley-10-part-matrix
+  status: ACTIVE_SCAFFOLD
+  description: Test historic community claims against all 10 Powley criteria + Goodon/Hirsekorn.
+  spec_file: skill-powley-10-part-matrix.yaml
+- id: skill-mikisew-executive-routing
+  status: ACTIVE_SCAFFOLD
+  description: Route Bill C-39 challenges to executive OIC/permit stages avoiding legislative immunity.
+  spec_file: skill-mikisew-executive-routing.yaml
+- id: skill-undrip-s5-alignment-check
+  status: ACTIVE_SCAFFOLD
+  description: Evaluate federal bills/actions against UNDRIP Act s. 5 co-development mandates.
+  spec_file: skill-undrip-s5-alignment-check.yaml
+- id: skill-rjr-macdonald-injunction
+  status: ACTIVE_SCAFFOLD
+  description: Structure serious-issue, irreparable-harm, and balance-of-convenience filings.
+  spec_file: skill-rjr-macdonald-injunction.yaml
+- id: skill-shot-both-sides-declaration
+  status: ACTIVE_SCAFFOLD
+  description: Draft non-statute-barred declaratory relief prayers post-2024 SCC 12.
+  spec_file: skill-shot-both-sides-declaration.yaml
+- id: skill-atia-foip-schedule-drafting
+  status: ACTIVE_SCAFFOLD
+  description: Draft targeted ATIA/FOIP schedules severing s. 69/s. 39 Cabinet confidences.
+  spec_file: skill-atia-foip-schedule-drafting.yaml
+- id: skill-irssa-exclusion-audit
+  status: ACTIVE_SCAFFOLD
+  description: Verify school/hostel exclusion status relative to 2006 IRSSA, 2019 Day Schools, 2026 Ile-a-la-Crosse.
+  spec_file: skill-irssa-exclusion-audit.yaml
+- id: skill-cumulative-effects-mapping
+  status: ACTIVE_SCAFFOLD
+  description: Compile linear-corridor, tailings, hydro, and habitat fragmentation impacts.
+  spec_file: skill-cumulative-effects-mapping.yaml
+- id: skill-iachr-admissibility-check
+  status: ACTIVE_SCAFFOLD
+  description: Audit American Declaration grounds, exhaustion exceptions, and 6-month timeliness.
+  spec_file: skill-iachr-admissibility-check.yaml
+- id: skill-un-cerd-ewua-drafting
+  status: ACTIVE_SCAFFOLD
+  description: Draft ICERD Early Warning/Urgent Action submissions and SRIP appeals.
+  spec_file: skill-un-cerd-ewua-drafting.yaml
+- id: skill-oecd-ncp-instance-framing
+  status: ACTIVE_SCAFFOLD
+  description: Assess corporate due-diligence evidence prior to NCP specific-instance filings.
+  spec_file: skill-oecd-ncp-instance-framing.yaml
+- id: skill-class-certification-matrix
+  status: ACTIVE_SCAFFOLD
+  description: Map MB/SK/AB Class Proceedings Act commonality and non-overlap carve-outs.
+  spec_file: skill-class-certification-matrix.yaml
+- id: skill-adverse-precedent-candor
+  status: ACTIVE_SCAFFOLD
+  description: Force explicit briefing of Mikisew, Blais, Lameman, Hirsekorn, Torrens defenses.
+  spec_file: skill-adverse-precedent-candor.yaml
+- id: skill-intra-metis-mandate-check
+  status: ACTIVE_SCAFFOLD
+  description: Verify governance authorization boundaries across MMF/MN-S/Otipemisiwak/MNO/MSGC.
+  spec_file: skill-intra-metis-mandate-check.yaml
+- id: skill-first-nations-overlap-review
+  status: ACTIVE_SCAFFOLD
+  description: Frame shared-coexistence rights respecting Treaty 1-11 First Nations objections.
+  spec_file: skill-first-nations-overlap-review.yaml
+- id: skill-formal-legal-register-lint
+  status: ACTIVE_SCAFFOLD
+  description: Enforce formal legal phrasing free of slogans across all pleadings and briefs.
+  spec_file: skill-formal-legal-register-lint.yaml
+- id: skill-docx-counsel-bundle-build
+  status: ACTIVE_SCAFFOLD
+  description: Compile counsel-gated Markdown filings into formatted DOCX review bundles.
+  spec_file: skill-docx-counsel-bundle-build.yaml

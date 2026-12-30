@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-009",
+  "title": "United Nations Declaration on the Rights of Indigenous Peoples Act (S.C. 2021, c. 14)",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/acts/U-2.2/FullText.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/acts/U-2.2/FullText.html",
+  "http_status": 403,
+  "bytes": 21915,
+  "captured_at": "2026-12-30T05:38:58Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21915 bytes"
+}

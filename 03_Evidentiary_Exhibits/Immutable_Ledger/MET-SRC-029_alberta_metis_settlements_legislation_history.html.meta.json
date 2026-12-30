@@ -1,0 +1,25 @@
+{
+  "source_id": "MET-SRC-029",
+  "title": "Alberta Metis Settlements Legislation & History",
+  "portal_name": "Government of Alberta — Metis Relations",
+  "source_family": "provincial_government",
+  "era": "1938-1990",
+  "requested_url": "https://www.alberta.ca/metis-settlements",
+  "final_url": "https://www.alberta.ca/metis-settlements",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 46843,
+  "truncated_at_cap": false,
+  "sha256": "d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b",
+  "captured_at": "2026-12-30T05:39:02Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-029_alberta_metis_settlements_legislation_history.html",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:38:57 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "server": "cloudflare",
+    "cache-control": "max-age=21600, public, private",
+    "last-modified": "Wed, 30 Dec 2026 05:13:25 GMT"
+  }
+}

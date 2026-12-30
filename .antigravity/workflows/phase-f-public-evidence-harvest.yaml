@@ -1,0 +1,4 @@
+workflow: phase-f-public-evidence-harvest.yaml
+description: Public source harvest, FIPS 180-4 SHA-256 hashing, .meta.json sidecar logging
+status: ACTIVE_SCAFFOLD
+generated_at: '2026-12-30T05:49:17Z'

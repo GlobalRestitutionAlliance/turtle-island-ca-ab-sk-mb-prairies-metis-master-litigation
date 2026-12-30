@@ -1,0 +1,97 @@
+title: Tier-2 Repo-Documented Entities Sidecar — Prairie Metis Master Litigation
+generated: '2026-12-30'
+count: 8
+integrity_note: Real corporate/institutional successors and federal entities documented in repository analytical files; relational_vector_ids
+  verified against corpus.
+entities:
+- entity: Hudson's Bay Company (Modern Successor Real-Estate/Retail Lineage)
+  category: CORPORATION_EXTRACTIVE_RAIL_LAND
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - The_418-Year_Colonization_and_Subjugation_Thesis.md
+  - 00_Master_Knowledge_Base/Cross_Era_Correlation_Graph.md
+  relational_vector_ids:
+  - MET-VEC-0010
+  - MET-VEC-0042
+  - MET-VEC-0045
+  - MET-VEC-0084
+  relational_vector_note: Corporate lineage from 1670 Royal Charter and 1869 £300,000 + 1/20th Fertile Belt Deed of Surrender.
+- entity: BMO Financial Group (Bank of Montreal Corporate Successor)
+  category: BANK_FINANCIAL_INSTITUTION
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - The_418-Year_Colonization_and_Subjugation_Thesis.md
+  - 02_Discovery_and_Evidentiary/Master_Archival_Production_and_Subpoena_Schedule.md
+  relational_vector_ids:
+  - MET-VEC-0078
+  - MET-VEC-0079
+  - MET-VEC-0081
+  - MET-VEC-0108
+  relational_vector_note: Acquired Merchants Bank of Canada (1922); historical archive holds CPR/scrip-era financing records.
+- entity: Royal Bank of Canada (Successor to Union Bank of Canada, 1925)
+  category: BANK_FINANCIAL_INSTITUTION
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - 02_Discovery_and_Evidentiary/Master_Archival_Production_and_Subpoena_Schedule.md
+  relational_vector_ids:
+  - MET-VEC-0108
+  relational_vector_note: Absorbed Union Bank of Canada (active in Prairie scrip/mortgage financing).
+- entity: Canadian Imperial Bank of Commerce (CIBC — Successor to Canadian Bank of Commerce & Imperial Bank)
+  category: BANK_FINANCIAL_INSTITUTION
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - 02_Discovery_and_Evidentiary/Master_Archival_Production_and_Subpoena_Schedule.md
+  relational_vector_ids:
+  - MET-VEC-0108
+  - MET-VEC-0120
+  relational_vector_note: Predecessor banks financed Canadian Northern Railway and Prairie land-mortgage markets.
+- entity: Canadian Pacific Kansas City (CPKC — Corporate Successor to CPR 1881)
+  category: CORPORATION_EXTRACTIVE_RAIL_LAND
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - The_418-Year_Colonization_and_Subjugation_Thesis.md
+  - 00_Master_Knowledge_Base/Cross_Era_Correlation_Graph.md
+  relational_vector_ids:
+  - MET-VEC-0081
+  - MET-VEC-0083
+  - MET-VEC-0209
+  - MET-VEC-0235
+  relational_vector_note: Formed by 2023 CPR-KCS merger; direct freight-corridor lineage from $25M + 25M-acre 1881 charter.
+- entity: Nutrien Ltd. (Successor to Potash Corporation of Saskatchewan)
+  category: CORPORATION_EXTRACTIVE_RAIL_LAND
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - 00_Master_Knowledge_Base/Cross_Era_Correlation_Graph.md
+  relational_vector_ids:
+  - MET-VEC-0165
+  - MET-VEC-0213
+  relational_vector_note: Post-1930 NRTA Saskatchewan subsurface potash beneficiary.
+- entity: Major Projects Office (Federal Fast-Track Entity — Bill C-5 / Bill C-39)
+  category: GOVERNMENT_FEDERAL_CROWN
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - Bill_C-39_Retroactive_Genealogy_Compendium.md
+  - 01_Pleadings_and_Complaints/Draft_Application_Judicial_Review_Bill_C39.md
+  relational_vector_ids:
+  - MET-VEC-0226
+  - MET-VEC-0233
+  relational_vector_note: Coordinates Projects/Regions of National Interest under S.C. 2025, c. 2 and S.C. 2026, c. 36.
+- entity: Bennett Jones LLP (Historical Firm Lineage from Lougheed & Bennett)
+  category: OTHER_ACTOR_NODE
+  traceability_tier: 2
+  detection_method: repo-documentation
+  repository_sources:
+  - 00_Master_Knowledge_Base/Cross_Era_Correlation_Graph.md
+  relational_vector_ids:
+  - MET-VEC-0123
+  - MET-VEC-0132
+  - MET-VEC-0133
+  relational_vector_note: Historical successor note only — zero allegation of modern wrongdoing; noted strictly for archival
+    corporate lineage.

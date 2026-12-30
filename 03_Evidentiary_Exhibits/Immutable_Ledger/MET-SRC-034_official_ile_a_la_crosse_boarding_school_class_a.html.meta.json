@@ -1,0 +1,25 @@
+{
+  "source_id": "MET-SRC-034",
+  "title": "Official Ile-a-la-Crosse Boarding School Class Action Settlement Portal",
+  "portal_name": "Ile-a-la-Crosse Settlement Administration",
+  "source_family": "litigation_settlement",
+  "era": "2026",
+  "requested_url": "https://ilexsettlement.ca/",
+  "final_url": "https://ilexsettlement.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 78591,
+  "truncated_at_cap": false,
+  "sha256": "780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0",
+  "captured_at": "2026-12-30T05:39:04Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-034_official_ile_a_la_crosse_boarding_school_class_a.html",
+  "response_headers": {
+    "Content-Type": "text/html; charset=UTF-8",
+    "Etag": "\"371-1798539628;gz\"",
+    "Content-Length": "20155",
+    "Date": "Wed, 30 Dec 2026 05:38:59 GMT",
+    "Server": "LiteSpeed"
+  }
+}

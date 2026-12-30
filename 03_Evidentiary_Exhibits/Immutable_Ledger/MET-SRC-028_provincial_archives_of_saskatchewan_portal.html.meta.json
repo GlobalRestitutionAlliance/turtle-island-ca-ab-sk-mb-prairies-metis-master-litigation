@@ -1,0 +1,24 @@
+{
+  "source_id": "MET-SRC-028",
+  "title": "Provincial Archives of Saskatchewan Portal",
+  "portal_name": "Provincial Archives of Saskatchewan",
+  "source_family": "provincial_archive",
+  "era": "1885-2026",
+  "requested_url": "https://www.saskarchives.com/",
+  "final_url": "https://www.saskarchives.com/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 142980,
+  "truncated_at_cap": false,
+  "sha256": "2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30",
+  "captured_at": "2026-12-30T05:39:01Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-028_provincial_archives_of_saskatchewan_portal.html",
+  "response_headers": {
+    "Server": "nginx",
+    "Content-Type": "text/html; charset=utf-8",
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Date": "Thu, 24 Dec 2026 19:12:34 GMT"
+  }
+}

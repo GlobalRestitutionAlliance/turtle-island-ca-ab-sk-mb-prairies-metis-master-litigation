@@ -1,0 +1,24 @@
+{
+  "source_id": "MET-SRC-033",
+  "title": "Otipemisiwak Metis Government Official Portal",
+  "portal_name": "Otipemisiwak Metis Government (MNA)",
+  "source_family": "metis_governance",
+  "era": "2025-2026",
+  "requested_url": "https://albertametis.com/",
+  "final_url": "https://albertametis.com/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 149275,
+  "truncated_at_cap": false,
+  "sha256": "e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31",
+  "captured_at": "2026-12-30T05:39:04Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-033_otipemisiwak_metis_government_official_portal.html",
+  "response_headers": {
+    "Server": "nginx",
+    "Date": "Wed, 30 Dec 2026 05:38:58 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Last-Modified": "Wed, 30 Dec 2026 00:54:50 GMT"
+  }
+}

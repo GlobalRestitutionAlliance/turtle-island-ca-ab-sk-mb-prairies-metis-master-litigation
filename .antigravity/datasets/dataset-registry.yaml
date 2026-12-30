@@ -1,0 +1,24 @@
+generated_at: '2026-12-30T05:49:17Z'
+count: 7
+datasets:
+- file: federal-archives-lac.yaml
+  title: Library and Archives Canada (Federal Holdings)
+  holdings_count: 6
+- file: provincial-archives-prairies.yaml
+  title: MB, SK & AB Provincial Archives
+  holdings_count: 3
+- file: corporate-banking-rail-archives.yaml
+  title: Corporate, Banking & Railway Successor Archives
+  holdings_count: 4
+- file: church-residential-school-archives.yaml
+  title: Religious & Residential/Boarding School Archives
+  holdings_count: 4
+- file: judicial-scc-canlii.yaml
+  title: Judicial Decisions & Parliamentary Portals
+  holdings_count: 4
+- file: metis-governance-records.yaml
+  title: Metis Governance & Oral-History Institutions
+  holdings_count: 6
+- file: international-un-oas.yaml
+  title: International Human Rights & Treaty-Body Repositories
+  holdings_count: 3

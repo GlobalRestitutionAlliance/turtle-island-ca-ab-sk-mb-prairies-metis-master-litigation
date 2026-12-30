@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-030",
+  "title": "MMF — Red River Metis Self-Government Treaty Portal",
+  "requested_url": "https://www.mmf.mb.ca/treaty",
+  "final_url": "https://www.mmf.mb.ca/treaty",
+  "http_status": 404,
+  "bytes": 66308,
+  "captured_at": "2026-12-30T05:39:02Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 404, 66308 bytes"
+}

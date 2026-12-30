@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-036",
+  "title": "American Declaration of the Rights and Duties of Man (1948)",
+  "requested_url": "https://www.oas.org/en/iachr/mandate/basics/declaration.asp",
+  "final_url": "https://www.oas.org/en/iachr/mandate/basics/declaration.asp",
+  "http_status": 403,
+  "bytes": 5845,
+  "captured_at": "2026-12-30T05:39:05Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 5845 bytes"
+}

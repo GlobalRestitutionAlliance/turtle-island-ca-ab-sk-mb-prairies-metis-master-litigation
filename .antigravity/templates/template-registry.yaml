@@ -1,0 +1,21 @@
+generated_at: '2026-12-30T05:49:17Z'
+count: 6
+templates:
+- file: federal-court-judicial-review.yaml
+  title: Federal Court s. 18.1 Judicial Review Template (Bill C-39 Executive Action)
+  status: SCAFFOLD
+- file: declaratory-statement-of-claim.yaml
+  title: Constitutional Declaratory Statement of Claim (MMF / Shot Both Sides)
+  status: SCAFFOLD
+- file: class-action-statement-of-claim.yaml
+  title: Class Proceedings Statement of Claim (Scrip / Excluded Schools)
+  status: SCAFFOLD
+- file: atia-foip-request.yaml
+  title: ATIA / Provincial FOIP Production Request Template
+  status: SCAFFOLD
+- file: iachr-american-declaration-petition.yaml
+  title: IACHR Petition Template (American Declaration 1948 — Non-IACtHR)
+  status: SCAFFOLD
+- file: bill-c39-amendment-clause.yaml
+  title: Targeted Statutory Amendment Clause Template (S.C. 2026, c. 36)
+  status: SCAFFOLD

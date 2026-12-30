@@ -1,0 +1,23 @@
+{
+  "source_id": "MET-SRC-002",
+  "title": "Bill C-21 (45-1) — Red River Metis Self-Government Recognition and Implementation Treaty Act",
+  "portal_name": "Parliament of Canada (LEGISinfo)",
+  "source_family": "parliamentary_legislation",
+  "era": "2025-2026",
+  "requested_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-21",
+  "final_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-21",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 43701,
+  "truncated_at_cap": false,
+  "sha256": "695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a",
+  "captured_at": "2026-12-30T05:38:57Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-002_bill_c_21_45_1_red_river_metis_self_government_r.html",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:38:51 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Server": "Kestrel"
+  }
+}

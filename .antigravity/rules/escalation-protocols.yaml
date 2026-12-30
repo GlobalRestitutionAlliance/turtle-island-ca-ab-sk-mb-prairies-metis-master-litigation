@@ -1,0 +1,7 @@
+rule_set: escalation-protocols
+status: BINDING
+rules:
+- Escalate to qualified Canadian counsel (Phase H) prior to any filing, external reliance, or demand letter.
+- Escalate any naming of living individuals or private corporations for defamation/accuracy review.
+- Escalate any claim of representing a Metis government for written governance mandate verification.
+- Escalate any conflict involving First Nations Treaty 1-11 overlaps for diplomatic review.

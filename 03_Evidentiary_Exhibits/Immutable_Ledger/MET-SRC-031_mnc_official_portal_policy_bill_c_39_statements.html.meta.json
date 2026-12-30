@@ -1,0 +1,26 @@
+{
+  "source_id": "MET-SRC-031",
+  "title": "MNC Official Portal — Policy & Bill C-39 Statements",
+  "portal_name": "Metis National Council (MNC)",
+  "source_family": "metis_governance",
+  "era": "2025-2026",
+  "requested_url": "https://www.metisnation.ca/",
+  "final_url": "https://www.metisnation.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 241479,
+  "truncated_at_cap": false,
+  "sha256": "e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99",
+  "captured_at": "2026-12-30T05:39:03Z",
+  "custodian": "GlobalRestitutionAlliance automated Phase F public-source harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html",
+  "response_headers": {
+    "Server": "nginx",
+    "Date": "Wed, 30 Dec 2026 05:38:57 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "37561",
+    "Last-Modified": "Tue, 29 Dec 2026 20:54:36 GMT",
+    "Cache-Control": "max-age=0, s-maxage=2592000"
+  }
+}

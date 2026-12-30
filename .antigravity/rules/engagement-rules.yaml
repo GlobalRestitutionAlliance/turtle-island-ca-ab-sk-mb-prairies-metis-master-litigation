@@ -1,0 +1,7 @@
+rule_set: engagement-rules
+status: BINDING
+rules:
+- Formal legal register mandatory in all pleadings, briefs, dossiers, and dashboards.
+- No autonomous subagent spawning where prohibited by host workspace rules.
+- User-direct confirmation required before any GitHub visibility change, license change, or destructive operation.
+- 'Account separation: GlobalRestitutionAlliance repos pushed only with GRA credentials.'

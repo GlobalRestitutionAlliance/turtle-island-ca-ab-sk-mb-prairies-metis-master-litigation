@@ -1,0 +1,4 @@
+workflow: retroactive-genealogy-pipeline.yaml
+description: Bill C-39 (2026) -> 1608 retroactive statutory/actor tracing workflow
+status: ACTIVE_SCAFFOLD
+generated_at: '2026-12-30T05:49:17Z'

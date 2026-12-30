@@ -1,0 +1,4 @@
+workflow: counsel-gated-docx-compilation.yaml
+description: Compile formal-register MD filings to DOCX review bundles
+status: ACTIVE_SCAFFOLD
+generated_at: '2026-12-30T05:49:17Z'

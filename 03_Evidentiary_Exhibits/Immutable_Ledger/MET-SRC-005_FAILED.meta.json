@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-005",
+  "title": "Manitoba Act, 1870 (33 Vict., c. 3) — Constitutional Text",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/Const/page-2.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/Const/page-2.html",
+  "http_status": 403,
+  "bytes": 21874,
+  "captured_at": "2026-12-30T05:38:57Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21874 bytes"
+}

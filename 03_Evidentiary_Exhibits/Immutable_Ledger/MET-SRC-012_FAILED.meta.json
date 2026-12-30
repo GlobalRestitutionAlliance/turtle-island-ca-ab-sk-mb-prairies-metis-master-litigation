@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-012",
+  "title": "Indian Act (R.S.C., 1985, c. I-5) — Historic Exclusion Regime",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/acts/I-5/FullText.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/acts/I-5/FullText.html",
+  "http_status": 403,
+  "bytes": 21914,
+  "captured_at": "2026-12-30T05:38:59Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21914 bytes"
+}

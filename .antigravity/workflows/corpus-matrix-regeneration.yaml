@@ -1,0 +1,4 @@
+workflow: corpus-matrix-regeneration.yaml
+description: Build shards, enforce bidirectional graph, emit timelines/actors/14 crosswalks
+status: ACTIVE_SCAFFOLD
+generated_at: '2026-12-30T05:49:17Z'

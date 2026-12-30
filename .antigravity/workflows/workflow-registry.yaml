@@ -1,0 +1,18 @@
+generated_at: '2026-12-30T05:49:17Z'
+count: 5
+workflows:
+- file: retroactive-genealogy-pipeline.yaml
+  description: Bill C-39 (2026) -> 1608 retroactive statutory/actor tracing workflow
+  status: ACTIVE_SCAFFOLD
+- file: phase-f-public-evidence-harvest.yaml
+  description: Public source harvest, FIPS 180-4 SHA-256 hashing, .meta.json sidecar logging
+  status: ACTIVE_SCAFFOLD
+- file: corpus-matrix-regeneration.yaml
+  description: Build shards, enforce bidirectional graph, emit timelines/actors/14 crosswalks
+  status: ACTIVE_SCAFFOLD
+- file: counsel-gated-docx-compilation.yaml
+  description: Compile formal-register MD filings to DOCX review bundles
+  status: ACTIVE_SCAFFOLD
+- file: post-expansion-audit-gate.yaml
+  description: Validate schema, zero dupes, 100% link symmetry, zero drift sha256_manifest.txt
+  status: ACTIVE_SCAFFOLD

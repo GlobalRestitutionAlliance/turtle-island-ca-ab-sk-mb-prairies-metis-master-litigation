@@ -1,0 +1,11 @@
+{
+  "source_id": "MET-SRC-007",
+  "title": "Constitution Act, 1930 — Natural Resources Transfer Agreements (MB/SK/AB)",
+  "requested_url": "https://laws-lois.justice.gc.ca/eng/Const/page-9.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/Const/page-9.html",
+  "http_status": 403,
+  "bytes": 21885,
+  "captured_at": "2026-12-30T05:38:58Z",
+  "verification_status": "CAPTURE_FAILED",
+  "reason": "HTTP 403, 21885 bytes"
+}

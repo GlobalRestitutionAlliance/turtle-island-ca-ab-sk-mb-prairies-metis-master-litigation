@@ -1,0 +1,21 @@
+generated_at: '2026-12-30T05:49:17Z'
+count: 6
+tools:
+- file: harvest_public_sources.py
+  description: Phase F live HTTP harvester with FIPS 180-4 SHA-256 sidecars and failure logging
+  status: ACTIVE_RUNNABLE
+- file: build_corpus_matrices.py
+  description: Builds 240-vector shards, timelines, actor matrix (707 nodes), and 14 crosswalks
+  status: ACTIVE_RUNNABLE
+- file: generate_docx_bundle.py
+  description: Converts all formal-register Markdown filings (01-07) into formatted DOCX bundles
+  status: ACTIVE_RUNNABLE
+- file: populate_antigravity_registries.py
+  description: Emits honest ACTIVE_SCAFFOLD registries for agents/skills/datasets/rules/templates/workflows
+  status: ACTIVE_RUNNABLE
+- file: audit_corpus_integrity.py
+  description: Comprehensive post-expansion audit (schema, links, dupes, hashes, LF, fabrication scan)
+  status: ACTIVE_RUNNABLE
+- file: refresh_sha256_manifest.py
+  description: Regenerates VERIFICATION_KEYS/sha256_manifest.txt in strict Unix LF format
+  status: ACTIVE_RUNNABLE

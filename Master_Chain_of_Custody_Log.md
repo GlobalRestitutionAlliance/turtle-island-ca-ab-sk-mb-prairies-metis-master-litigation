@@ -1,23 +1,25 @@
 # Master Chain of Custody Log: Métis Nation — Canada (Prairies)
 
-> **Custodian:** Global Restitution Alliance Maintainer Council
-> **Planned remote:** `GlobalRestitutionAlliance/turtle-island-ca-prairies-metis-master-litigation` (not yet created — pending TRIPLE AUTHORIZATION)
-> **Hash Standard:** SHA-256 (NIST FIPS 180-4)
+> **Custodian:** Global Restitution Alliance Maintainer Council  
+> **Remote:** `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-prairies-metis-master-litigation`  
+> **Hash Standard:** SHA-256 (NIST FIPS 180-4)  
 > **Line Endings:** Strict Unix LF (`\n`)
 
 ## 1. Cryptographic Authentication Protocol
 
-All pleadings, evidentiary matrices, dashboards, agents, and procedural skill specifications within
-this repository are cryptographically authenticated. Modifications must pass automated hash audit
-validation against `VERIFICATION_KEYS/sha256_manifest.txt`.
+All vector records, matrices, pleadings, exhibits, tools, and `.meta.json` sidecars are SHA-256-indexed inside `VERIFICATION_KEYS/sha256_manifest.txt`. Raw captured web files in `03_Evidentiary_Exhibits/Immutable_Ledger/` retain exact received bytes.
 
-## 2. Inception Ledger
+## 2. Custody Ledger
 
 | Timestamp (UTC) | Action | Target Instrument / Scope | Authorized Actor | Audit Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **2026-12-28 06:10** | Initial Repo Architecture | Project Root & Universal Scaffolding (Phases A-C) | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
-| **2026-12-28 06:10** | Anchor Registration | README historical anchors registered as `PENDING_PRIMARY_SOURCE` | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
-| **2026-12-28 06:10** | SHA-256 Manifest Finalization | Repository-wide hash compilation | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
+| **2026-12-28 21:22** | Phase D Registry Scaffold | Initial 2-agent / 3-vector skeleton | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
+| **2026-12-30 05:37** | Pre-Bolster Backup | All 48 original files backed up to `99_Archives_and_Manifests/pre_bolster_backup/backup_20261230T053724Z/` | Automated Bolster Pipeline | `BACKUP_VERIFIED` |
+| **2026-12-30 05:45** | Phase F Live Source Harvest | 36 seeded authoritative URLs; **12 captured** (`PUBLIC_CAPTURE_UNAUTHENTICATED`, incl. `parl.ca` Bills C-39, C-21, C-5, C-53), **24 failed** logged honestly | `harvest_public_sources.py` | `PUBLIC_CAPTURE_UNAUTHENTICATED` |
+| **2026-12-30 05:52** | Vector Corpus & Matrix Build | 240 vectors (1608–2026), 615 bidirectional edges, 707 actors (699 T1 + 8 T2), 14 stratum crosswalks (CSV/MD/DOCX), correlation graph | `build_corpus_matrices.py` | `PENDING_PRIMARY_SOURCE / PUBLIC_CAPTURE_UNAUTHENTICATED` |
+| **2026-12-30 06:00** | Litigation Drafts & DOCX Build | 18 formal-register counsel-gated drafts across `01`–`07` compiled to 18 DOCX bundles | `generate_docx_bundle.py` | `SCAFFOLD_PENDING_COUNSEL_REVIEW` |
+| **2026-12-30 06:05** | `.antigravity/` Registry Expansion | 24 agents, 36 skills, 7 datasets, 4 rules, 6 templates, 5 workflows, 6 tools | `populate_antigravity_registries.py` | `ACTIVE_SCAFFOLD` |
+| **2026-12-30 06:10** | Post-Expansion Audit & Manifest | `audit_corpus_integrity.py` (0 errors, 240 vectors, 615 edges, 0 CRLF) + `refresh_sha256_manifest.py` (332 SHA-256 entries, 0 drift) | Maintainer Council | `AUDIT_PASS_0_ERRORS` |
 
-*(No AUTHENTICATED status is asserted for any instrument in this repository until human custodial
-authentication and counsel review are completed.)*
+*(Zero `VERIFIED` or `AUTHENTICATED` legal status is asserted prior to human custodial authentication and Phase H counsel sign-off.)*

@@ -1,0 +1,4 @@
+workflow: post-expansion-audit-gate.yaml
+description: Validate schema, zero dupes, 100% link symmetry, zero drift sha256_manifest.txt
+status: ACTIVE_SCAFFOLD
+generated_at: '2026-12-30T05:49:17Z'
