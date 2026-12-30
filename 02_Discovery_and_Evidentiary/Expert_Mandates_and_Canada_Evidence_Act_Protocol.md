@@ -15,3 +15,21 @@
 - **Ancient Documents Rule (Common Law, 30-Year+):** Establish proper archival custody and absence of alteration for 1670–1996 historical instruments.
 - **Cryptographic Chain of Custody:** Every digital file preserves raw bytes + `.meta.json` sidecar + FIPS 180-4 SHA-256 entry in `VERIFICATION_KEYS/sha256_manifest.txt`.
 - **Cabinet Confidence Screening (`s. 39`):** Anticipate Clerk of the Privy Council certificates blocking Cabinet deliberations on Bill C-39; preserve objection records for judicial-review scope arguments (*Canada (PCO) v. Babcock*, 2002 SCC 57 — verify citation!).
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-SCC-008` | `MET-SCC-008_1997scr3_1010.pdf` | 653,350 | `f3c39ac807fab1f5…` | *Delgamuukw v. British Columbia*, [1997] 3 S.C.R. 1010 (admissibility & weight of Indigenous oral history). |
+| `MET-SCC-001` | `MET-SCC-001_2003scr2_207.pdf` | 250,762 | `5112fa77a53f1f1e…` | *R. v. Powley*, 2003 SCC 43 (ethnohistorical & community-continuity evidentiary framework). |
+| `MET-GAP-041` | `MET-GAP-041_ILEX_Expert_Report_School_History.pdf` | 17,544,744 | `8b882dac38e34fb0…` | Exemplar filed expert report: *Île-à-la-Crosse* School History (`KBG 936 of 2025`, 47 pp). |
+| `MET-GAP-051` | `MET-GAP-051_Tough_2013_Full_Circle_JAED_331.pdf` | 128,876 | `c294be4ff099f09e…` | Exemplar forensic scrip scholarship: Frank J. Tough (2013), *JAED* Vol. 8 No. 2 (`10.29173/jaed331`) + `MET-GAP-100` (CIRL Paper #81). |
+| `MET-TXT-034` | `MET-TXT-034_cihm_12890_IA_OCR.txt` | 215,506 | `dd749e88735b7e60…` | Early ethnohistorical primary baseline: La Vérendrye Journals (`1731–1743`), `MET-TXT-035` (Hind `1857–1860`), `MET-TXT-039` (Hornaday `1889` bison). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

@@ -1,5 +1,5 @@
 id: skill-bidirectional-graph-wiring
-campaign: turtle-island-ca-prairies-metis-master-litigation
+campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
 status: ACTIVE_SCAFFOLD
 description: Enforce 100% symmetric linked_vectors edges across YAML vector shards.
 generated_at: '2026-12-30T05:49:17Z'

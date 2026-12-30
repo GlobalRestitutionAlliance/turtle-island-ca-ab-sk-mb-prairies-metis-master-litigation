@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-TXT-023",
+  "filename": "MET-TXT-023_P007756_IA_OCR.txt",
+  "source_url": "https://archive.org/download/P007756/P007756_djvu.txt",
+  "final_url": "https://dn721909.ca.archive.org/0/items/P007756/P007756_djvu.txt",
+  "captured_at_utc": "2026-12-30T06:40:44Z",
+  "byte_size": 64237,
+  "sha256": "32a6dadbd034c535efc9d44c61c9be5aa0283724d3bfe5286ab1b68ed30f25a0",
+  "content_type": "text/plain; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "Rapport de Mgr Alex. Tache, Saint-Boniface (1887, IA OCR) — Oblate archive."
+}

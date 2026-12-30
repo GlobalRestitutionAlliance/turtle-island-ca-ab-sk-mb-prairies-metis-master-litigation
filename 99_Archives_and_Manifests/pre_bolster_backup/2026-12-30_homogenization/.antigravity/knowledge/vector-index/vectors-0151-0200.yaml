@@ -1,0 +1,2413 @@
+vector_index:
+  campaign: turtle-island-ca-prairies-metis-master-litigation
+  file_range: 0151-0200
+  total_vectors: 50
+  last_updated: '2026-12-30T07:33:01Z'
+  status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
+  vectors:
+  - vector_id: MET-VEC-0151
+    vector_name: 1930s-1950s RCMP Surveillance of Metis Organizers (James Brady & Malcolm Norris)
+    historical_date: 1930-1955
+    year_start: 1930
+    year_end: 1955
+    era: 'Era 10: Road Allowance Era, NRTA & Betterment Act (1922-1945)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: RCMP Security Service / Intelligence Branch monitored prominent Prairie Metis organizers — including James
+      P. Brady and Malcolm Norris — collecting political-surveillance dossiers under Cold War and anti-leftist pretexts (Brady
+      later disappeared mysteriously in northern Saskatchewan in 1967 with Cree colleague Absalom Halkett).
+    actors_implicated:
+    - RCMP Intelligence Branch
+    - James P. Brady
+    - Malcolm Norris
+    - Absalom Halkett
+    - L'Association des Metis de l'Alberta
+    follow_the_money: Federal policing resources deployed to monitor peaceful Indigenous self-determination advocacy.
+    motive_and_quid_pro_quo: Suppress socialist/cooperative Indigenous mobilization seen as threatening northern resource
+      stability.
+    beneficiaries_and_dispossessed: Chilled organizing; archival files remain partly subject to ATIA/Privacy Act review.
+    primary_source: LAC RG 18 / CSIS-RCMP Historical Files (ATIA target)
+    corroborating_sources:
+    - Murray Dobbin, The One-And-A-Half Men (secondary)
+    source_families:
+    - government_archive
+    - military_record
+    - secondary_historiography
+    bluebook_mcgill_citation: LAC RG 18 / RCMP Historical Intelligence Files (ATIA Request Pending) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0101
+    - MET-VEC-0141
+    - MET-VEC-0161
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7075e97a0fe574411d25b66985c6f5a9667bce7d0ae1cd4f6f0d1c912797b73d
+  - vector_id: MET-VEC-0152
+    vector_name: 1930-1950 Manitoba/SK/AB Crown Land Leaseholds & Oil-Sands Early Concessions
+    historical_date: 1930-1950
+    year_start: 1930
+    year_end: 1950
+    era: 'Era 10: Road Allowance Era, NRTA & Betterment Act (1922-1945)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Immediately after receiving natural-resource control under the 1930 NRTA, Alberta licensed early Athabasca
+      bituminous-sands extraction ventures (Abasand Oils, Bitumount, Oil Sands Ltd.), while Saskatchewan licensed northern
+      uranium/base-metal exploration (Beaverlodge/Flin Flon) — with zero Indigenous consultation or Metis equity.
+    actors_implicated:
+    - Alberta & Saskatchewan Crowns
+    - Hudson Bay Mining & Smelting (Flin Flon)
+    - Abasand Oils
+    - Eldorado Mining & Refining
+    follow_the_money: Early corporate mineral/oil-sands concessions transferred subterranean wealth out of northern Metis
+      territories.
+    motive_and_quid_pro_quo: Monetize post-1930 provincial resource patrimony to fund highway/debt servicing.
+    beneficiaries_and_dispossessed: 'Winners: early mining/oil-sands corporations and provincial royalty funds. Losers: northern
+      Metis and First Nations bearing tailings/toxic exposure.'
+    primary_source: Provincial Mines & Minerals Annual Reports (AB/SK/MB, 1930-1955)
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - provincial_archive
+    - corporate_financial
+    bluebook_mcgill_citation: AB/SK Dept. of Mines & Minerals Annual Reports (1930-1955) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0125
+    - MET-VEC-0127
+    - MET-VEC-0140
+    - MET-VEC-0164
+    - MET-VEC-0165
+    - MET-VEC-0210
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 346b2f58e978b152804e671103db1b92cd7fa408f921e310c9f790749703a951
+  - vector_id: MET-VEC-0153
+    vector_name: 1940-1960 Tuberculosis Sanatorium Removals (Fort Qu'Appelle, Clearwater Lake, Charles Camsell)
+    historical_date: 1940-1960
+    year_start: 1940
+    year_end: 1960
+    era: 'Era 10: Road Allowance Era, NRTA & Betterment Act (1922-1945)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Poverty, overcrowding, and lack of public sanitation drove devastating tuberculosis rates among Prairie Metis
+      and First Nations. Federal/provincial health authorities forcibly relocated patients hundreds/thousands of miles to
+      segregated sanatoria (e.g., Charles Camsell Indian Hospital Edmonton, Clearwater Lake MB, Fort Qu'Appelle SK) — separating
+      families, losing burial records, and subjecting patients to unequal medical standards.
+    actors_implicated:
+    - Department of National Health and Welfare
+    - Charles Camsell Hospital
+    - Provincial Sanatoria Boards
+    - Metis & First Nations Patients
+    follow_the_money: Underfunded northern preventative infrastructure contrasted with coercive segregated institutional spending.
+    motive_and_quid_pro_quo: Contain contagion without investing in equitable Indigenous housing, water, or nutrition.
+    beneficiaries_and_dispossessed: Severe family separation trauma and unmarked patient graves (parallel to residential school
+      accountability).
+    primary_source: National Health & Welfare Reports; TRC/MMIWG Context; Provincial Archives
+    corroborating_sources:
+    - Historical medical records
+    source_families:
+    - government_archive
+    - human_rights_report
+    bluebook_mcgill_citation: Canada, Dept. of National Health & Welfare Annual Reports (1945-1965) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0139
+    - MET-VEC-0155
+    - MET-VEC-0158
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 569645f5dd7a7127115112acd4942dacde55b815333bee77007c0a097781991e
+  - vector_id: MET-VEC-0154
+    vector_name: 1925-1950 Agricultural Mechanization & Wage Displacement of Metis Seasonal Labour
+    historical_date: 1925-1950
+    year_start: 1925
+    year_end: 1950
+    era: 'Era 10: Road Allowance Era, NRTA & Betterment Act (1922-1945)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Tractor mechanization, corporate farming consolidation, and declining fur prices eliminated seasonal threshing,
+      cordwood, and teamster jobs that had kept displaced road-allowance Metis households alive — forcing accelerating migration
+      into segregated urban fringes of Winnipeg, Regina, Saskatoon, Prince Albert, and Edmonton.
+    actors_implicated:
+    - Corporate Farms
+    - Urban Labour Markets (Winnipeg/Regina/Edmonton)
+    - Displaced Rural Metis
+    follow_the_money: Deepened rural-to-urban poverty transition without transitional housing or retraining.
+    motive_and_quid_pro_quo: Capital-intensive agricultural modernization displacing uncapitalized Indigenous labour.
+    beneficiaries_and_dispossessed: 'Winners: mechanized commercial farm owners. Losers: landless Metis rural working class.'
+    primary_source: Dominion Bureau of Statistics Census Monographs (1931-1951)
+    corroborating_sources:
+    - RCAP Vol. 4, Ch. 5
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: DBS Census Monographs, Prairie Labour & Agriculture (1931-1951) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0137
+    - MET-VEC-0147
+    - MET-VEC-0159
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: accff9b06afad959ed1a22afd7e04771c5bbe777e24f5aae11bf44d0cec4efb8
+  - vector_id: MET-VEC-0155
+    vector_name: 1883-1996 Prairie Residential, Boarding & Mission Day Schools — Metis Exclusion from IRSSA
+    historical_date: 1883-1996
+    year_start: 1883
+    year_end: 1996
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Thousands of Prairie Metis children attended Roman Catholic (Oblate/Grey Nun), Anglican, Methodist, and Presbyterian
+      residential, boarding, and day schools — including Lebret/Qu'Appelle, Ile-a-la-Crosse, Beauval, Lac La Biche, Camperville
+      (Pine Creek), Fort Vermilion, and St. Paul des Metis. Because Ottawa classified them outside 'Indian' status, the vast
+      majority of Metis-focused schools were EXCLUDED from the 2006 Indian Residential Schools Settlement Agreement (IRSSA),
+      forcing separate class actions (Day Schools 2019; Ile-a-la-Crosse 2026).
+    actors_implicated:
+    - Oblates of Mary Immaculate
+    - Grey Nuns
+    - Anglican/Methodist/Presbyterian Churches
+    - Government of Canada
+    - Governments of MB/SK/AB
+    - Metis Survivors
+    follow_the_money: Delayed settlement liabilities saved Crown/church budgets billions across decades; partial settlements
+      emerged only post-2019 (Day Schools) and 2026 (Ile-a-la-Crosse $92.14M).
+    motive_and_quid_pro_quo: Religious/state assimilation plus strict cost containment limiting IRSSA scope solely to federally
+      administered Indian Residential Schools.
+    beneficiaries_and_dispossessed: 'Winners (fiscal deferral): federal/provincial/church treasuries. Harmed: generations
+      of Metis survivors denied equal acknowledgment and compensation.'
+    primary_source: TRC Final Report, Vol. 3 (The Metis Experience, 2015); IRSSA (2006) Schedule E/F
+    corroborating_sources:
+    - Ile-a-la-Crosse Settlement Portal (MET-SRC-034)
+    source_families:
+    - human_rights_report
+    - church_institutional
+    - litigation_settlement
+    bluebook_mcgill_citation: Truth and Reconciliation Commission of Canada, Final Report, Vol. 3 (2015) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0035
+    - MET-VEC-0041
+    - MET-VEC-0129
+    - MET-VEC-0149
+    - MET-VEC-0150
+    - MET-VEC-0153
+    - MET-VEC-0156
+    - MET-VEC-0157
+    - MET-VEC-0158
+    - MET-VEC-0190
+    - MET-VEC-0203
+    - MET-VEC-0223
+    - MET-VEC-0225
+    source_artifact_id: MET-GAP-068
+    traceability_tier: 1
+    source_artifact_hash: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+    source_artifact_file: MET-GAP-068_TRC_Vol3_Metis_Experience_2015_IA.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-GAP-041
+    - MET-GAP-049
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-ALT-043: c26522771be2dbab9c3e81af58bf890433330fa2ba33ddb38c9ebd7946943b2e
+      MET-GAP-041: 8b882dac38e34fb07adfab7affc2addc2c903fddd06ac219a37e491f8215bd45
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ad24566baec122ad7ce4cdd20723afa671496a968d3cbec65777ee7fec3efaa1
+  - vector_id: MET-VEC-0156
+    vector_name: 1950-1976 Camperville, Beauval, Lac La Biche & Northern Metis Boarding Schools
+    historical_date: 1950-1976
+    year_start: 1950
+    year_end: 1976
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Provincial-federal-church partnerships ran northern boarding schools and hostels serving predominantly Metis
+      children (e.g., Camperville/Pine Creek MB, Beauval SK, Lac La Biche/Grouard AB, Green Lake SK, Timber Bay SK) well into
+      the late 20th century, replicating family separation, corporal punishment, and cultural/linguistic erasure.
+    actors_implicated:
+    - Roman Catholic Dioceses
+    - Oblates of Mary Immaculate
+    - Grey Nuns
+    - Provincial Education Ministries (MB/SK/AB)
+    - Northern Metis Students
+    follow_the_money: Ongoing church/provincial per-diem boarding grants with weak abuse oversight — audit files PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Provide cheap remote schooling through church contractors while maintaining assimilationist governance.
+    beneficiaries_and_dispossessed: Sustained systemic trauma feeding subsequent child-welfare removals.
+    primary_source: TRC Final Report Vol. 3; Provincial Archives (MB/SK/AB)
+    corroborating_sources:
+    - MNC / MN-S Survivor Advocacy Records
+    source_families:
+    - church_institutional
+    - human_rights_report
+    - provincial_archive
+    bluebook_mcgill_citation: TRC Final Report, Vol. 3 — Metis Residential/Boarding Schools (2015) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0150
+    - MET-VEC-0155
+    - MET-VEC-0158
+    source_artifact_id: MET-GAP-068
+    traceability_tier: 1
+    source_artifact_hash: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+    source_artifact_file: MET-GAP-068_TRC_Vol3_Metis_Experience_2015_IA.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-GAP-049
+    supporting_artifact_hashes:
+      MET-ALT-043: c26522771be2dbab9c3e81af58bf890433330fa2ba33ddb38c9ebd7946943b2e
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5c9117092bf8add3b2350711e63f62d895afc267a8969becd68fe5098be7d252
+  - vector_id: MET-VEC-0157
+    vector_name: 1951-1985 The 'Sixties Scoop' — Mass Provincial Removal of Metis & Indigenous Children
+    historical_date: 1951-1985
+    year_start: 1951
+    year_end: 1985
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Beginning after the 1951 Indian Act s. 88 amendment shifted child welfare to provincial agencies, provincial
+      Children's Aid societies apprehended tens of thousands of First Nations, Inuit, and Metis children into non-Indigenous
+      foster/adoptive homes across Canada, the U.S., and Europe. When Canada settled the 2018 Sixties Scoop class action (Brown
+      v. Canada, $875M+ context), **Metis and Non-Status children were EXCLUDED** — forcing separate ongoing litigation (e.g.,
+      Riddle/Metis Sixties Scoop claims).
+    actors_implicated:
+    - Provincial Child Welfare Agencies (MB/SK/AB)
+    - Government of Canada
+    - Children's Aid Societies
+    - Metis Sixties Scoop Survivors
+    follow_the_money: Exclusion from 2018 Federal Sixties Scoop Settlement Agreement left Metis survivors uncompensated —
+      ongoing class litigation status verify via counsel.
+    motive_and_quid_pro_quo: Colonial child-saving ideology penalizing poverty and road-allowance housing conditions rather
+      than funding family support.
+    beneficiaries_and_dispossessed: Severe loss of identity, kinship, Michif language, and mental health across generations.
+    primary_source: Brown v. Canada (AG), 2017 ONSC 251; Federal Sixties Scoop Settlement Agreement (2018)
+    corroborating_sources:
+    - MMIWG National Inquiry Final Report (2019)
+    source_families:
+    - judicial_docket
+    - litigation_settlement
+    - human_rights_report
+    bluebook_mcgill_citation: 'Brown v. Canada (AG), 2017 ONSC 251 (note: excludes Metis) [PENDING_PRIMARY_SOURCE]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0155
+    - MET-VEC-0158
+    - MET-VEC-0205
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b763c2dce56fcd958efd7951f87a6d1c5fd72d6764b478d874c5abf321d9c569
+  - vector_id: MET-VEC-0158
+    vector_name: 1960s-1980s Over-Representation in Child Welfare, Justice & Healthcare Disparities
+    historical_date: 1960-1985
+    year_start: 1960
+    year_end: 1985
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Longitudinal provincial corrections, foster-care, and morbidity data across Manitoba, Saskatchewan, and Alberta
+      show escalating Indigenous (including Metis) over-representation following the collapse of residential schools and expansion
+      of provincial child-apprehension and criminal-justice regimes — the 'school-to-foster-care-to-prison' continuum.
+    actors_implicated:
+    - Provincial Ministries of Justice & Family Services (MB/SK/AB)
+    - Correctional Service of Canada
+    - Metis Families
+    follow_the_money: Billions spent on carceral/apprehension systems rather than community housing, healing, or restitution.
+    motive_and_quid_pro_quo: Pathologize structural poverty produced by colonial dispossession.
+    beneficiaries_and_dispossessed: Perpetuated intergenerational trauma directly feeding MMIWG2S+ crisis.
+    primary_source: RCAP (1996); MMIWG Final Report (2019); R. v. Gladue (1999) structural context
+    corroborating_sources:
+    - Statistics Canada Juristat series
+    source_families:
+    - human_rights_report
+    - government_archive
+    bluebook_mcgill_citation: National Inquiry into MMIWG, Final Report (2019) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0153
+    - MET-VEC-0155
+    - MET-VEC-0156
+    - MET-VEC-0157
+    - MET-VEC-0196
+    - MET-VEC-0200
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 66a563fb4c8bb935ac0b360da19be3416585a247e61938af1a0401a020656727
+  - vector_id: MET-VEC-0159
+    vector_name: 1967 Founding of Manitoba Metis Federation (MMF) & Modern Red River Revitalization
+    historical_date: '1967'
+    year_start: 1967
+    year_end: 1967
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Metis Governance, Resistance & Treaties
+    description: Founded in 1967 by Red River Metis leaders (incl. Adam Cuthand, Angus Spence, later Yvon Dumont, David Chartrand),
+      the Manitoba Metis Federation (MMF) unified local communities across Manitoba, launched the historic 1981 Manitoba Act
+      s. 31 litigation culminating in MMF v. Canada, 2013 SCC 14, and eventually concluded the November 30, 2024 Red River
+      Metis Self-Government Treaty.
+    actors_implicated:
+    - Manitoba Metis Federation (MMF)
+    - Adam Cuthand
+    - Angus Spence
+    - Yvon Dumont
+    - David Chartrand
+    follow_the_money: Shifted from precarious federal core-funding grants to sustained treaty-negotiation capacity and independent
+      economic enterprises.
+    motive_and_quid_pro_quo: Restore collective self-government and enforce unfulfilled 1870 Manitoba Act constitutional promises.
+    beneficiaries_and_dispossessed: Premier litigation and governance vehicle for Red River Metis through Bill C-21 (2026).
+    primary_source: MMF Incorporation & Historical Charter (1967); MMF v. Canada (2013 SCC 14)
+    corroborating_sources:
+    - MMF Official Portal
+    source_families:
+    - metis_governance
+    - judicial_docket
+    bluebook_mcgill_citation: Manitoba Metis Federation Inc. Letters Patent (1967) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0154
+    - MET-VEC-0160
+    - MET-VEC-0166
+    - MET-VEC-0185
+    - MET-VEC-0219
+    - MET-VEC-0222
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f9ff83a6044bcc7adb3782505cd9803a78baa96ae8068fe4489094b259a3db68
+  - vector_id: MET-VEC-0160
+    vector_name: 1965-1975 Revival of Metis Society of Saskatchewan (MN-S) & Metis Association of Alberta (MNA)
+    historical_date: 1965-1975
+    year_start: 1965
+    year_end: 1975
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Metis Governance, Resistance & Treaties
+    description: Parallel to MMF, Saskatchewan reorganized the Metis Society of Saskatchewan (later Metis Nation—Saskatchewan,
+      MN-S, leaders incl. Howard Adams, Jim Sinclair) and Alberta strengthened the Metis Association of Alberta (later MNA
+      / Otipemisiwak Metis Government, leaders incl. Stan Daniels, Adrian Hope, Elmer Ghostkeeper) — alongside national umbrella
+      Native Council of Canada (1970, Harry Daniels).
+    actors_implicated:
+    - Metis Nation—Saskatchewan (MN-S)
+    - Howard Adams
+    - Jim Sinclair
+    - Metis Nation of Alberta (MNA)
+    - Stan Daniels
+    - Harry Daniels
+    - Native Council of Canada
+    follow_the_money: Relied on vulnerable federal Secretary of State / DIAND short-term grants subject to political cutoffs.
+    motive_and_quid_pro_quo: Reassert distinct Metis nationhood separate from federal Indian Act administration and press
+      constitutional patriation demands.
+    beneficiaries_and_dispossessed: Created the institutional backbone of modern Prairie Metis self-government and litigation.
+    primary_source: Provincial corporate charters; Otipemisiwak / MNC historical records (MET-SRC-031/033)
+    corroborating_sources:
+    - Native Council of Canada records
+    source_families:
+    - metis_governance
+    - human_rights_report
+    bluebook_mcgill_citation: Native Council of Canada & Prairie Metis Association Founding Documents (1965-1975) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0145
+    - MET-VEC-0159
+    - MET-VEC-0166
+    - MET-VEC-0167
+    - MET-VEC-0168
+    - MET-VEC-0195
+    source_artifact_id: MET-SRC-031
+    traceability_tier: 1
+    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-065
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bbe5e11f25f00764fd0551dc53f1fac7af8e1cc36e7d73aec251411ed5b311c2
+  - vector_id: MET-VEC-0161
+    vector_name: 1969 Federal White Paper (Statement on Indian Policy) — Assimilationist Threat
+    historical_date: '1969'
+    year_start: 1969
+    year_end: 1969
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Legislation & Omnibus Statutes
+    description: Prime Minister Pierre Trudeau and Minister Jean Chretien's 1969 White Paper proposed abolishing the Indian
+      Act, eliminating Indian status and reserves, terminating treaties, and transferring all Indigenous affairs to provinces
+      — mirroring Ottawa's existing erasure of Metis rights. Massive pan-Indigenous resistance (Harold Cardinal's Unjust Society)
+      killed the White Paper and ignited the constitutional-rights era.
+    actors_implicated:
+    - Prime Minister Pierre E. Trudeau
+    - Jean Chretien
+    - Department of Indian Affairs
+    - Harold Cardinal
+    - First Nations & Metis Leaders
+    follow_the_money: Proposed permanent extinguishment of federal treaty/fiduciary financial liabilities.
+    motive_and_quid_pro_quo: Liberal individualism aimed at dissolving collective Indigenous rights into uniform provincial
+      citizenship.
+    beneficiaries_and_dispossessed: 'Backfired politically: catalyzed Calder (1973) and the push culminating in s. 35 of the
+      Constitution Act, 1982.'
+    primary_source: Canada, Statement of the Government of Canada on Indian Policy (1969)
+    corroborating_sources:
+    - Harold Cardinal, The Unjust Society (1969)
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: Canada, Dept. of Indian Affairs, Statement on Indian Policy (1969) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0151
+    - MET-VEC-0162
+    - MET-VEC-0167
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 92562367312600b0bc8b1aa529cac953fe4970c0e2679921af501d8b697f88cc
+  - vector_id: MET-VEC-0162
+    vector_name: 1973 Calder v. BC & First Recognition of Pre-Existing Aboriginal Title
+    historical_date: '1973-01-31'
+    year_start: 1973
+    year_end: 1973
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: In Calder v. Attorney-General of British Columbia, [1973] S.C.R. 313, the Supreme Court of Canada split 3–3
+      on Nisga'a title yet unanimously accepted that Aboriginal title existed independently of European discovery and the
+      Royal Proclamation — forcing Canada to launch comprehensive land-claims policy (though initially excluding Metis from
+      comprehensive claims!).
+    actors_implicated:
+    - Supreme Court of Canada
+    - Nisga'a Nation
+    - Government of Canada
+    - Government of British Columbia
+    follow_the_money: Triggered billions in modern comprehensive treaties — while excluding Metis from the Comprehensive Land
+      Claims Policy (CLC) until decades later.
+    motive_and_quid_pro_quo: Judicial breakthrough challenging terra nullius and Crown charter assumptions.
+    beneficiaries_and_dispossessed: 'Winners: First Nations/Inuit comprehensive claims pathway. Gap: Prairie Metis remained
+      barred from federal CLC tables.'
+    primary_source: Calder v. Attorney-General of British Columbia, [1973] S.C.R. 313
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    bluebook_mcgill_citation: Calder v. British Columbia (AG), [1973] S.C.R. 313 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0021
+    - MET-VEC-0161
+    - MET-VEC-0167
+    - MET-VEC-0176
+    source_artifact_id: MET-SCC-009
+    traceability_tier: 1
+    source_artifact_hash: 924729bc7e55ceea2429e51486823e8bcaebb3436c8d52f650bb6cda99755507
+    source_artifact_file: MET-SCC-009_1973_0_SCR_0_313.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-063: a387f271d3233c573058f92c46489db4bd0c04113f9b2b94afcf2ac7d62247de
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f731ca56292321f5d63ba2348c2af47c94f238796584579ce5ae5c64308bfdbd
+  - vector_id: MET-VEC-0163
+    vector_name: 1960s-1970s Manitoba Hydro Churchill/Nelson River Diversion & Grand Rapids Flooding
+    historical_date: 1961-1976
+    year_start: 1961
+    year_end: 1976
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Manitoba Hydro built Grand Rapids Generating Station (1961-68) and the massive Churchill River Diversion
+      / Lake Winnipeg Regulation project (1970s), flooding vast northern boreal territories, destabilizing waterways, destroying
+      traplines, fisheries, and burial grounds of Cree and northern Metis communities (e.g., South Indian Lake, Easterville,
+      Moose Lake, Cross Lake). The 1977 Northern Flood Agreement compensated five First Nations — excluding neighbouring Metis
+      communities!
+    actors_implicated:
+    - Manitoba Hydro
+    - Government of Manitoba
+    - Government of Canada
+    - Five NFA First Nations
+    - Northern Manitoba Metis
+    follow_the_money: Multi-billion-dollar hydro-electricity export revenues (U.S. Midwest utilities) generated from flooded
+      northern waters — zero Metis royalty or NFA inclusion.
+    motive_and_quid_pro_quo: Power cheap industrial mining/urban grids and U.S. electricity exports while shifting ecological
+      destruction north.
+    beneficiaries_and_dispossessed: 'Winners: Manitoba Hydro, urban ratepayers, U.S. power buyers, industrial mines. Harmed:
+      Cree and excluded northern Metis communities.'
+    primary_source: Northern Flood Agreement (1977); Clean Environment Commission Reports
+    corroborating_sources:
+    - Manitoba Metis Federation historical records
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Northern Flood Agreement (Dec. 16, 1977, Man./Can./Man. Hydro) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0119
+    - MET-VEC-0140
+    - MET-VEC-0193
+    - MET-VEC-0211
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: e3d6314394a842ea7d7e6fa4b818e7b5b6d2f9b69d5aaf213f17ccf7fadfcf11
+  - vector_id: MET-VEC-0164
+    vector_name: 1967-1980 Athabasca Oil Sands Megaprojects (Suncor/GCOS & Syncrude Consortium)
+    historical_date: 1967-1980
+    year_start: 1967
+    year_end: 1980
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Commercial oil-sands mining began at Fort McMurray/Fort McKay with Great Canadian Oil Sands (Suncor, 1967)
+      and the Syncrude consortium (Imperial Oil, Cities Service, Atlantic Richfield, Gulf, plus federal/AB/ON public equity,
+      1978), transforming northern Alberta Metis traditional territories (Fort McKay, Conklin, Janvier, Fort Chipewyan) into
+      massive open-pit mines and tailings ponds without free, prior, and informed consent.
+    actors_implicated:
+    - Suncor Energy (GCOS)
+    - Syncrude Canada
+    - Imperial Oil
+    - Government of Alberta
+    - Government of Canada
+    - Fort McKay / Fort Chipewyan Metis
+    follow_the_money: Billions in cumulative capital investment and decades of royalty/corporate earnings — zero equitable
+      resource share held by displaced Metis communities.
+    motive_and_quid_pro_quo: Post-1973 energy-security push and Alberta resource-revenue maximization.
+    beneficiaries_and_dispossessed: 'Winners: multinational oil majors, provincial Heritage Trust Fund, federal taxes. Harmed:
+      Athabasca downstream Indigenous/Metis health, fisheries, and caribou habitats.'
+    primary_source: Alberta Energy Resources Conservation Board Approvals (1967-1980)
+    corroborating_sources:
+    - Fort McKay Metis / Otipemisiwak Metis Government
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Alberta ERCB Approvals — GCOS (1967) & Syncrude (1978) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0127
+    - MET-VEC-0152
+    - MET-VEC-0210
+    - MET-VEC-0213
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1e8169483207d508772213d7294a798a62cfefb4b06e94b51124923b4f347861
+  - vector_id: MET-VEC-0165
+    vector_name: 1970-1981 Potash Nationalization/Expansion & Northern Uranium (Saskatchewan)
+    historical_date: 1970-1981
+    year_start: 1970
+    year_end: 1981
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Saskatchewan created Potash Corporation of Saskatchewan (1975, later privatized/merged into Nutrien!) and
+      expanded northern uranium mining (Eldorado, Gulf Minerals, Cluff Lake/Key Lake — precursors to Cameco/Orano) across
+      northern Saskatchewan Metis and Dene homelands (La Loche, Buffalo Narrows, Beauval, Ile-a-la-Crosse corridors).
+    actors_implicated:
+    - PotashCorp (later Nutrien)
+    - Eldorado / Cameco Predecessors
+    - Orano / Amok Predecessors
+    - Government of Saskatchewan
+    - Northern SK Metis
+    follow_the_money: Massive multi-billion-dollar subsurface potash/uranium extraction under Crown mineral ownership (post-1930
+      NRTA).
+    motive_and_quid_pro_quo: Provincial industrial diversification and global nuclear/fertilizer export revenues.
+    beneficiaries_and_dispossessed: 'Winners: corporate successors (Nutrien, Cameco, Orano) and SK Treasury. Environmental/health
+      burden shifted onto northern Indigenous watersheds.'
+    primary_source: Bayda Commission (Cluff Lake Board of Inquiry, 1978); SK Mines Records
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: Saskatchewan, Cluff Lake Board of Inquiry Report (Bayda Commission, 1978) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0118
+    - MET-VEC-0140
+    - MET-VEC-0152
+    - MET-VEC-0195
+    - MET-VEC-0214
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7a07f22061ac51753c4f879feecdeb95fc5fbf14df33c60dd8ba15b66651fd62
+  - vector_id: MET-VEC-0166
+    vector_name: 1981 Filing of Dumont / MMF Statement of Claim (Manitoba Act s. 31 Litigation Begins)
+    historical_date: '1981-04-15'
+    year_start: 1981
+    year_end: 1981
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: After a century of dispossession, the Manitoba Metis Federation and individual Red River Metis plaintiffs
+      (including Yvon Dumont) commenced action in Manitoba Queen's Bench in April 1981 seeking declarations that Canada's
+      administration of Manitoba Act ss. 31–32 breached constitutional obligations — launching a **32-year legal marathon**
+      ending at the SCC in 2013.
+    actors_implicated:
+    - Manitoba Metis Federation (MMF)
+    - Yvon Dumont
+    - Attorney General of Canada
+    - Attorney General of Manitoba
+    follow_the_money: Decades of immense litigation costs borne by claimant polity fighting federal motion-to-strike delays
+      (incl. Dumont v. Canada, [1990] 1 S.C.R. 279).
+    motive_and_quid_pro_quo: Force constitutional accountability where political negotiation had failed for 111 years.
+    beneficiaries_and_dispossessed: Resulted ultimately in landmark 2013 SCC 14 declaratory victory.
+    primary_source: Dumont v. Canada (AG), [1990] 1 S.C.R. 279; MMF v. Canada, 2013 SCC 14
+    corroborating_sources:
+    - Manitoba Court of King's Bench docket history
+    source_families:
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: Dumont v. Canada (AG), [1990] 1 S.C.R. 279 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0159
+    - MET-VEC-0160
+    - MET-VEC-0185
+    source_artifact_id: MET-SCC-015
+    traceability_tier: 1
+    source_artifact_hash: 01ae443991b258bf751ccd9a9833b4619f98409f699cb58c0dc558ca852c593a
+    source_artifact_file: MET-SCC-015_1990scr1_279.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-031
+    supporting_artifact_hashes:
+      MET-ALT-031: 6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d07774d6b1df252d2cbee590cfe46621b96213a85cfeebfbd09a068acc7180b0
+  - vector_id: MET-VEC-0167
+    vector_name: 1982-04-17 Constitution Act, 1982, Section 35(1)-(2) — Explicit Recognition of Metis
+    historical_date: '1982-04-17'
+    year_start: 1982
+    year_end: 1982
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: After fierce lobbying by Harry Daniels, Jim Sinclair, and Prairie/national Indigenous delegations (after
+      s. 35 was momentarily stripped during the Nov 1981 Kitchen Accord and restored following massive protests!), the Constitution
+      Act, 1982 entrenched s. 35(1) recognizing and affirming 'existing aboriginal and treaty rights' and s. 35(2) explicitly
+      naming 'the Indian, Inuit and Metis peoples of Canada.' Yet s. 35 left the concrete content of Metis rights undefined
+      — forcing 40+ years of costly litigation.
+    actors_implicated:
+    - Harry Daniels
+    - Jim Sinclair
+    - Native Council of Canada
+    - Parliament of Canada / U.K.
+    - Provincial Premiers
+    - Metis Nation
+    follow_the_money: Constitutional anchor for all modern harvesting, consultation, and self-government claims — though no
+      automatic land/fiscal transfer enacted.
+    motive_and_quid_pro_quo: Historic minimum consensus enabling patriation while deferring substantive definitions to future
+      conferences (which failed 1983-87) and courts.
+    beneficiaries_and_dispossessed: Watershed legal foundation underpinning Powley, MMF, Daniels, and modern objections to
+      Bill C-39.
+    primary_source: Constitution Act, 1982, s. 35 (U.K., 1982, c. 11, Sch. B); DOJ Portal (MET-SRC-006)
+    corroborating_sources:
+    - Harry Daniels / NCC patriation archive
+    source_families:
+    - statutory_text
+    - metis_governance
+    - judicial_docket
+    bluebook_mcgill_citation: Constitution Act, 1982, being Sch. B to the Canada Act 1982 (U.K.), 1982, c. 11, s. 35 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0043
+    - MET-VEC-0160
+    - MET-VEC-0161
+    - MET-VEC-0162
+    - MET-VEC-0168
+    - MET-VEC-0169
+    - MET-VEC-0170
+    - MET-VEC-0177
+    - MET-VEC-0231
+    source_artifact_id: MET-ALT-013
+    traceability_tier: 1
+    source_artifact_hash: 2b016b8235aea043c5a58b3b2a1f944d5fc743c610ae70f37ece996c8ca7ce0b
+    source_artifact_file: MET-ALT-013_canada_act_1982_c_11_incl_schedule_b_constit.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-019
+    - MET-GAP-012
+    supporting_artifact_hashes:
+      MET-ALT-019: 7b1dfcf94a0b08df44f17e807eee2e94aed8ee46a2d29d848003363d0913097d
+      MET-GAP-012: 4e43f42a0eeffbce87275cb2f5ccc1a146e0d3285dbe868ee88775bc4753db56
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 808cea9426a10cb36d71db8f92886ba0007e3a417ba3d819efb96b3fe8803b2b
+  - vector_id: MET-VEC-0168
+    vector_name: 1983-03 Formation of the Metis National Council (MNC)
+    historical_date: '1983-03-08'
+    year_start: 1983
+    year_end: 1983
+    era: 'Era 11: Schools, Sixties Scoop & Constitutional Recognition (1946-1982)'
+    category: Metis Governance, Resistance & Treaties
+    description: Splitting from the Native Council of Canada over distinct historic Metis Nation representation at First Ministers'
+      Constitutional Conferences, Prairie Metis governing bodies (MMF, AMNSIS/MN-S, MAA/MNA, plus BC/ON affiliates later)
+      formed the Metis National Council (MNC) in March 1983 to assert historic Homeland nationhood — later experiencing major
+      internal realignment when MMF withdrew (2021) and MNO faced citizenship controversies.
+    actors_implicated:
+    - Metis National Council (MNC)
+    - MMF
+    - MN-S
+    - MNA
+    - MNO
+    - MNBC
+    follow_the_money: National advocacy and federal bilateral funding intermediary for 40+ years (including Canada-Metis Nation
+      Accord 2017).
+    motive_and_quid_pro_quo: Distinguish historic Red River / Prairie Metis Nation rights from broad non-status Indian coalitions.
+    beneficiaries_and_dispossessed: Central national voice in constitutional conferences, RCAP, UNDRIP Act, and 2026 Bill
+      C-39 objections.
+    primary_source: MNC Founding Resolution (March 1983); MNC Official Portal (MET-SRC-031)
+    corroborating_sources:
+    - MNO / Otipemisiwak Portals (MET-SRC-032/033)
+    source_families:
+    - metis_governance
+    - human_rights_report
+    - parliamentary_committee
+    bluebook_mcgill_citation: Metis National Council, Official Portal & Founding History (MET-SRC-031) [PUBLIC_CAPTURE_UNAUTHENTICATED]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0160
+    - MET-VEC-0167
+    - MET-VEC-0169
+    - MET-VEC-0198
+    - MET-VEC-0220
+    - MET-VEC-0236
+    source_artifact_id: MET-SRC-031
+    traceability_tier: 1
+    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-GAP-072
+    supporting_artifact_hashes:
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-GAP-072: ba63610f9ff77acbdbb775fc57f3b97bcecc49aaa9884587542497863dcb11d8
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 39cc75b92db163bec0be74edf1e238f293146f3f31ee2bf6a9cea80a71020fc7
+  - vector_id: MET-VEC-0169
+    vector_name: 1983-1987 First Ministers' Constitutional Conferences — Collapse of s. 35 Self-Government Accord
+    historical_date: 1983-1987
+    year_start: 1983
+    year_end: 1987
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: Four constitutionally mandated First Ministers' Conferences (1983, 1984, 1985, 1987) between Prime Ministers
+      Trudeau/Mulroney, provincial premiers, and Indigenous leaders (incl. MNC) ended in deadlock in March 1987 after provinces
+      (notably Alberta, Saskatchewan, BC, and Quebec concerns) refused to entrench an inherent right of Indigenous/Metis self-government.
+    actors_implicated:
+    - PM Pierre Trudeau
+    - PM Brian Mulroney
+    - Provincial Premiers (AB/SK/MB/BC/ON/QC)
+    - Metis National Council
+    - AFN
+    - ITK
+    follow_the_money: Postponed self-government treaties and land restitution for 35+ years.
+    motive_and_quid_pro_quo: Provinces feared losing resource royalties and regulatory jurisdiction over Crown lands.
+    beneficiaries_and_dispossessed: Forced Metis Nation from political negotiation into multi-decade court warfare.
+    primary_source: First Ministers' Conference on Aboriginal Constitutional Matters Transcripts (1983-87)
+    corroborating_sources:
+    - RCAP Final Report (1996)
+    source_families:
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: Federal-Provincial First Ministers' Conference Transcripts (1983-1987) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0167
+    - MET-VEC-0168
+    - MET-VEC-0170
+    - MET-VEC-0173
+    - MET-VEC-0174
+    - MET-VEC-0175
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0c2545f69cfa6574d2170263654834e7e2af4b29b3e156943381ad77fcd429a3
+  - vector_id: MET-VEC-0170
+    vector_name: 1982-1988 R. v. St. Jean / Early Prairie Harvesting Test Cases (Pre-Powley)
+    historical_date: 1982-1988
+    year_start: 1982
+    year_end: 1988
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Provincial game prosecutions against Prairie Metis harvesters continued immediately after 1982 (e.g., Ferguson,
+      McPherson, Horseman contexts), demonstrating provincial refusal to treat s. 35(2) as creating immediate harvesting rights
+      without SCC compulsion.
+    actors_implicated:
+    - Provincial Prosecutors (MB/SK/AB)
+    - Metis Harvesters
+    - Provincial Courts
+    follow_the_money: Criminal/regulatory fines, rifle/meat seizures, and legal defense costs.
+    motive_and_quid_pro_quo: Maintain provincial game licensing monopoly pending SCC ruling.
+    beneficiaries_and_dispossessed: Set evidentiary stage for Powley (2003 SCC 43) and Goodon (2008 MBPC 59).
+    primary_source: Provincial reporter series (verify exact citations before filing use)
+    corroborating_sources:
+    - R. v. Powley, 2003 SCC 43
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - metis_governance
+    bluebook_mcgill_citation: Pre-Powley Prairie Harvesting Jurisprudence [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0128
+    - MET-VEC-0167
+    - MET-VEC-0169
+    - MET-VEC-0177
+    - MET-VEC-0178
+    source_artifact_id: MET-GAP-065
+    traceability_tier: 1
+    source_artifact_hash: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    source_artifact_file: MET-GAP-065_RCAP_31761116493313_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bfa6c498e057b2093050d2c37957ed065b8173efdae11ffb43bec4d0c37de12f
+  - vector_id: MET-VEC-0171
+    vector_name: 1985 Reference re Manitoba Language Rights — Unconstitutionality of 1890 Repeal
+    historical_date: '1985-06-13'
+    year_start: 1985
+    year_end: 1985
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: Ninety-five years after Manitoba abolished French in violation of s. 23 of the Manitoba Act, 1870, the SCC
+      held in Reference re Manitoba Language Rights, [1985] 1 S.C.R. 721 that virtually all unilingual Manitoba statutes since
+      1890 were invalid (temporarily deemed valid while translated) — proving provincial governments systematically violated
+      the 1870 constitutional bargain with Red River Metis for nearly a century.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Government of Manitoba
+    - Franco-Manitobans & Red River Metis
+    - Attorney General of Canada
+    follow_the_money: Massive translation/re-enactment costs; zero retroactive damages for a century of lost bilingual schooling/civic
+      access.
+    motive_and_quid_pro_quo: Affirm constitutional supremacy of Manitoba Act, 1870 over unilateral provincial legislation.
+    beneficiaries_and_dispossessed: Crucial constitutional precedent bolstering enforceability of Manitoba Act promises (later
+      applied in MMF 2013).
+    primary_source: Reference re Manitoba Language Rights, [1985] 1 S.C.R. 721
+    corroborating_sources:
+    - Manitoba Act, 1870, s. 23
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - statutory_text
+    bluebook_mcgill_citation: Reference re Manitoba Language Rights, [1985] 1 S.C.R. 721 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0053
+    - MET-VEC-0111
+    - MET-VEC-0185
+    source_artifact_id: MET-SCC-017
+    traceability_tier: 1
+    source_artifact_hash: cb1eb3e1afc32e2005963e0729f36704d1dc20b16d195685b7c81e0fa1861559
+    source_artifact_file: MET-SCC-017_Re_Manitoba_Language_Rights_1985_1_SCR_721.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-011
+    - MET-GAP-065
+    - MET-SCC-016
+    supporting_artifact_hashes:
+      MET-GAP-011: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-SCC-016: 8580ed0f9289d42890d862d3a1ea5aba061357a22ae05ac7fd692b7603ff24bb
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2fb25366c636d078ccb268267b8a72107032f3a5521c05f30195078d3da8c2e3
+  - vector_id: MET-VEC-0172
+    vector_name: 1990 Alberta-Metis Settlements Accord & Metis Settlements Act (1.25M Acres)
+    historical_date: '1990-11-01'
+    year_start: 1990
+    year_end: 1990
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Alberta Metis Settlements & Provincial Regimes
+    description: Following the 1984 MacEwan Committee and prolonged Metis activism, Alberta enacted the Metis Settlements
+      Act (1990, R.S.A. 2000, c. M-14), transferring fee-simple surface title (approx. 1.25 million acres) for the 8 surviving
+      Settlements to the Metis Settlements General Council (MSGC) alongside a 17-year transitional funding accord ($310M context
+      — verify exact statute schedule!) and constitutional protection under the Alberta Act amendment. Subsurface minerals
+      remained Crown-owned with negotiated co-management/participation.
+    actors_implicated:
+    - Government of Alberta
+    - Metis Settlements General Council (MSGC)
+    - 8 Alberta Metis Settlements
+    - Alberta Legislature
+    follow_the_money: 1.25M acres fee-simple surface title + transitional Accord funding (~$310M historically reported; verify
+      statutory schedule PENDING_PRIMARY_SOURCE); subsurface minerals largely retained by Crown.
+    motive_and_quid_pro_quo: Replace paternalistic 1938 Betterment Act with durable municipal-style self-government while
+      safeguarding provincial subsurface sovereignty.
+    beneficiaries_and_dispossessed: Only legislated collective Metis land base in Canada — though later challenged/tested
+      in Cunningham (2011 SCC 37) and Peavine litigation.
+    primary_source: Metis Settlements Act, R.S.A. 2000, c. M-14; Alberta.ca (MET-SRC-029)
+    corroborating_sources:
+    - MSGC Official Records
+    source_families:
+    - statutory_text
+    - provincial_government
+    - metis_governance
+    bluebook_mcgill_citation: Metis Settlements Act, R.S.A. 2000, c. M-14 (Alta.) [PUBLIC_CAPTURE_UNAUTHENTICATED portal]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0143
+    - MET-VEC-0144
+    - MET-VEC-0182
+    source_artifact_id: MET-SRC-029
+    traceability_tier: 1
+    source_artifact_hash: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
+    source_artifact_file: MET-SRC-029_alberta_metis_settlements_legislation_history.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SCC-013
+    supporting_artifact_hashes:
+      MET-SCC-013: 0c17dc639d4ded87ca3ddf45e32a3c7e9f1ce4ec3f16266663ebafbb7986fec8
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 07a35f520efb32515d11ce059fe14aadf2d3b45b2d20931293b839157e442734
+  - vector_id: MET-VEC-0173
+    vector_name: 1992 House of Commons Resolution Recognizing Louis Riel & Charlottetown Accord Failure
+    historical_date: '1992'
+    year_start: 1992
+    year_end: 1992
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Metis Governance, Resistance & Treaties
+    description: In March 1992 Parliament passed a non-binding resolution recognizing Louis Riel's 'unique and historic role
+      as a founder of Manitoba' — without reversing his 1885 treason conviction. Later in October 1992 the Charlottetown Accord
+      (which included the Metis Nation Accord promising self-government, land base, and funding) was defeated in a national
+      referendum.
+    actors_implicated:
+    - Parliament of Canada
+    - PM Brian Mulroney
+    - Metis National Council
+    - Canadian Electorate
+    follow_the_money: Symbolic resolution carried zero fiscal restitution; defeat of Charlottetown Accord scrapped the Metis
+      Nation Accord.
+    motive_and_quid_pro_quo: Offer symbolic reconciliation while avoiding formal exoneration or binding constitutional amendment.
+    beneficiaries_and_dispossessed: Delayed substantive federal treaty negotiations for another three decades.
+    primary_source: House of Commons Resolution (Mar. 10, 1992); Charlottetown Accord (Aug. 28, 1992)
+    corroborating_sources:
+    - MNC Archives (MET-SRC-031)
+    source_families:
+    - parliamentary_legislation
+    - metis_governance
+    bluebook_mcgill_citation: House of Commons, Resolution on Louis Riel (Mar. 10, 1992) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0098
+    - MET-VEC-0169
+    - MET-VEC-0174
+    source_artifact_id: MET-SRC-031
+    traceability_tier: 1
+    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 753d9058934a86a5ce14e82e542e8d91222f318a59a9ae72a3e9779833ea0121
+  - vector_id: MET-VEC-0174
+    vector_name: 1996 Royal Commission on Aboriginal Peoples (RCAP) — Vol. 4, Ch. 5 Metis Perspectives
+    historical_date: '1996-11-21'
+    year_start: 1996
+    year_end: 1996
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: Canada's landmark five-volume Royal Commission on Aboriginal Peoples devoted Vol. 4, Ch. 5 exclusively to
+      Metis Perspectives — documenting Manitoba Act breaches, scrip fraud, road-allowance displacement, and recommending immediate
+      negotiation of Metis land bases, self-government, and inclusion in federal jurisdiction. Virtually all core RCAP Metis
+      recommendations went unimplemented for 20+ years.
+    actors_implicated:
+    - Royal Commission on Aboriginal Peoples
+    - Georges Erasmus
+    - Justice Rene Dussault
+    - Government of Canada
+    - Metis National Council
+    follow_the_money: Multi-million-dollar federal inquiry producing unimplemented blueprint for economic restitution and
+      self-government.
+    motive_and_quid_pro_quo: Restore legitimacy post-Oka Crisis (1990) without legally binding Cabinet execution timelines.
+    beneficiaries_and_dispossessed: Created canonical public-record evidentiary compendium cited extensively in Powley, MMF,
+      and Daniels.
+    primary_source: RCAP Final Report, Vol. 4, Ch. 5 (1996, Canada)
+    corroborating_sources:
+    - LAC / Government of Canada Publications
+    source_families:
+    - human_rights_report
+    - government_archive
+    bluebook_mcgill_citation: Report of the Royal Commission on Aboriginal Peoples, Vol. 4, Ch. 5 (1996) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0055
+    - MET-VEC-0111
+    - MET-VEC-0137
+    - MET-VEC-0169
+    - MET-VEC-0173
+    - MET-VEC-0177
+    - MET-VEC-0185
+    source_artifact_id: MET-GAP-065
+    traceability_tier: 1
+    source_artifact_hash: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    source_artifact_file: MET-GAP-065_RCAP_31761116493313_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-064
+    - MET-GAP-066
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-063: a387f271d3233c573058f92c46489db4bd0c04113f9b2b94afcf2ac7d62247de
+      MET-GAP-064: ac7fca66c4e880a68aafe88087b903303b3b5175fdad2989d7621c6c408b520f
+      MET-GAP-066: c83ddc5c198e2e171048f06862de784cf999467ea0b97175e63665d95507b846
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b8181560314f60e09cb014fc5d4183eecd07e31aae7cd70ad066462e62f0ee0b
+  - vector_id: MET-VEC-0175
+    vector_name: 1999-2002 Prairie Pipeline & Transmission Boom (Alliance Pipeline, Enbridge Expansions)
+    historical_date: 1999-2002
+    year_start: 1999
+    year_end: 2002
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Cross-Prairie natural gas and crude pipelines (e.g., Alliance Pipeline 2000, Enbridge Lakehead/Mainline expansions)
+      crossed historic Metis territories from northeast BC/Alberta across Saskatchewan and Manitoba under National Energy
+      Board approvals lacking robust Metis consultation standards prior to Haida Nation (2004).
+    actors_implicated:
+    - National Energy Board (now CER)
+    - Enbridge Inc.
+    - Alliance Pipeline
+    - TC Energy / TransCanada
+    - Prairie Metis
+    follow_the_money: Multi-billion-dollar hydrocarbon transit infrastructure with minimal/zero Metis equity participation.
+    motive_and_quid_pro_quo: Expand western fossil-fuel export capacity to U.S. Midwest markets.
+    beneficiaries_and_dispossessed: 'Winners: pipeline corporations and upstream producers. Unconsulted impact borne by Metis
+      harvesting corridors.'
+    primary_source: National Energy Board Decisions (1999-2002)
+    corroborating_sources:
+    - CER Regulatory Archive
+    source_families:
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: NEB Reasons for Decision — Alliance / Enbridge Projects (1999-2002) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0140
+    - MET-VEC-0143
+    - MET-VEC-0144
+    - MET-VEC-0169
+    - MET-VEC-0179
+    - MET-VEC-0191
+    - MET-VEC-0209
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ff9f271cd8570718cd17aa2358d8bde9d61e29fd302af3af56bd56f9ca127da2
+  - vector_id: MET-VEC-0176
+    vector_name: 1997-12-11 Delgamuukw v. British Columbia — Oral History & Aboriginal Title
+    historical_date: '1997-12-11'
+    year_start: 1997
+    year_end: 1997
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: In Delgamuukw v. British Columbia, [1997] 3 S.C.R. 1010, the SCC affirmed that oral histories must be placed
+      on an equal footing with written archival documents in Aboriginal-rights litigation and defined Aboriginal title as
+      an exclusive right to land itself — establishing the evidentiary foundation enabling Metis oral history and Michif testimony
+      in court.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Gitxsan & Wet'suwet'en Hereditary Chiefs
+    - British Columbia
+    - Canada
+    follow_the_money: Elevated evidentiary value of community memory against biased colonial written records.
+    motive_and_quid_pro_quo: Adapt common-law hearsay rules to accommodate Indigenous historical transmission.
+    beneficiaries_and_dispossessed: Foundational evidentiary authority for Prairie Metis litigation.
+    primary_source: Delgamuukw v. British Columbia, [1997] 3 S.C.R. 1010 (MET-SRC-022 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - secondary_historiography
+    bluebook_mcgill_citation: Delgamuukw v. British Columbia, [1997] 3 S.C.R. 1010 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0162
+    - MET-VEC-0177
+    - MET-VEC-0186
+    source_artifact_id: MET-SCC-008
+    traceability_tier: 1
+    source_artifact_hash: f3c39ac807fab1f5655d8ce551222225b316480742dfceb1c01595e91271510b
+    source_artifact_file: MET-SCC-008_1997scr3_1010.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-050
+    - MET-GAP-063
+    supporting_artifact_hashes:
+      MET-ALT-050: efb70ed5453c88a0f829d072740f0f0987a2b3673cf35454985662fd2b11858a
+      MET-GAP-063: a387f271d3233c573058f92c46489db4bd0c04113f9b2b94afcf2ac7d62247de
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1b9fbae314e5538819bda60672fec09bce1f759013016c69a5ec43aaa72be4a6
+  - vector_id: MET-VEC-0177
+    vector_name: 2003-09-19 R. v. Powley (2003 SCC 43) — Landmark Metis Rights & 10-Part Test
+    historical_date: '2003-09-19'
+    year_start: 2003
+    year_end: 2003
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: In R. v. Powley, 2003 SCC 43, [2003] 2 S.C.R. 207, the Supreme Court unanimously affirmed for the first time
+      that Metis are a distinct rights-bearing Indigenous people under s. 35(1)-(2), upholding Steve and Roddy Powley's moose-harvesting
+      acquittal near Sault Ste. Marie. The Court established the 10-part 'Powley test' (self-identification, ancestral connection
+      to a historic Metis community prior to effective European control, community acceptance) — creating both historic recognition
+      AND a steep community-by-community evidentiary burden.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Steve & Roddy Powley
+    - Metis Nation of Ontario
+    - Government of Ontario
+    - Attorney General of Canada
+    follow_the_money: Imposed high litigation/historical-research costs per localized community claim (site-specific proof
+      burden).
+    motive_and_quid_pro_quo: Recognize distinct Metis rights without opening broad nationwide identity claims.
+    beneficiaries_and_dispossessed: 'Winners: recognized historic Metis communities (Sault Ste. Marie, later SW Manitoba).
+      Friction: triggered restrictive identity/community-boundary litigation across Prairies.'
+    primary_source: R. v. Powley, 2003 SCC 43, [2003] 2 S.C.R. 207 (MET-SRC-013 pending capture)
+    corroborating_sources:
+    - MNO Portal (MET-SRC-032)
+    source_families:
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: R. v. Powley, 2003 SCC 43, [2003] 2 S.C.R. 207 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0012
+    - MET-VEC-0128
+    - MET-VEC-0167
+    - MET-VEC-0170
+    - MET-VEC-0174
+    - MET-VEC-0176
+    - MET-VEC-0178
+    - MET-VEC-0181
+    - MET-VEC-0184
+    source_artifact_id: MET-SCC-001
+    traceability_tier: 1
+    source_artifact_hash: 5112fa77a53f1f1e5519979d62394c6b002230a48521fc89cb9ef0ae334c0a5e
+    source_artifact_file: MET-SCC-001_2003scr2_207.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-SRC-032
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-SRC-032: 28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: fe1319bb7c8bbc068f501abc703ac78ade9ac58c97404d8c33bf914511ff5f20
+  - vector_id: MET-VEC-0178
+    vector_name: 2003-09-19 R. v. Blais (2003 SCC 44) — Adverse NRTA Exclusion of Manitoba Metis
+    historical_date: '2003-09-19'
+    year_start: 2003
+    year_end: 2003
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: Released the exact same day as Powley, R. v. Blais, 2003 SCC 44, [2003] 2 S.C.R. 236 unanimously held that
+      the term 'Indians' in paragraph 13 of Manitoba's 1930 Natural Resources Transfer Agreement (Constitution Act, 1930)
+      does NOT include Metis — denying Manitoba Metis the NRTA constitutional hunting defense. KEY ADVERSE PRECEDENT.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Ernest Blais
+    - Government of Manitoba
+    - Manitoba Metis Federation
+    follow_the_money: Left Manitoba Metis exposed to provincial game prosecutions until separate Powley community proofs (Goodon
+      2008).
+    motive_and_quid_pro_quo: Strict historicist reading separating 1930 statutory use of 'Indian' from modern s. 91(24) /
+      s. 35(2) meanings.
+    beneficiaries_and_dispossessed: Adverse precedent limiting automatic treaty/NRTA-based harvesting exemptions for Prairie
+      Metis.
+    primary_source: R. v. Blais, 2003 SCC 44, [2003] 2 S.C.R. 236 (MET-SRC-014 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - statutory_text
+    bluebook_mcgill_citation: R. v. Blais, 2003 SCC 44, [2003] 2 S.C.R. 236 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0128
+    - MET-VEC-0140
+    - MET-VEC-0170
+    - MET-VEC-0177
+    - MET-VEC-0181
+    - MET-VEC-0187
+    source_artifact_id: MET-SCC-002
+    traceability_tier: 1
+    source_artifact_hash: 87d1b17f77c07d1ca62c6ae62b1617fdff69419dd4db1a946bce982d663a2338
+    source_artifact_file: MET-SCC-002_2003scr2_236.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-012
+    - MET-GAP-065
+    supporting_artifact_hashes:
+      MET-ALT-012: ad4b4c833d7aa67cf938ce660fcdd0127bd402b21fdfeddb3980e869c83f8d1d
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d18ba94817c947dbdd7d6fa39c3f950b6f970f6c8d1aab845854ae52965628fb
+  - vector_id: MET-VEC-0179
+    vector_name: 2004-11-18 Haida Nation v. BC (2004 SCC 73) — Duty to Consult & Accommodate
+    historical_date: '2004-11-18'
+    year_start: 2004
+    year_end: 2004
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: In Haida Nation v. British Columbia (Minister of Forests), 2004 SCC 73, [2004] 3 S.C.R. 511, the SCC anchored
+      the Crown's duty to consult and accommodate in the **honour of the Crown**, triggered whenever the Crown has actual
+      or constructive knowledge of potential Aboriginal rights and contemplates executive conduct that might adversely affect
+      them — expressly non-delegable to corporations, though operational aspects may be assigned. Central pillar for challenging
+      Bill C-39 **implementation** permits and OICs.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Council of the Haida Nation
+    - Government of British Columbia
+    - Weyerhaeuser Co.
+    follow_the_money: Created mandatory consultation cost/timeline obligations — precisely what corporate lobbies and Bill
+      C-39's 1-year timeline seek to compress.
+    motive_and_quid_pro_quo: Prevent unilateral Crown/corporate degradation of asserted Indigenous rights pending final proof
+      or treaty.
+    beneficiaries_and_dispossessed: Cornerstone offensive authority for challenging Major Projects Office / CER / CNWA / IAA
+      decisions under Bill C-39.
+    primary_source: Haida Nation v. British Columbia (Minister of Forests), 2004 SCC 73 (MET-SRC-018 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - parliamentary_committee
+    bluebook_mcgill_citation: Haida Nation v. British Columbia (Minister of Forests), 2004 SCC 73 [PENDING_PRIMARY_SOURCE
+      PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0175
+    - MET-VEC-0186
+    - MET-VEC-0197
+    - MET-VEC-0231
+    - MET-VEC-0233
+    source_artifact_id: MET-SCC-005
+    traceability_tier: 1
+    source_artifact_hash: 2c3ea9821e6d09aa4d0d6c534786f0ae2e3bc5841535a9ad33581b008867be29
+    source_artifact_file: MET-SCC-005_2004scr3_511.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-074
+    supporting_artifact_hashes:
+      MET-GAP-063: a387f271d3233c573058f92c46489db4bd0c04113f9b2b94afcf2ac7d62247de
+      MET-GAP-074: 4180b4e08a23654af449894e8e1730aeea2874818bf55dd91e164135d476f72f
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0582969881e4bf65b0d2560705d6c116f0897a4d69d044b92bab517f7ade190a
+  - vector_id: MET-VEC-0180
+    vector_name: 2008-04-03 Canada (AG) v. Lameman (2008 SCC 14) — Adverse Limitations Precedent
+    historical_date: '2008-04-03'
+    year_start: 2008
+    year_end: 2008
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Criminal Code, Limitations & Statutory Shields
+    description: In Canada (AG) v. Lameman, 2008 SCC 14, [2008] 1 S.C.R. 372, the SCC struck out historic Beaver Lake/Papaschase
+      Treaty 8/6 land-surrender damages claims using Alberta's statutory limitation periods — establishing a formidable defense
+      against monetary damages for 19th-century dispossession (later tempered ONLY for **declaratory relief** in MMF 2013
+      and Shot Both Sides 2024!). KEY ADVERSE PRECEDENT.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Papaschase / Lameman Plaintiffs
+    - Attorney General of Canada
+    - Government of Alberta
+    follow_the_money: Immunized billions in historic Crown breach damages claims through summary-judgment limitations bars.
+    motive_and_quid_pro_quo: Enforce finality and evidentiary-staleness policies favoring Crown/corporate defendants.
+    beneficiaries_and_dispossessed: Adverse precedent requiring counsel to pair any damages claim with equitable/fraud tolling
+      AND non-barred declaratory relief.
+    primary_source: Canada (AG) v. Lameman, 2008 SCC 14 (MET-SRC-023 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    bluebook_mcgill_citation: Canada (AG) v. Lameman, 2008 SCC 14 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0135
+    - MET-VEC-0185
+    - MET-VEC-0207
+    source_artifact_id: MET-SCC-014
+    traceability_tier: 1
+    source_artifact_hash: ffec334ace5a17ee4174580a07ccca04465a7ec4e4fc1d480a0a283589c891a5
+    source_artifact_file: MET-SCC-014_2008scr1_372.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 35077b062b1b9a89b47dc6ecc0ade471b06c42cc1a648fe20b21453d47db31be
+  - vector_id: MET-VEC-0181
+    vector_name: 2008-05-05 R. v. Goodon (2008 MBPC 59) — Southwest Manitoba Metis Regional Community
+    historical_date: '2008-05-05'
+    year_start: 2008
+    year_end: 2008
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Manitoba Provincial Court Judge John Combs acquitted Metis harvester William Goodon of hunting ring-necked
+      duck without a licence, holding that the historic Metis community of southwestern Manitoba (extending across Turtle
+      Mountain/Red River/Pembina/Manitoba corridors) met the Powley test — adopting a **regional, mobile** historic community
+      model rather than narrow municipal borders.
+    actors_implicated:
+    - William Goodon
+    - Manitoba Metis Federation
+    - Government of Manitoba
+    - Judge John Combs
+    follow_the_money: Opened practical harvesting recognition across southern Manitoba without requiring single-town proof.
+    motive_and_quid_pro_quo: Reconcile Powley's community requirement with historic Prairie Metis mobility and bison-hunt
+      geography.
+    beneficiaries_and_dispossessed: Key pro-Metis Prairie precedent (contrasted later with Hirsekorn 2013 ABCA 242).
+    primary_source: R. v. Goodon, 2008 MBPC 59
+    corroborating_sources:
+    - Manitoba Provincial Court / CanLII
+    source_families:
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: R. v. Goodon, 2008 MBPC 59 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0128
+    - MET-VEC-0177
+    - MET-VEC-0178
+    - MET-VEC-0184
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ad8bb9728913671f9cea5d76c4f4f2bd49156e70739431de2bebdc9a07165bee
+  - vector_id: MET-VEC-0182
+    vector_name: 2011-07-21 Alberta v. Cunningham (2011 SCC 37) — Metis Settlements Membership Boundaries
+    historical_date: '2011-07-21'
+    year_start: 2011
+    year_end: 2011
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Alberta Metis Settlements & Provincial Regimes
+    description: In Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37, [2011] 2 S.C.R. 670,
+      the SCC upheld provisions of Alberta's Metis Settlements Act barring dual membership as both a Metis Settlement member
+      and an Indian Act status Indian — holding under Charter s. 15(2) that the distinction constituted an ameliorative program
+      preserving distinct Metis identity and culture.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Peavine Metis Settlement
+    - Cunningham Claimants
+    - Government of Alberta
+    follow_the_money: Protected Settlement land-base governance from boundary dilution while highlighting painful statutory
+      Indian-vs-Metis bifurcation.
+    motive_and_quid_pro_quo: Safeguard distinct Metis collective land governance under s. 15(2) Charter deference.
+    beneficiaries_and_dispossessed: Complex precedent affirming Metis distinctiveness alongside continued status-boundary
+      friction.
+    primary_source: Alberta (Aboriginal Affairs and Northern Development) v. Cunningham, 2011 SCC 37 (MET-SRC-015 pending
+      capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - provincial_government
+    bluebook_mcgill_citation: Alberta v. Cunningham, 2011 SCC 37 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0071
+    - MET-VEC-0172
+    source_artifact_id: MET-SCC-013
+    traceability_tier: 1
+    source_artifact_hash: 0c17dc639d4ded87ca3ddf45e32a3c7e9f1ce4ec3f16266663ebafbb7986fec8
+    source_artifact_file: MET-SCC-013_2011scr2_670.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-029
+    supporting_artifact_hashes:
+      MET-SRC-029: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 546ea65e0d594e0a93856fee13ed0f865f510227d6006aa8dc1a8ad992a3c4b9
+  - vector_id: MET-VEC-0183
+    vector_name: 2007-09-13 UNDRIP Adoption (A/RES/61/295) & Canada's Initial 'NO' Vote
+    historical_date: '2007-09-13'
+    year_start: 2007
+    year_end: 2010
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: The UN General Assembly adopted the UN Declaration on the Rights of Indigenous Peoples (UNDRIP, Sept 13,
+      2007) by 144–4 — with **Canada one of only four states voting NO** (alongside US, Australia, NZ), objecting specifically
+      to Free, Prior and Informed Consent (FPIC, Arts. 19, 32) and restitution (Art. 28). Canada issued a qualified endorsement
+      in 2010 and removed objector status only in 2016.
+    actors_implicated:
+    - United Nations General Assembly
+    - Government of Canada (Harper Cabinet)
+    - Indigenous Peoples Globally
+    - Metis National Council
+    follow_the_money: Protected domestic resource-permitting discretion from international FPIC scrutiny for nearly a decade.
+    motive_and_quid_pro_quo: Prevent FPIC from impeding pipeline, mining, hydro, and oil-sands development approvals.
+    beneficiaries_and_dispossessed: Eventual political reversal led to Canada's UNDRIP Act, 2021 — now directly at issue against
+      Bill C-39 (2026).
+    primary_source: UNGA Res. 61/295 (Sept. 13, 2007) (MET-SRC-035 pending capture)
+    corroborating_sources:
+    - UN Official Voting Records
+    source_families:
+    - international_law
+    - human_rights_report
+    bluebook_mcgill_citation: UNDRIP, G.A. Res. 61/295, U.N. Doc. A/RES/61/295 (Sept. 13, 2007) [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0188
+    - MET-VEC-0196
+    - MET-VEC-0201
+    - MET-VEC-0216
+    - MET-VEC-0238
+    source_artifact_id: MET-GAP-028
+    traceability_tier: 1
+    source_artifact_hash: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+    source_artifact_file: MET-GAP-028_primary.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-006
+    supporting_artifact_hashes:
+      MET-ALT-006: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 329d595f2bb60924fed82c382a358d31331eea37ce9633f26d9d2458fd85420d
+  - vector_id: MET-VEC-0184
+    vector_name: 2013-07-09 R. v. Hirsekorn (2013 ABCA 242) — Narrowing Historic Metis Community Proof in AB
+    historical_date: '2013-07-09'
+    year_start: 2013
+    year_end: 2013
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: The Alberta Court of Appeal upheld Garry Hirsekorn's conviction for hunting near Cypress Hills/Medicine Hat
+      without a licence, holding that mobile bison-hunting presence did not meet Powley's site-specific historic community
+      threshold in southern Alberta (leave to appeal to SCC refused). Adverse Prairie precedent contrasting with Manitoba's
+      broader regional Goodon test.
+    actors_implicated:
+    - Alberta Court of Appeal
+    - Garry Hirsekorn
+    - Metis Nation of Alberta
+    - Government of Alberta
+    follow_the_money: Restricted southern Alberta Metis harvesting access across oil/gas and ranching zones.
+    motive_and_quid_pro_quo: Tighten spatial evidentiary requirements for mobile Plains Metis communities.
+    beneficiaries_and_dispossessed: Adverse appellate precedent creating Prairie-wide patchworks in harvesting rights.
+    primary_source: R. v. Hirsekorn, 2013 ABCA 242, leave to appeal ref'd [2013] S.C.C.A. No. 354
+    corroborating_sources:
+    - CanLII / ABCA
+    source_families:
+    - judicial_docket
+    bluebook_mcgill_citation: R. v. Hirsekorn, 2013 ABCA 242 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0177
+    - MET-VEC-0181
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 88022bdd1a6b2d75041a0358c76927f7df4ed60498dea2cb3a2e59ed1b38e134
+  - vector_id: MET-VEC-0185
+    vector_name: 2013-03-08 Manitoba Metis Federation Inc. v. Canada (2013 SCC 14) — Dishonour of the Crown
+    historical_date: '2013-03-08'
+    year_start: 2013
+    year_end: 2013
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: In a historic 6–2 decision (Chief Justice McLachlin & Justice Karakatsanis), the Supreme Court of Canada
+      declared that **the federal Crown failed to implement the 1.4-million-acre land-grant obligation in s. 31 of the Manitoba
+      Act, 1870 diligently and with the honour of the Crown** — citing 15-year delays, erratic eligibility/allotment rules,
+      and failure to prevent rampant scrip/speculation losses. Crucially, the Court held that **limitations and laches do
+      NOT bar declaratory relief** seeking to vindicate ongoing Crown honour.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Manitoba Metis Federation (MMF)
+    - Attorney General of Canada
+    - Chief Justice Beverley McLachlin
+    - Justice Andromache Karakatsanis
+    follow_the_money: No monetary damages awarded (declaratory remedy only) — creating political/constitutional obligation
+      to negotiate, leading directly to the Nov 30, 2024 Red River Metis Treaty.
+    motive_and_quid_pro_quo: Preserve judicial integrity and reconciliation by granting a non-time-barred declaration without
+      reopening third-party Winnipeg Torrens land titles.
+    beneficiaries_and_dispossessed: Crown jewel precedent for ALL Prairie Metis litigation — overcoming Lameman limitations
+      bars for declaratory relief.
+    primary_source: Manitoba Metis Federation Inc. v. Canada (AG), 2013 SCC 14, [2013] 1 S.C.R. 623 (MET-SRC-016 pending capture)
+    corroborating_sources:
+    - MMF Portal; SCC Decisions
+    source_families:
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: Manitoba Metis Federation Inc. v. Canada (AG), 2013 SCC 14 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0058
+    - MET-VEC-0136
+    - MET-VEC-0159
+    - MET-VEC-0166
+    - MET-VEC-0171
+    - MET-VEC-0174
+    - MET-VEC-0180
+    - MET-VEC-0192
+    - MET-VEC-0207
+    - MET-VEC-0221
+    - MET-VEC-0222
+    source_artifact_id: MET-SCC-003
+    traceability_tier: 1
+    source_artifact_hash: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+    source_artifact_file: MET-SCC-003_2013_SCC_14.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-011
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-GAP-011: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c678e172483aa375aeba4cf18b3313b5a86768948f72669e61bbe1d9040acd70
+  - vector_id: MET-VEC-0186
+    vector_name: 2014-06-26 Tsilhqot'in Nation v. BC (2014 SCC 44) — First Declaration of Aboriginal Title
+    historical_date: '2014-06-26'
+    year_start: 2014
+    year_end: 2014
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: Unanimously granting Canada's first declaration of Aboriginal title (~1,750 sq km), the SCC clarified that
+      proving sufficient, continuous, and exclusive occupation gives Indigenous nations the right to proactively control land
+      use — and strengthened the Sparrow/Delgamuukw justification test against Crown infringement.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Tsilhqot'in Nation
+    - Government of British Columbia
+    - Taseko Mines
+    follow_the_money: Raised legal risk/cost for extractive projects proceeding without consent in unextinguished territories.
+    motive_and_quid_pro_quo: Operationalize Delgamuukw title doctrine.
+    beneficiaries_and_dispossessed: Comparative benchmark for evaluating whether historic Metis title claims survive faulty/fraudulent
+      scrip extinguishment.
+    primary_source: Tsilhqot'in Nation v. British Columbia, 2014 SCC 44 (MET-SRC-021 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - secondary_historiography
+    bluebook_mcgill_citation: Tsilhqot'in Nation v. British Columbia, 2014 SCC 44 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0176
+    - MET-VEC-0179
+    source_artifact_id: MET-SCC-007
+    traceability_tier: 1
+    source_artifact_hash: 5b701156fcfe58d02d85b283debe481d5ec4647afce9ab0a26df48f29048cac6
+    source_artifact_file: MET-SCC-007_2014_SCC_44.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 631f6577510ff0ec37760ba92fc6823122eb033da2027610d5b1cec645a3547d
+  - vector_id: MET-VEC-0187
+    vector_name: 2016-04-14 Daniels v. Canada (2016 SCC 12) — Metis Are s. 91(24) 'Indians'
+    historical_date: '2016-04-14'
+    year_start: 2016
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: Ending 149 years of federal-provincial jurisdictional buck-passing since Confederation (1867), a unanimous
+      9–0 Supreme Court held in Daniels v. Canada, 2016 SCC 12, [2016] 1 S.C.R. 99 that **both Metis and Non-Status Indians
+      fall under federal Parliament's exclusive jurisdiction in s. 91(24) of the Constitution Act, 1867** — eliminating Ottawa's
+      legal excuse for ignoring Metis health, housing, education, and treaty demands.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Harry Daniels (posthumously)
+    - Congress of Aboriginal Peoples
+    - Attorney General of Canada
+    - Justice Rosalie Abella
+    follow_the_money: Eliminated constitutional barrier to federal program/funding parity — note Court declined to grant 2nd/3rd
+      declarations on fiduciary duty/consultation as already settled elsewhere.
+    motive_and_quid_pro_quo: Resolve longstanding 'jurisdictional wasteland' leaving Metis stranded between Ottawa and provinces.
+    beneficiaries_and_dispossessed: Landmark victory unlocking post-2016 federal bilateral negotiations (though implementation
+      remains contested).
+    primary_source: Daniels v. Canada (Indian Affairs and Northern Development), 2016 SCC 12 (MET-SRC-017 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - human_rights_report
+    - secondary_historiography
+    bluebook_mcgill_citation: Daniels v. Canada, 2016 SCC 12 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0043
+    - MET-VEC-0071
+    - MET-VEC-0139
+    - MET-VEC-0178
+    - MET-VEC-0198
+    - MET-VEC-0205
+    source_artifact_id: MET-SCC-004
+    traceability_tier: 1
+    source_artifact_hash: b8e991e74e5f78d95ad480a69a803c8ed0215c133c8bee064d0b5d74973796ee
+    source_artifact_file: MET-SCC-004_2016_SCC-CSC_12.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-065
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0ce0f450ca7648e57a098417561f11c15f61abd1eb23f31e1815d77d367b6b0b
+  - vector_id: MET-VEC-0188
+    vector_name: 2012-06-29 Bill C-38 — Jobs, Growth and Long-term Prosperity Act (S.C. 2012, c. 19)
+    historical_date: '2012-06-29'
+    year_start: 2012
+    year_end: 2012
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Legislation & Omnibus Statutes
+    description: Introduced by Finance Minister Jim Flaherty as a 450+ page omnibus budget bill, Bill C-38 repealed the Canadian
+      Environmental Assessment Act, enacted restrictive federal review timelines (CEAA 2012), gutted the Fisheries Act, and
+      gutted the historic Navigable Waters Protection Act (renaming it Navigation Protection Act and stripping protections
+      from thousands of lakes and rivers across the Prairies). DIRECT 2012 OMNIBUS PREDECESSOR TO BILL C-39 (2026).
+    actors_implicated:
+    - Parliament of Canada
+    - PM Stephen Harper
+    - Jim Flaherty
+    - National Energy Board
+    - Pipeline & Mining Lobbies
+    follow_the_money: Slashed federal environmental-review costs and timelines to accelerate oilsands/pipeline exports (Northern
+      Gateway, Energy East, Kinder Morgan).
+    motive_and_quid_pro_quo: 'Omnibus speed: bundle sweeping environmental rollbacks into budget legislation to curtail parliamentary
+      scrutiny and Indigenous opposition.'
+    beneficiaries_and_dispossessed: 'Winners: pipeline, mining, and hydro proponents. Sparked Idle No More movement (2012-13)
+      and the Mikisew Cree (2018) challenge.'
+    primary_source: Jobs, Growth and Long-term Prosperity Act, S.C. 2012, c. 19 (MET-SRC-010 pending capture)
+    corroborating_sources:
+    - Bill C-39 Genealogy Compendium
+    source_families:
+    - statutory_text
+    - parliamentary_legislation
+    bluebook_mcgill_citation: Jobs, Growth and Long-term Prosperity Act, S.C. 2012, c. 19 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0183
+    - MET-VEC-0189
+    - MET-VEC-0194
+    - MET-VEC-0197
+    - MET-VEC-0199
+    - MET-VEC-0226
+    - MET-VEC-0231
+    - MET-VEC-0234
+    source_artifact_id: MET-ALT-007
+    traceability_tier: 1
+    source_artifact_hash: 182190842e7191a284955d05735de01b2f87152969ae555affb6a80e7141d53a
+    source_artifact_file: MET-ALT-007_bill_c_38_41_1_royal_assent_full_text_jobs_g.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 4b440249478250e06f7d93a1b0ab8c45a60a2592a0f89592834587c729559032
+  - vector_id: MET-VEC-0189
+    vector_name: 2012-12 to 2013-02 Idle No More & Bill C-45 Omnibus Second Wave
+    historical_date: 2012-12
+    year_start: 2012
+    year_end: 2013
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Legislation & Omnibus Statutes
+    description: Following Bill C-38, Ottawa passed Bill C-45 (Jobs and Growth Act, 2012, S.C. 2012, c. 31), further narrowing
+      Navigable Waters protections and weakening reserve surrender votes. Indigenous women organizers (incl. Cree/First Nations/Metis
+      allies) launched Idle No More across Prairie cities — foreshadowing Indigenous pushback to Bill C-5 (2025) and Bill
+      C-39 (2026).
+    actors_implicated:
+    - Parliament of Canada
+    - Idle No More Movement
+    - Prairie First Nations & Metis Allies
+    follow_the_money: Accelerated infrastructure/waterway deregulations without Indigenous co-development.
+    motive_and_quid_pro_quo: Continue omnibus regulatory streamlining.
+    beneficiaries_and_dispossessed: Directly generated the Mikisew Cree litigation (ultimately decided 2018 SCC 40).
+    primary_source: Jobs and Growth Act, 2012, S.C. 2012, c. 31
+    corroborating_sources:
+    - Historical press & legal records
+    source_families:
+    - statutory_text
+    - metis_governance
+    bluebook_mcgill_citation: Jobs and Growth Act, 2012, S.C. 2012, c. 31 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0188
+    - MET-VEC-0197
+    - MET-VEC-0226
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 887706dc82f4e02b0973c8c72eeb016db07de190990e723029aebed26c573146
+  - vector_id: MET-VEC-0190
+    vector_name: 2015-06 Truth and Reconciliation Commission (TRC) — Metis Volume & 94 Calls to Action
+    historical_date: '2015-06-02'
+    year_start: 2015
+    year_end: 2015
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: The TRC released its Final Report (incl. Vol. 3 on Metis residential-school experiences) and 94 Calls to
+      Action — calling for UNDRIP adoption/implementation (Calls 43–44), repudiation of Doctrine of Discovery (Call 45), and
+      full funding/justice parity. Slow implementation persisted into 2026.
+    actors_implicated:
+    - Truth and Reconciliation Commission
+    - Justice Murray Sinclair
+    - Government of Canada
+    - Churches
+    - Metis Survivors
+    follow_the_money: Substantial unrealized funding gap in health, language, justice, and missing-children initiatives.
+    motive_and_quid_pro_quo: Truth-telling mandate following 2006 IRSSA (which excluded Ile-a-la-Crosse).
+    beneficiaries_and_dispossessed: Established moral/evidentiary benchmark cited against Bill C-39.
+    primary_source: TRC Final Report & 94 Calls to Action (2015)
+    corroborating_sources:
+    - NCTR Archives (University of Manitoba)
+    source_families:
+    - human_rights_report
+    - secondary_historiography
+    bluebook_mcgill_citation: TRC Final Report & Calls to Action (2015) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0155
+    - MET-VEC-0201
+    - MET-VEC-0225
+    source_artifact_id: MET-GAP-068
+    traceability_tier: 1
+    source_artifact_hash: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+    source_artifact_file: MET-GAP-068_TRC_Vol3_Metis_Experience_2015_IA.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-ALT-048
+    - MET-GAP-049
+    supporting_artifact_hashes:
+      MET-ALT-043: c26522771be2dbab9c3e81af58bf890433330fa2ba33ddb38c9ebd7946943b2e
+      MET-ALT-048: 3521d989be90eafd96c0d5977aed1e4fadc7294bbadd575e187b0cad845c2ae8
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a32ce9ffcf9ac3efa5398246ee065b27841810a19b9f0c5d0bc304f65722f2c0
+  - vector_id: MET-VEC-0191
+    vector_name: 2012-2016 Enbridge Line 3 Replacement, Keystone XL & Energy East Pipeline Reviews
+    historical_date: 2012-2016
+    year_start: 2012
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Major Prairie pipeline expansions (Enbridge Line 3 across AB/SK/MB, TC Energy Keystone XL, Energy East proposals)
+      triggered contested NEB hearings over Metis watershed, bison/caribou, and rice/medicinal-plant harvesting impacts —
+      with uneven consultation budgets.
+    actors_implicated:
+    - Enbridge Inc.
+    - TC Energy (TransCanada)
+    - National Energy Board
+    - Prairie Metis Governing Bodies
+    follow_the_money: Multi-billion-dollar pipeline infrastructure traversing historic Red River & Saskatchewan Metis corridors.
+    motive_and_quid_pro_quo: Expand heavy-crude egress from Alberta oil sands to U.S. Gulf/Midwest and eastern refineries.
+    beneficiaries_and_dispossessed: 'Winners: midstream/upstream oil companies. Ongoing ecological/spill risk borne by Prairie
+      watersheds.'
+    primary_source: NEB Decisions (OH-002-2015 Line 3); CER Archives
+    corroborating_sources:
+    - MMF / MN-S Intervention Submissions
+    source_families:
+    - corporate_financial
+    - metis_governance
+    - government_archive
+    bluebook_mcgill_citation: NEB Reasons for Decision OH-002-2015 (Line 3 Replacement) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0175
+    - MET-VEC-0194
+    - MET-VEC-0202
+    - MET-VEC-0209
+    - MET-VEC-0210
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 6cef2c1c7ec67e7e6d032d2949e99b6b3044eb30ad4e652ecf9f92a96ffa21e5
+  - vector_id: MET-VEC-0192
+    vector_name: 2013-2016 Supreme Court Intervention Strategy & MMF–Canada Bilateral Framework
+    historical_date: 2013-2016
+    year_start: 2013
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Following MMF v. Canada (2013 SCC 14), Ottawa initially dragged its feet for three years until the 2015 election
+      shifted federal policy; Canada and MMF signed a Memorandum of Understanding on advancing reconciliation (May 2016) followed
+      by the 2016 Framework Agreement — initiating 8 years of negotiations culminating in the Nov 2024 Treaty.
+    actors_implicated:
+    - Manitoba Metis Federation
+    - Government of Canada (CIRNAC)
+    - David Chartrand
+    follow_the_money: Modest negotiation-table funding vs. deferred land/restitution settlement.
+    motive_and_quid_pro_quo: Respond politically to binding 2013 SCC 14 declaration without reopening third-party land titles.
+    beneficiaries_and_dispossessed: Direct precursor to 2024 Red River Metis Treaty and Bill C-21 (2026).
+    primary_source: MMF-Canada MOU (May 27, 2016) & Framework Agreement (Nov. 15, 2016)
+    corroborating_sources:
+    - CIRNAC public releases
+    source_families:
+    - metis_governance
+    - government_archive
+    bluebook_mcgill_citation: Canada-MMF Framework Agreement (Nov. 15, 2016) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0185
+    - MET-VEC-0204
+    - MET-VEC-0221
+    - MET-VEC-0222
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 028d9132acf0e3777c013b7ec53230ecb805e84f73299d2a6c3e4360dd594a18
+  - vector_id: MET-VEC-0193
+    vector_name: 2011-2016 Manitoba Hydro Keeyask & Bipole III Transmission Line Litigation
+    historical_date: 2011-2016
+    year_start: 2011
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Manitoba Hydro advanced the Keeyask Generating Station (695 MW) and Bipole III high-voltage transmission
+      line across western/central Manitoba, sparking contentious MMF challenges over duty to consult, cumulative northern
+      river damage, and unequal benefit agreements (MMF later withdrew/litigated specific Bipole III accords).
+    actors_implicated:
+    - Manitoba Hydro
+    - Government of Manitoba
+    - Manitoba Metis Federation
+    - Clean Environment Commission
+    follow_the_money: Multi-billion-dollar hydro/transmission buildout across Manitoba Metis harvesting zones; verify exact
+      project cost in Manitoba Hydro Annual Reports.
+    motive_and_quid_pro_quo: Deliver renewable export electricity southward while bypassing east-side boreal UNESCO opposition.
+    beneficiaries_and_dispossessed: Illustrates persistent consultation-vs-infrastructure tension before modern Bill C-39
+      fast-tracking.
+    primary_source: Manitoba Clean Environment Commission Reports (Keeyask / Bipole III)
+    corroborating_sources:
+    - Manitoba Metis Federation
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Manitoba Clean Environment Commission, Keeyask & Bipole III Reports (2013-2014) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0163
+    - MET-VEC-0211
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 73d7c5c5c980172909962c29d5130e67bd4c5cd63c86dcd4aecc10bae3538af7
+  - vector_id: MET-VEC-0194
+    vector_name: 2012-2016 Federal Cutbacks to Metis Research, CAP & Health Knowledge Programs
+    historical_date: 2012-2016
+    year_start: 2012
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Tax, Fiscal & Intergenerational Wealth Transfer
+    description: Funding reductions and reorganization of Aboriginal health/policy intermediaries (incl. defunding of National
+      Aboriginal Health Organization, 2012) impaired independent Prairie Metis epidemiological and archival research capacity
+      right as major pipeline/oil-sands hearings escalated.
+    actors_implicated:
+    - Government of Canada
+    - National Aboriginal Health Organization
+    - Metis Governing Bodies
+    follow_the_money: Eroded evidentiary capacity during regulatory hearings.
+    motive_and_quid_pro_quo: Fiscal austerity reducing Indigenous data-sovereignty institutions.
+    beneficiaries_and_dispossessed: Heightened reliance on provincial/corporate proponent-funded environmental studies.
+    primary_source: Federal Budget & Health Canada Announcements (2012)
+    corroborating_sources:
+    - MNC Policy Archives
+    source_families:
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: Federal Budget 2012 — Health/Aboriginal Organization Funding Changes [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0188
+    - MET-VEC-0191
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 9fda9f863ff0a774a736094379e22f1b73bd0df8296eafe7b8a46d9b2d2f5f53
+  - vector_id: MET-VEC-0195
+    vector_name: 2014-2016 Metis Nation—Saskatchewan (MN-S) Federal Funding Suspension & Governance Crisis
+    historical_date: 2014-2016
+    year_start: 2014
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Federal suspension of core operational funding to MN-S (2014-2016) amid internal governance disputes paralyzed
+      Saskatchewan Metis representation and consultation capacity across Uranium, Potash, and Pipeline projects until elections
+      restored recognition in 2017.
+    actors_implicated:
+    - Aboriginal Affairs and Northern Development Canada (AANDC)
+    - Metis Nation—Saskatchewan (MN-S)
+    - Saskatchewan Metis Citizens
+    follow_the_money: Two-year funding interruption weakening consultation participation.
+    motive_and_quid_pro_quo: Federal oversight lever conditioning Indigenous governance funds on administrative compliance.
+    beneficiaries_and_dispossessed: Demonstrated fragility of non-statutorily-entrenched Indigenous governments reliant on
+      discretionary Crown funding.
+    primary_source: AANDC/INAC Public Notices & MN-S Court Proceedings (2014-2016)
+    corroborating_sources:
+    - Saskatchewan press archives
+    source_families:
+    - government_archive
+    - metis_governance
+    - press_archive
+    bluebook_mcgill_citation: MN-S v. Canada / Governance Suspension Records (2014-2016) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0160
+    - MET-VEC-0165
+    - MET-VEC-0214
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7837db2779f32febf9be156e4058c40940869b42614b5ace689eab0929620a78
+  - vector_id: MET-VEC-0196
+    vector_name: 2015-2016 Inter-American Commission on Human Rights (IACHR) Canada Monitoring Context
+    historical_date: 2015-2016
+    year_start: 2015
+    year_end: 2016
+    era: 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: Under OAS membership and the American Declaration of the Rights and Duties of Man (1948) — noting candidly
+      Canada has NOT ratified the American Convention on Human Rights or accepted Inter-American Court jurisdiction — IACHR
+      thematic reports (e.g., Missing & Murdered Indigenous Women, extractive-industry impacts) documented systemic Canadian
+      breaches affecting Indigenous/Metis communities.
+    actors_implicated:
+    - Inter-American Commission on Human Rights (IACHR)
+    - Organization of American States
+    - Government of Canada
+    - Indigenous/Metis Women
+    follow_the_money: Reputational/diplomatic pressure mechanism lacking binding monetary enforcement inside Canada.
+    motive_and_quid_pro_quo: Provide independent regional human-rights record where domestic courts impose limitation/parliamentary-sovereignty
+      bars.
+    beneficiaries_and_dispossessed: Primary international forum mapped in 04_International_Tribunals/.
+    primary_source: American Declaration (1948, MET-SRC-036 pending); IACHR Canada Thematic Reports
+    corroborating_sources:
+    - OAS/IACHR Portal
+    source_families:
+    - international_law
+    - human_rights_report
+    bluebook_mcgill_citation: American Declaration of the Rights and Duties of Man (1948, OAS) [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0158
+    - MET-VEC-0183
+    - MET-VEC-0200
+    - MET-VEC-0216
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 099081ebc9437168d38416e4f29185d68e7e4433050861e5882ba8e618a76914
+  - vector_id: MET-VEC-0197
+    vector_name: 2018-10-11 Mikisew Cree First Nation v. Canada (2018 SCC 40) — Legislative Consultation Bar
+    historical_date: '2018-10-11'
+    year_start: 2018
+    year_end: 2018
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: Challenging Harper's 2012 omnibus bills C-38 and C-45, a 7–2 Supreme Court held in Mikisew Cree First Nation
+      v. Canada (Governor General in Council), 2018 SCC 40 that **the constitutional duty to consult under Haida Nation does
+      NOT apply to the law-making/legislative process** (citing separation of powers and parliamentary sovereignty). **CRITICAL
+      ADVERSE PRECEDENT FOR BILL C-39** — compelling counsel to target **executive/administrative implementation** (OIC Regions
+      of National Interest, CNWA exemptions, CER/IAA permits) and **declaratory/UNDRIP Act s. 5 consistency** rather than
+      parliamentary drafting alone.
+    actors_implicated:
+    - Supreme Court of Canada
+    - Mikisew Cree First Nation
+    - Governor General in Council / Canada
+    - First Nations & Metis Interveners
+    follow_the_money: Insulated fast-track omnibus legislation from pre-enactment Haida injunctions.
+    motive_and_quid_pro_quo: Preserve parliamentary sovereignty and executive policy-drafting latitude.
+    beneficiaries_and_dispossessed: Sharp legal constraint defining exact litigation architecture needed against Bill C-39
+      (S.C. 2026, c. 36).
+    primary_source: Mikisew Cree First Nation v. Canada (Governor General in Council), 2018 SCC 40 (MET-SRC-019 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - parliamentary_committee
+    - secondary_historiography
+    bluebook_mcgill_citation: Mikisew Cree First Nation v. Canada, 2018 SCC 40 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0135
+    - MET-VEC-0179
+    - MET-VEC-0188
+    - MET-VEC-0189
+    - MET-VEC-0226
+    - MET-VEC-0231
+    - MET-VEC-0238
+    source_artifact_id: MET-SCC-006
+    traceability_tier: 1
+    source_artifact_hash: 4d38c7341f4e7edfb2164f348326c39e2e949741aa8e564a160e9ed7c805091b
+    source_artifact_file: MET-SCC-006_2018_SCC-CSC_40.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-076
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-GAP-076: 0bad208359802ff30f7d302abb1ce5da8a20c83b72fd26768afe833500bd8dd7
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5c3fadf99e601852748a1863b94827e08921d859d92318118b660d34ddedb630
+  - vector_id: MET-VEC-0198
+    vector_name: 2017-04-13 Canada–Metis Nation Accord (Bilateral Sub-Accords & Housing/Health Funding)
+    historical_date: '2017-04-13'
+    year_start: 2017
+    year_end: 2021
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Ottawa signed the Canada–Metis Nation Accord with MNC and governing members establishing annual Crown-Metis
+      Nation Summits and dedicated distinctions-based funding streams (housing, early learning, health, economic development)
+      — yet explicitly excluding enforceable land restitution or veto authority over major resource projects.
+    actors_implicated:
+    - Government of Canada (PM Justin Trudeau)
+    - MNC
+    - MMF
+    - MN-S
+    - MNA
+    - MNO
+    - MNBC
+    follow_the_money: Multi-year distinctions-based programmatic funding envelopes (verify exact Public Accounts totals PENDING_PRIMARY_SOURCE)
+      — far below historic land-dispossession scale.
+    motive_and_quid_pro_quo: Operationalize post-Daniels political relationship without binding land/treaty settlements.
+    beneficiaries_and_dispossessed: Built institutional capacity while exposing governance fractures (2021 MMF withdrawal
+      from MNC).
+    primary_source: Canada–Metis Nation Accord (Apr. 13, 2017)
+    corroborating_sources:
+    - MNC / MMF / Otipemisiwak Portals
+    source_families:
+    - metis_governance
+    - government_archive
+    bluebook_mcgill_citation: Canada-Metis Nation Accord (Apr. 13, 2017) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0168
+    - MET-VEC-0187
+    - MET-VEC-0204
+    - MET-VEC-0219
+    - MET-VEC-0220
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: be2dc402e531afaff2a17821f7219cab114c099a34ecda8f5545031d421582dc
+  - vector_id: MET-VEC-0199
+    vector_name: 2019-06-21 Impact Assessment Act (S.C. 2019, c. 28) & Canadian Energy Regulator Act
+    historical_date: '2019-06-21'
+    year_start: 2019
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Legislation & Omnibus Statutes
+    description: Bill C-69 replaced Harper's CEAA 2012 and NEB with the Impact Assessment Act (IAA) and Canadian Energy Regulator
+      (CER), adding mandatory Indigenous-rights/UNDRIP/gender-based analysis factors — **later partially struck down as unconstitutional
+      federal overreach in Reference re Impact Assessment Act, 2023 SCC 23**, amended in Budget 2024, and then **drastically
+      compressed to a 1-year target by Bill C-39 (2026)**!
+    actors_implicated:
+    - Parliament of Canada
+    - Impact Assessment Agency of Canada
+    - Canadian Energy Regulator
+    - Alberta (challenge)
+    - Indigenous Nations
+    follow_the_money: Regulated billions in Prairie energy, mine, rail, and hydro proposals.
+    motive_and_quid_pro_quo: Balance climate/Indigenous legitimacy against industry predictability.
+    beneficiaries_and_dispossessed: Created the exact statutory scaffold subsequently hollowed out by Bill C-5 (2025) and
+      Bill C-39 (2026).
+    primary_source: Impact Assessment Act, S.C. 2019, c. 28, s. 1 (MET-SRC-011 pending); 2023 SCC 23
+    corroborating_sources:
+    - DOJ Laws Portal
+    source_families:
+    - statutory_text
+    - judicial_docket
+    bluebook_mcgill_citation: Impact Assessment Act, S.C. 2019, c. 28; Reference re Impact Assessment Act, 2023 SCC 23 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0188
+    - MET-VEC-0212
+    - MET-VEC-0226
+    - MET-VEC-0232
+    source_artifact_id: MET-ALT-008
+    traceability_tier: 1
+    source_artifact_hash: 8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907
+    source_artifact_file: MET-ALT-008_bill_c_69_42_1_royal_assent_full_text_impact.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SCC-012
+    supporting_artifact_hashes:
+      MET-SCC-012: 3aa24635d5c5b3d8856c03a80f885064d139221daba15444df26d658dac74fc2
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a1598cf3e9610af9e29896925708f87f436e5a2105aa1a3c23836380fb2d8015
+  - vector_id: MET-VEC-0200
+    vector_name: 2019-06-03 MMIWG National Inquiry Final Report — Structural Colonial Harm Finding
+    historical_date: '2019-06-03'
+    year_start: 2019
+    year_end: 2019
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: The National Inquiry into Missing and Murdered Indigenous Women and Girls documented disproportionate violence
+      against First Nations, Inuit, and Metis women, girls, and 2SLGBTQQIA people — linking extractive work-camps, pipeline
+      corridors, child-welfare removals, and poverty directly to systemic human-rights violations and issuing 231 Calls for
+      Justice (including Metis-specific mandates).
+    actors_implicated:
+    - National Inquiry into MMIWG
+    - Government of Canada
+    - Provincial Governments
+    - Extractive Industries
+    - Metis Women & Families
+    follow_the_money: Identified severe infrastructure/policing/housing deficits around resource corridors.
+    motive_and_quid_pro_quo: Address systemic violence tied to historic dispossession and extractive boomtowns.
+    beneficiaries_and_dispossessed: Direct evidentiary link between accelerated resource corridors (Bill C-39) and Indigenous
+      women's safety.
+    primary_source: 'Reclaiming Power and Place: Final Report of the National Inquiry into MMIWG (2019)'
+    corroborating_sources:
+    - Les Femmes Michif Otipemisiwak
+    source_families:
+    - human_rights_report
+    - metis_governance
+    bluebook_mcgill_citation: National Inquiry into MMIWG, Reclaiming Power and Place (2019) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0158
+    - MET-VEC-0196
+    - MET-VEC-0201
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 9d3cebafb06b70184384bf67dcc1fe8376033cd6b7601f104baa15240b6b7207

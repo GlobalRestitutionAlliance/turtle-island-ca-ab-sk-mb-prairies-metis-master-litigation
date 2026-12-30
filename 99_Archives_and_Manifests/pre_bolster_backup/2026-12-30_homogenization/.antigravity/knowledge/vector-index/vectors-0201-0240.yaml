@@ -1,0 +1,2098 @@
+vector_index:
+  campaign: turtle-island-ca-prairies-metis-master-litigation
+  file_range: 0201-0240
+  total_vectors: 40
+  last_updated: '2026-12-30T07:33:01Z'
+  status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
+  vectors:
+  - vector_id: MET-VEC-0201
+    vector_name: 2021-06-21 UNDRIP Act (Bill C-15, S.C. 2021, c. 14) — Section 5 Alignment Mandate
+    historical_date: '2021-06-21'
+    year_start: 2021
+    year_end: 2021
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: Parliament enacted the United Nations Declaration on the Rights of Indigenous Peoples Act (S.C. 2021, c.
+      14). **Section 5** mandates that the Government of Canada 'must, in consultation and cooperation with Indigenous peoples,
+      take all measures necessary to ensure that the laws of Canada are consistent with the Declaration.' **Section 6** requires
+      an Action Plan (released June 2023). Crucially, MNC, MNO, and Otipemisiwak Metis Government argue Bill C-39 (2026) squarely
+      violated s. 5 co-development obligations.
+    actors_implicated:
+    - Parliament of Canada
+    - Department of Justice Canada
+    - Metis National Council
+    - AFN
+    - ITK
+    - Indigenous Nations
+    follow_the_money: Established statutory standard (not yet self-executing veto) measuring federal legislative fidelity
+      to FPIC and restitution.
+    motive_and_quid_pro_quo: Domestically implement UNDRIP commitments (Call to Action 43) following TRC Final Report.
+    beneficiaries_and_dispossessed: Central statutory weapon invoked against Bill C-5 (2025) and Bill C-39 (2026) — pending
+      judicial interpretation of s. 5 justiciability.
+    primary_source: United Nations Declaration on the Rights of Indigenous Peoples Act, S.C. 2021, c. 14 (MET-SRC-009 pending
+      capture)
+    corroborating_sources:
+    - DOJ UNDRIP Action Plan (2023)
+    source_families:
+    - statutory_text
+    - international_law
+    - metis_governance
+    bluebook_mcgill_citation: UNDRIP Act, S.C. 2021, c. 14, ss. 5-7 (Can.) [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0183
+    - MET-VEC-0190
+    - MET-VEC-0200
+    - MET-VEC-0216
+    - MET-VEC-0226
+    - MET-VEC-0236
+    - MET-VEC-0238
+    source_artifact_id: MET-ALT-006
+    traceability_tier: 1
+    source_artifact_hash: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+    source_artifact_file: MET-ALT-006_bill_c_15_43_2_royal_assent_full_text_undrip.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-050
+    - MET-GAP-028
+    supporting_artifact_hashes:
+      MET-ALT-050: efb70ed5453c88a0f829d072740f0f0987a2b3673cf35454985662fd2b11858a
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2f6d79296f642bc5d7c884678d1a0bed42348216243e94d3ea5a8688c520235c
+  - vector_id: MET-VEC-0202
+    vector_name: 2019-2023 Trans Mountain Expansion (TMX) — Federal Crown Buyout & Prairie Corridor
+    historical_date: 2018-2024
+    year_start: 2018
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: After private owner Kinder Morgan stalled amid legal/regulatory opposition, the **Government of Canada purchased
+      the Trans Mountain pipeline (2018) for $4.5B** and spent **~$34B total CAD** (publicly reported PBO/TMC cost escalations
+      — verify exact final Audited Financial Statements PENDING_PRIMARY_SOURCE) completing TMX across Alberta into BC — illustrating
+      extreme federal capital willingness to force energy corridors across Indigenous territories when private capital balks.
+    actors_implicated:
+    - Trans Mountain Corporation (Federal Crown)
+    - Kinder Morgan
+    - Government of Canada
+    - Alberta Metis & First Nations
+    follow_the_money: $4.5B acquisition + multi-tens-of-billions federal construction spend (verify exact TMC FY2024-25 audited
+      total) vs. minimal fraction spent settling historic Metis land claims.
+    motive_and_quid_pro_quo: Secure Pacific-tidewater heavy-crude export capacity despite climate, marine, and consultation
+      opposition.
+    beneficiaries_and_dispossessed: 'Winners: upstream Alberta oil producers and bondholders. Exposed glaring fiscal double
+      standard against unresolved Metis restitution.'
+    primary_source: Trans Mountain Corp. Audited Financials; PBO Reports (2020-2024)
+    corroborating_sources:
+    - CER Regulatory Filings
+    source_families:
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: Parliamentary Budget Officer, Trans Mountain Pipeline Valuation Reports [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0191
+    - MET-VEC-0210
+    - MET-VEC-0215
+    - MET-VEC-0226
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2b01be9bf7db3b156749fbf70c3515fa6af70874caa296f8ef7e0c4188139d93
+  - vector_id: MET-VEC-0203
+    vector_name: 2019 Federal Indian Day Schools Settlement — Exclusion of Provincial/Metis Boarding Schools
+    historical_date: '2019'
+    year_start: 2019
+    year_end: 2021
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Following McLean v. Canada (2019 FC 1075), Ottawa settled federally operated Indian Day Schools (~$1.47B+
+      context) — yet provincially run or pre-Confederation church-run Metis boarding schools (like Ile-a-la-Crosse, 1860-1976)
+      remained carved out, perpetuating unequal survivor access.
+    actors_implicated:
+    - Government of Canada
+    - Federal Court of Canada
+    - Day School Survivors
+    - Excluded Metis Boarding-School Survivors
+    follow_the_money: Carve-out left Saskatchewan/Manitoba/Alberta Metis boarding-school survivors litigating until 2026.
+    motive_and_quid_pro_quo: Limit settlement class strictly to Schedule K federally listed Indian Day Schools.
+    beneficiaries_and_dispossessed: Set precedent forcing Saskatchewan & Canada to settle Ile-a-la-Crosse separately in 2025-26.
+    primary_source: McLean v. Canada, 2019 FC 1075
+    corroborating_sources:
+    - Ile-a-la-Crosse Settlement Portal (MET-SRC-034)
+    source_families:
+    - judicial_docket
+    - litigation_settlement
+    bluebook_mcgill_citation: McLean v. Canada, 2019 FC 1075 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0041
+    - MET-VEC-0155
+    - MET-VEC-0225
+    source_artifact_id: MET-SRC-034
+    traceability_tier: 1
+    source_artifact_hash: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
+    source_artifact_file: MET-SRC-034_official_ile_a_la_crosse_boarding_school_class_a.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-068
+    supporting_artifact_hashes:
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1172d10aa1a63922752c7d342b7871efc6871fd5fd11a0a8eeda6dad4a8d7b3d
+  - vector_id: MET-VEC-0204
+    vector_name: 2019-2024 Self-Government Recognition & Implementation Agreements (MNA/MNO/MN-S)
+    historical_date: 2019-2024
+    year_start: 2019
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Ottawa signed initial Metis Government Recognition and Self-Government Agreements (MGRSA) in June 2019 (updated
+      Feb 2023) with MNA (Otipemisiwak Metis Government), MNO, and MN-S, recognizing internal governance jurisdiction (citizenship,
+      elections, operations) — deliberately deferring land restitution and treaty harvesting claims.
+    actors_implicated:
+    - CIRNAC
+    - Otipemisiwak Metis Government (MNA)
+    - Metis Nation—Saskatchewan (MN-S)
+    - Metis Nation of Ontario (MNO)
+    follow_the_money: Focused on internal governance recognition without land-base transfer or resource-royalty sharing.
+    motive_and_quid_pro_quo: Deliver incremental federal reconciliation milestones without resolving historic Prairie land
+      liabilities.
+    beneficiaries_and_dispossessed: Led directly to Bill C-53 (2023, died on order paper) — fiercely contested by First Nations
+      and MMF.
+    primary_source: MGRSAs (June 2019; Feb. 2023); Otipemisiwak / MNO portals (MET-SRC-032/033)
+    corroborating_sources:
+    - CIRNAC public releases
+    source_families:
+    - metis_governance
+    - government_archive
+    bluebook_mcgill_citation: Canada–MNA/MNO/MN-S Metis Government Recognition and Self-Government Agreements (2019/2023)
+      [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0192
+    - MET-VEC-0198
+    - MET-VEC-0206
+    - MET-VEC-0208
+    - MET-VEC-0220
+    source_artifact_id: MET-SRC-033
+    traceability_tier: 1
+    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c8017f870fdf4d5dd0b3d200d88ee29fa04f1e2ef2310e5885d862fd211f8762
+  - vector_id: MET-VEC-0205
+    vector_name: 2017-2024 Metis Child Welfare & Bill C-92 (S.C. 2019, c. 24) Implementation
+    historical_date: 2019-2024
+    year_start: 2019
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Enacted June 2019 (upheld unanimously in Reference re An Act respecting First Nations, Inuit and Metis children,
+      youth and families, 2024 SCC 5), Bill C-92 affirmed inherent Indigenous jurisdiction (including Metis) over child and
+      family services — yet chronic underfunding left Prairie Metis agencies fighting provincial/federal fiscal parity battles.
+    actors_implicated:
+    - Parliament of Canada
+    - Supreme Court of Canada
+    - MMF / MN-S / MNA
+    - Provincial Family Services Ministries
+    follow_the_money: Recognized jurisdiction without mandatory statutory funding formula matching full historical trauma
+      need.
+    motive_and_quid_pro_quo: Reverse Sixties Scoop/millennium scoop apprehension crisis legally.
+    beneficiaries_and_dispossessed: Constitutional win affirming inherent Metis self-government jurisdiction under s. 35 (valuable
+      analogy for Bill C-21 & resource governance).
+    primary_source: S.C. 2019, c. 24; Reference re Bill C-92, 2024 SCC 5
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - statutory_text
+    - judicial_docket
+    bluebook_mcgill_citation: Reference re An Act respecting First Nations, Inuit and Metis children, youth and families,
+      2024 SCC 5 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0157
+    - MET-VEC-0187
+    - MET-VEC-0222
+    source_artifact_id: MET-SCC-011
+    traceability_tier: 1
+    source_artifact_hash: 0ecbb9212bed648e20cf3bdfd5c1c3d83ffdca7ccc0b84d0ed6c6178aa747e83
+    source_artifact_file: MET-SCC-011_Attorney_General_of_Quebec-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ff40fbd9eb0012ec774f405dd9c7ac9dcb9b52aa184e8af11bbb27f210c2217d
+  - vector_id: MET-VEC-0206
+    vector_name: 2023-2024 Bill C-53 (44-1) — Multi-Province Metis Self-Government Bill Dies on Order Paper
+    historical_date: 2023-06-21 to 2024
+    year_start: 2023
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Introduced June 21, 2023 (Sitting 218; 2nd Reading same day — verified directly from captured LEGISinfo HTML
+      MET-SRC-004!), Bill C-53 (44th Parliament, 1st Sess.), the Recognition of Certain Metis Governments in Alberta, Ontario
+      and Saskatchewan and Metis Self-Government Act, sought to ratify MNA/MNO/MN-S governance agreements. Facing intense
+      opposition from First Nations (Chiefs of Ontario, AFN, Robinson Huron) and MMF (citing disputed Ontario 'historic communities'
+      and lack of consultation), Bill C-53 stalled at Report Stage (2024 Sitting 278) and died on the order paper.
+    actors_implicated:
+    - Parliament of Canada
+    - Minister of Crown-Indigenous Relations
+    - MNA
+    - MNO
+    - MN-S
+    - AFN
+    - Chiefs of Ontario
+    - MMF
+    follow_the_money: Zero statutory enactment; delayed self-government certainty in AB/SK/ON while highlighting unresolved
+      inter-Indigenous consultation disputes.
+    motive_and_quid_pro_quo: Federal effort to codify 2019/2023 MGRSAs without resolving overlapping-rights objections.
+    beneficiaries_and_dispossessed: 'Directly verified in locally captured MET-SRC-004 (SHA-256: 67958be946b2...). Contrasted
+      sharply with Bill C-21 (MMF standalone treaty bill, 2026).'
+    primary_source: LEGISinfo Bill C-53 (44-1) — locally captured MET-SRC-004
+    corroborating_sources:
+    - MNO / Otipemisiwak / AFN committee briefs
+    source_families:
+    - parliamentary_legislation
+    - metis_governance
+    bluebook_mcgill_citation: 'Bill C-53, 44th Parl., 1st Sess. (Can., 2023-2024) [PUBLIC_CAPTURE_UNAUTHENTICATED: MET-SRC-004]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0204
+    - MET-VEC-0220
+    - MET-VEC-0224
+    source_artifact_id: MET-ALT-005
+    traceability_tier: 1
+    source_artifact_hash: 79c8055f7897009f82cfbb2abb6f313b0a76b55ed56a80b32a0711393329bb67
+    source_artifact_file: MET-ALT-005_bill_c_53_44_1_first_reading_full_text_metis.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-004
+    supporting_artifact_hashes:
+      MET-SRC-004: 67958be946b265be7da9f612b3cadcae213e14bceae23f39e6de3503f53a7a9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bb5fcf2a5e2ebdd282b07126212afb4c5aa3897f94b7f2601585f22fb2abe475
+  - vector_id: MET-VEC-0207
+    vector_name: 2024-04-12 Shot Both Sides v. Canada (2024 SCC 12) — Declaratory Relief Survives Limitations
+    historical_date: '2024-04-12'
+    year_start: 2024
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: 'In Shot Both Sides v. Canada, 2024 SCC 12 (unanimous, Justice O''Bonsawin), the SCC reaffirmed and broadened
+      MMF v. Canada (2013): even where historic Treaty Land Entitlement damages claims are **statute-barred by provincial
+      limitation periods**, **declaratory relief is NOT barred** and serves a vital corrective/reconciliatory function exposing
+      dishonourable Crown conduct. **MASSIVE MODERN OFFENSIVE TOOL** for Prairie Metis historic scrip, 1921 Criminal Code
+      shield, and Bill C-39 UNDRIP consistency claims.'
+    actors_implicated:
+    - Supreme Court of Canada
+    - Blood Tribe (Kainaiwa)
+    - Attorney General of Canada
+    - Justice Michelle O'Bonsawin
+    follow_the_money: Reopens judicial spotlight on unredressed historic Crown breaches regardless of Lameman (2008) monetary
+      limitation bars.
+    motive_and_quid_pro_quo: Prevent procedural time-bars from obscuring substantive dishonour of the Crown.
+    beneficiaries_and_dispossessed: Cornerstone modern authority anchoring 01_Pleadings_and_Complaints/ & 03_Motions_and_Briefs/.
+    primary_source: Shot Both Sides v. Canada, 2024 SCC 12 (MET-SRC-020 pending capture)
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    bluebook_mcgill_citation: Shot Both Sides v. Canada, 2024 SCC 12 [PENDING_PRIMARY_SOURCE PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0180
+    - MET-VEC-0185
+    - MET-VEC-0231
+    - MET-VEC-0238
+    source_artifact_id: MET-SCC-010
+    traceability_tier: 1
+    source_artifact_hash: 84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8
+    source_artifact_file: MET-SCC-010_Jim_Shot_Both_Sides-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b0373b51f0e16732a2c3407542e5e2a415e9220f528ebbb6dbe42afb4d109cb0
+  - vector_id: MET-VEC-0208
+    vector_name: 2021-2024 Senate APPA & Independent Inquiries into Historic Metis Scrip Grievances
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: Renewed parliamentary and academic scrutiny (Standing Senate Committee on Aboriginal Peoples, MET-SRC-024;
+      University of Alberta/Saskatchewan legal scholars) spotlighted the 1921 Criminal Code s. 20 amendment, McDougall & Secord's
+      Edmonton operations, and Canada's ongoing refusal to open a comprehensive Prairie Metis land-restitution tribunal outside
+      Red River.
+    actors_implicated:
+    - Standing Senate Committee on Aboriginal Peoples
+    - Otipemisiwak / MN-S / MMF
+    - Legal Historians
+    follow_the_money: Quantification of full Prairie scrip restitution remains unresolved and officially UNQUANTIFIED.
+    motive_and_quid_pro_quo: Build public parliamentary record forcing federal policy response.
+    beneficiaries_and_dispossessed: Kept scrip fraud and 1921 immunity alive in modern legislative debates.
+    primary_source: Senate APPA Committee Portal (locally captured MET-SRC-024)
+    corroborating_sources:
+    - Senate Debates; Academic articles
+    source_families:
+    - parliamentary_committee
+    - metis_governance
+    bluebook_mcgill_citation: Standing Senate Committee on Aboriginal Peoples (MET-SRC-024) [PUBLIC_CAPTURE_UNAUTHENTICATED]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0003
+    - MET-VEC-0133
+    - MET-VEC-0204
+    source_artifact_id: MET-GAP-050
+    traceability_tier: 1
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 810ac961851c7e3bfe5ebf4eef2e5134f0bd52c9046f06029e4dc936e338dc1b
+  - vector_id: MET-VEC-0209
+    vector_name: 2020-2024 CN / CPKC Railway Consolidation & Prairie Grain/Resource Freight Corridors
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Railways, CPR/CN & Corridor Dispossession
+    description: Following the 2023 merger creating Canadian Pacific Kansas City (CPKC — direct corporate successor to the
+      1881 CPR syndicate granted $25M + 25M acres!), CPKC and CN operate dominant continental freight arteries carrying oil,
+      potash, grain, and minerals through Prairie Metis corridors — with Bill C-39 Part 2 ('Keep Canada Moving') specifically
+      targeting transport/corridor throughput.
+    actors_implicated:
+    - Canadian Pacific Kansas City (CPKC)
+    - Canadian National Railway (CN)
+    - Transport Canada
+    - Prairie Metis Communities
+    follow_the_money: Multi-billion-dollar annual freight revenue built on 1881/1919 sovereign land/bond endowment — direct
+      corporate successor tracing from Cluster A.
+    motive_and_quid_pro_quo: Continental North-South-East-West supply-chain integration.
+    beneficiaries_and_dispossessed: Direct corporate lineage tying 1881 CPR Act dispossession to Bill C-39 Part 2 (2026).
+    primary_source: Surface Transportation Board / CTA CPKC Approval Records (2023)
+    corroborating_sources:
+    - CPKC / CN Annual Reports
+    source_families:
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: CPKC Merger Approval Records (2023); Annual Reports [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0081
+    - MET-VEC-0083
+    - MET-VEC-0120
+    - MET-VEC-0175
+    - MET-VEC-0191
+    - MET-VEC-0235
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 141a5b514d63c18c019b3278f82bc8a60fe11191b191103f22664853508fd1c3
+  - vector_id: MET-VEC-0210
+    vector_name: 2016-2024 Athabasca Oil Sands Tailings, Seepage & Downstream Metis Health Impacts
+    historical_date: 2016-2024
+    year_start: 2016
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Ongoing expansion and tailings-pond seepage incidents (e.g., Imperial Oil Kearl seepage 2022-23, Suncor,
+      CNRL, Syncrude) in the Athabasca watershed prompted downstream outrage over delayed Indigenous notification, water-quality
+      risks, and fish/game contamination affecting Fort Chipewyan, Fort McKay, and northern Alberta Metis communities.
+    actors_implicated:
+    - Imperial Oil Ltd.
+    - Suncor Energy
+    - Canadian Natural Resources Ltd. (CNRL)
+    - Alberta Energy Regulator
+    - Fort Chipewyan & Fort McKay Metis
+    follow_the_money: Billions in estimated tailings-reclamation liability overhanging provincial/corporate balance sheets
+      — exact unfunded liability PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Maintain extraction output while deferring full tailings remediation.
+    beneficiaries_and_dispossessed: Acute environmental-justice evidence reinforcing risks of Bill C-39's accelerated CEPA/Fisheries/IAA
+      reviews.
+    primary_source: Alberta Energy Regulator Investigation Records (Kearl 2023); House ENVI Committee hearings
+    corroborating_sources:
+    - Fort Chipewyan / MNA submissions
+    source_families:
+    - corporate_financial
+    - parliamentary_committee
+    - provincial_archive
+    bluebook_mcgill_citation: AER Investigation & House ENVI Committee — Kearl Tailings Seepage (2023) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0127
+    - MET-VEC-0152
+    - MET-VEC-0164
+    - MET-VEC-0191
+    - MET-VEC-0202
+    - MET-VEC-0213
+    - MET-VEC-0234
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0e34426f2cb71f08bfbd99af285e18d35dfbe51b61c299cfc06b52499181ea8f
+  - vector_id: MET-VEC-0211
+    vector_name: 2016-2024 Manitoba Hydro, SaskPower & Provincial Grid/Mining Transmission Expansions
+    historical_date: 2016-2024
+    year_start: 2016
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Crown utilities (Manitoba Hydro, SaskPower) and critical-minerals proponents expanded transmission corridors,
+      hydro operations, and northern mining links across Metis harvesting territories — intersecting directly with Bill C-39's
+      Regions of National Interest and CER power-line streamlining.
+    actors_implicated:
+    - Manitoba Hydro
+    - SaskPower
+    - AltaLink / Fortis
+    - Prairie Metis Governing Bodies
+    follow_the_money: Major grid-transition capital expenditures utilizing Crown utility easements.
+    motive_and_quid_pro_quo: Energy-transition and U.S. export reliability.
+    beneficiaries_and_dispossessed: Heightens need for meaningful Metis equity/consultation safeguards before Bill C-39 fast-track
+      approvals.
+    primary_source: Manitoba Hydro / SaskPower Annual Reports & Regulatory Filings
+    corroborating_sources:
+    - MMF / MN-S Interventions
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: Manitoba Hydro & SaskPower Regulatory Filings (2016-2024) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0119
+    - MET-VEC-0163
+    - MET-VEC-0193
+    - MET-VEC-0233
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 4c7fe8314c12bfcad5f2707c9b9542493c24baad4e2fe212e4f85591e70ccf84
+  - vector_id: MET-VEC-0212
+    vector_name: 2023-10-13 Reference re Impact Assessment Act (2023 SCC 23) — Federal Jurisdiction Rift
+    historical_date: '2023-10-13'
+    year_start: 2023
+    year_end: 2023
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: On Alberta's constitutional reference, a 5–2 SCC held major portions of the 2019 Impact Assessment Act's
+      'designated projects' regime ultra vires federal jurisdiction (intrusions into provincial intraprovincial resource powers),
+      prompting Budget 2024 amendments and creating the regulatory turbulence cited to justify Bill C-5 (2025) and Bill C-39
+      (2026).
+    actors_implicated:
+    - Supreme Court of Canada
+    - Government of Alberta
+    - Government of Canada
+    - Indigenous Interveners
+    follow_the_money: Regulatory uncertainty cited by industry associations lobbying for single-window 'one project, one decision'
+      overhaul.
+    motive_and_quid_pro_quo: Rebalance federalism division of powers (ss. 91/92A) over resource projects.
+    beneficiaries_and_dispossessed: Ironically weakened federal environmental-review anchor while Indigenous consultation
+      remained constitutionally required.
+    primary_source: Reference re Impact Assessment Act, 2023 SCC 23
+    corroborating_sources:
+    - SCC Decisions database
+    source_families:
+    - judicial_docket
+    - statutory_text
+    bluebook_mcgill_citation: Reference re Impact Assessment Act, 2023 SCC 23 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0140
+    - MET-VEC-0199
+    - MET-VEC-0217
+    - MET-VEC-0226
+    - MET-VEC-0232
+    source_artifact_id: MET-SCC-012
+    traceability_tier: 1
+    source_artifact_hash: 3aa24635d5c5b3d8856c03a80f885064d139221daba15444df26d658dac74fc2
+    source_artifact_file: MET-SCC-012_Attorney_General_of_Canada_v._Attorney_General_of_Alberta-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-008
+    supporting_artifact_hashes:
+      MET-ALT-008: 8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: dbe337e8620639d8ef2e2b7612199d74ded22ae2211f34f7f87976f0c6a77545
+  - vector_id: MET-VEC-0213
+    vector_name: 2020-2024 Silica Sand, Lithium, Potash & Oil-Sands Lease Conflicts (Manitoba / SK / AB)
+    historical_date: 2020-2024
+    year_start: 2020
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Rising critical-minerals demand (lithium brines, silica sand for frac markets, helium, potash expansion —
+      e.g., BHP Jansen potash mine in SK, Sio Silica debates in MB) expanded industrial footprint across rural Prairie aquifers
+      and Metis land bases, testing provincial consultation regimes.
+    actors_implicated:
+    - BHP Group (Jansen Potash)
+    - Nutrien
+    - Sio Silica
+    - Provincial Environment Ministries (MB/SK/AB)
+    - Prairie Metis
+    follow_the_money: Multi-billion-dollar critical-mineral extraction investments (e.g., BHP Jansen multi-phase buildout)
+      positioned as prime candidates for federal fast-track designation.
+    motive_and_quid_pro_quo: Secure North American critical-mineral supply chains independent of geopolitical rivals.
+    beneficiaries_and_dispossessed: Direct modern driver behind Bill C-5 'Projects of National Interest' and Bill C-39 'Regions
+      of National Interest.'
+    primary_source: Provincial Environmental Assessment Filings (SK/MB/AB)
+    corroborating_sources:
+    - MN-S / MMF / MNA submissions
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: SK/MB/AB Provincial EA Registries — Potash/Silica/Lithium Filings (2020-2024) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0164
+    - MET-VEC-0210
+    - MET-VEC-0214
+    - MET-VEC-0218
+    - MET-VEC-0226
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a4fcccc5b0c02b35e3242a3471c054178d02e69907dc19c23202276ccf86b549
+  - vector_id: MET-VEC-0214
+    vector_name: 2021-2024 Northern Saskatchewan Uranium Expansion & Athabasca Basin Exploration
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Energy, Pipelines, Hydro, Mining & Corridors
+    description: Cameco, Orano, NexGen Energy (Rook I), and Denison Mines expanded northern Saskatchewan Athabasca Basin uranium
+      development near Metis communities (La Loche, Buffalo Narrows, Beauval, Ile-a-la-Crosse). Crucially, **Bill C-39 (2026)
+      shifts designated nuclear/uranium project assessments to CNSC** under compressed timelines!
+    actors_implicated:
+    - Cameco Corp.
+    - Orano Canada
+    - NexGen Energy
+    - Denison Mines
+    - Canadian Nuclear Safety Commission (CNSC)
+    - MN-S & Northern SK Metis
+    follow_the_money: Major uranium-export revenue expansion amid nuclear-energy revival; exact community benefit-agreement
+      figures confidential/PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Accelerate nuclear-fuel and SMR supply chain approvals.
+    beneficiaries_and_dispossessed: Directly intersected by Bill C-39 Part 1 CNSC assessment delegation (MET-VEC-0232).
+    primary_source: CNSC Licensing Hearings & Federal IAAC Project Registry
+    corroborating_sources:
+    - MN-S Consultation Records
+    source_families:
+    - corporate_financial
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: CNSC & IAAC Project Registry — Athabasca Basin Uranium Projects [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0165
+    - MET-VEC-0195
+    - MET-VEC-0213
+    - MET-VEC-0232
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0d8d82335a17fd6a5e76545913f11b17e0a5a1c5dfe9b2e16e53d442f647de03
+  - vector_id: MET-VEC-0215
+    vector_name: 2021-2024 Federal 'Reconciliation' Spending vs. Unquantified Historic Dispossession Gap
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Tax, Fiscal & Intergenerational Wealth Transfer
+    description: While Ottawa cited record annual Indigenous programmatic budgets (e.g., housing, infrastructure, child-welfare
+      settlements), comprehensive intergenerational wealth-transfer accounting for Prairie Metis land dispossession (s. 31,
+      s. 32, Dominion Lands scrip, lost mineral/oil/potash/hydro royalties) remains formally unquantified by Canada.
+    actors_implicated:
+    - Treasury Board of Canada
+    - Department of Finance Canada
+    - CIRNAC
+    - Prairie Metis Citizens
+    follow_the_money: 'Aggregate historic restitution pool: strictly **UNQUANTIFIED** pending vetted forensic-economic methodology
+      and primary LAC RG 15 data.'
+    motive_and_quid_pro_quo: Manage fiscal risk through discretionary program grants rather than binding asset/royalty restitution.
+    beneficiaries_and_dispossessed: Maintains structural wealth asymmetry originating in 1869–1930 land transfers.
+    primary_source: Public Accounts of Canada (2021-2024); PBO Indigenous Fiscal Analyses
+    corroborating_sources:
+    - Master Armory Manifest
+    source_families:
+    - government_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Public Accounts of Canada (2021-2024) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0136
+    - MET-VEC-0202
+    - MET-VEC-0216
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ae047fa423d6a8fdb3d469050d18b9799bb69a84d02741c3b32134fe33e7cca0
+  - vector_id: MET-VEC-0216
+    vector_name: 2021-2024 UN Human Rights Committee / CERD / UNDRIP Compliance Concerns re Canada
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: International Law, UNDRIP, ICCPR & IACHR
+    description: UN treaty-monitoring bodies (CERD, Human Rights Committee under ICCPR, CESCR under ICESCR) and the UN Special
+      Rapporteur on the Rights of Indigenous Peoples repeatedly urged Canada to operationalize FPIC, resolve historic Indigenous
+      land dispossession, and ensure extractive permitting respects self-determination — observations ignored in Bill C-5
+      and Bill C-39 fast-track passages.
+    actors_implicated:
+    - UN CERD
+    - UN Human Rights Committee (ICCPR)
+    - UN CESCR (ICESCR)
+    - UN Special Rapporteur on Indigenous Peoples
+    - Government of Canada
+    follow_the_money: International compliance reporting framework informing shadow-report filings (04_International_Tribunals/).
+    motive_and_quid_pro_quo: Hold Canada to binding treaty commitments (ICCPR Arts. 1, 2, 26, 27; ICESCR; ICERD) and UNDRIP
+      standards.
+    beneficiaries_and_dispossessed: Provides international corroborative record complementing domestic declaratory litigation.
+    primary_source: UN Treaty Body Concluding Observations — Canada (ICCPR/ICESCR/CERD)
+    corroborating_sources:
+    - OHCHR Documentation Portal
+    source_families:
+    - international_law
+    - human_rights_report
+    bluebook_mcgill_citation: UN CERD / HRC Concluding Observations on Canada [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0183
+    - MET-VEC-0196
+    - MET-VEC-0201
+    - MET-VEC-0215
+    - MET-VEC-0238
+    source_artifact_id: MET-GAP-018
+    traceability_tier: 1
+    source_artifact_hash: 3eec813d9a36f41f3a8c11aed015e6c428b29db9b6bc266700ce3b74888978a6
+    source_artifact_file: MET-GAP-018_open.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-025
+    - MET-GAP-002
+    - MET-GAP-019
+    - MET-GAP-020
+    - MET-GAP-028
+    supporting_artifact_hashes:
+      MET-ALT-025: 2b78fdbdd1269a6fb4f4fc6580ffaa9219c930ab14eda001c28186c0465c25a2
+      MET-GAP-002: dfe8771d20d6355d9874471ee7e609465ddcb3fb9b4c05dafbb88754bdb864b7
+      MET-GAP-019: bcbb96a71aaaf818871fa1eef2f58ee35a787c76a6a7414dfacbcf4c4082a595
+      MET-GAP-020: 411a2b19609784c9e463cf45bd50dff30b4e4e916c3c40405703e1ec8d857f28
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b80865bda9a0110bcbe9dbc5586032e84fb625539cce4dc1dac5615f16e17ddc
+  - vector_id: MET-VEC-0217
+    vector_name: 2022-2024 Saskatchewan First Act (S.S. 2023, c. 9) & Alberta Sovereignty Act — Resource Assertion
+    historical_date: 2022-2023
+    year_start: 2022
+    year_end: 2023
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Legislation & Omnibus Statutes
+    description: Alberta enacted the Alberta Sovereignty Within a United Canada Act (2022) and Saskatchewan enacted the Saskatchewan
+      First Act (2023, S.S. 2023, c. 9) — asserting exclusive provincial jurisdiction over natural resources, electricity,
+      and emissions derived from the 1930 NRTA, while sparking Indigenous lawsuits protesting failure to consult before asserting
+      unilateral resource sovereignty.
+    actors_implicated:
+    - Government of Saskatchewan
+    - Government of Alberta
+    - Prairie First Nations & Metis
+    - Government of Canada
+    follow_the_money: Defends billions in provincial oil/gas/potash/coal royalty streams against federal climate regulation.
+    motive_and_quid_pro_quo: Reassert 1930 NRTA resource control with zero Metis co-governance.
+    beneficiaries_and_dispossessed: Demonstrates provincial-side echo of Crown unilateralism paralleling federal Bill C-39.
+    primary_source: Alberta Sovereignty Within a United Canada Act, S.A. 2022, c. A-33.8; Saskatchewan First Act, S.S. 2023,
+      c. 9
+    corroborating_sources:
+    - Provincial Legislative Records
+    source_families:
+    - statutory_text
+    - metis_governance
+    bluebook_mcgill_citation: Saskatchewan First Act, S.S. 2023, c. 9 (Sask.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0140
+    - MET-VEC-0212
+    - MET-VEC-0218
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1d86d84060ccf4d3b131aa3e6b7b9e9f6e000b6d900ae360ae11d39a0ea75acd
+  - vector_id: MET-VEC-0218
+    vector_name: 2023-2024 Prairie Metis Consultation Protocol Failures & Cumulative-Effects Gaps
+    historical_date: 2023-2024
+    year_start: 2023
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Across Manitoba, Saskatchewan, and Alberta, Metis governing bodies criticized project-by-project environmental
+      reviews that fragment cumulative landscape impacts (linear pipeline/rail/transmission cuts, wetland loss, declining
+      moose/caribou herds, herbicide spraying) and under-fund technical community reviews — structural defects severely aggravated
+      by Bill C-39's 1-year cap.
+    actors_implicated:
+    - MMF
+    - MN-S
+    - Otipemisiwak Metis Government
+    - Federal & Provincial Regulators
+    - Industrial Proponents
+    follow_the_money: Chronic consultation-capacity deficit vs. well-capitalized corporate regulatory teams.
+    motive_and_quid_pro_quo: Project-by-project silos mask cumulative century-scale habitat conversion across the historic
+      Homeland.
+    beneficiaries_and_dispossessed: Pre-2026 baseline record documenting why 1-year statutory deadlines are structurally incompatible
+      with meaningful consultation.
+    primary_source: MN-S / MMF / Otipemisiwak Consultation Policy Submissions (MET-SRC-031/033)
+    corroborating_sources:
+    - Yahey v. BC, 2021 BCSC 1287 (cumulative-effects comparative precedent)
+    source_families:
+    - metis_governance
+    - judicial_docket
+    bluebook_mcgill_citation: Yahey v. British Columbia, 2021 BCSC 1287 (comparative cumulative-effects analogy) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0213
+    - MET-VEC-0217
+    - MET-VEC-0233
+    - MET-VEC-0237
+    source_artifact_id: MET-SRC-033
+    traceability_tier: 1
+    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b4726916325656565c6d3abd85be846820c918de7f198d74b011b9c6b0133d77
+  - vector_id: MET-VEC-0219
+    vector_name: 2023-2024 Metis Economic Development & Sovereign Infrastructure Counter-Models
+    historical_date: 2023-2024
+    year_start: 2023
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Metis Governance, Resistance & Treaties
+    description: Prairie Metis governments expanded self-directed housing, clean-energy, childcare, heritage, and economic-investment
+      enterprises (e.g., MMF enterprises, Infinity Women Secretariat, Clarence Campeau Development Fund, Apeetogosan), demonstrating
+      institutional readiness to participate as equity co-owners — not mere consultation checkboxes — in major infrastructure
+      projects.
+    actors_implicated:
+    - MMF
+    - MN-S
+    - Otipemisiwak Metis Government
+    - Clarence Campeau Development Fund
+    - Apeetogosan
+    follow_the_money: Demonstrates viable Indigenous equity-co-ownership alternative to top-down corporate extraction.
+    motive_and_quid_pro_quo: Build self-sustaining fiscal autonomy less dependent on discretionary federal transfers.
+    beneficiaries_and_dispossessed: Counters industry claims that Indigenous inclusion delays 'nation-building' infrastructure.
+    primary_source: MNC / Otipemisiwak / MMF Public Annual Reports (MET-SRC-031/033)
+    corroborating_sources:
+    - Provincial corporate registries
+    source_families:
+    - metis_governance
+    - corporate_financial
+    bluebook_mcgill_citation: Otipemisiwak & MNC Annual Economic Reports [PUBLIC_CAPTURE_UNAUTHENTICATED portals]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0159
+    - MET-VEC-0198
+    - MET-VEC-0222
+    source_artifact_id: MET-SRC-031
+    traceability_tier: 1
+    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2cf706b5a8863cbf95a71ff6bd659966c72ba4f4990e0964a8189f8f0fb3e884
+  - vector_id: MET-VEC-0220
+    vector_name: 2021-2024 Realignment of MNC, MMF Withdrawal & Intra-Metis Identity Litigation
+    historical_date: 2021-2024
+    year_start: 2021
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: In September 2021 the Manitoba Metis Federation withdrew from the Metis National Council amid sharp disputes
+      over MNO citizenship registries and Ontario historic communities; subsequently Saskatchewan's MN-S suspended participation
+      in MNC (2024) as well — producing parallel federal negotiation tracks (MMF standalone Treaty/Bill C-21 vs. MNC/MNO/MNA
+      engagement). Candidly recorded for counsel red-teaming.
+    actors_implicated:
+    - Manitoba Metis Federation (MMF)
+    - Metis National Council (MNC)
+    - Metis Nation of Ontario (MNO)
+    - MN-S
+    - Otipemisiwak Metis Government (MNA)
+    follow_the_money: Fragmentation complicates unified national bargaining leverage on Bill C-39 and Crown consultation allocation.
+    motive_and_quid_pro_quo: Competing definitions of historic Metis Nation homeland vs. provincial rights-bearing communities.
+    beneficiaries_and_dispossessed: Major litigation/advocacy vulnerability addressed candidly in 05_Strategic_Doctrines_and_Red_Team/.
+    primary_source: MNC / MMF / MNO Public Governance Releases (MET-SRC-031/032)
+    corroborating_sources:
+    - Court proceedings / Bill C-53 committee transcripts
+    source_families:
+    - metis_governance
+    - parliamentary_committee
+    bluebook_mcgill_citation: MNC & MNO Official Portals (MET-SRC-031, MET-SRC-032) [PUBLIC_CAPTURE_UNAUTHENTICATED]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0168
+    - MET-VEC-0198
+    - MET-VEC-0204
+    - MET-VEC-0206
+    - MET-VEC-0224
+    source_artifact_id: MET-GAP-038
+    traceability_tier: 1
+    source_artifact_hash: ee4be31d8901bbd680a4eadc81de00fe526db05d2a24022903461cb1d4c03974
+    source_artifact_file: MET-GAP-038_MNC_v_Chartier_Costs_Endorsement_2026-05-04.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-031
+    supporting_artifact_hashes:
+      MET-SRC-031: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5246c20e4a8cb49a572e2221b7337f016ae0bd4a57354bfbeabe61e876213628
+  - vector_id: MET-VEC-0221
+    vector_name: 2024-09 to 2024-11 Finalization & Ratification Prep of Red River Metis Treaty
+    historical_date: 2024-09 to 2024-11
+    year_start: 2024
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Following eight years of bilateral negotiations born from MMF v. Canada (2013 SCC 14), the MMF Annual General
+      Assembly approved the Red River Metis Self-Government Recognition and Implementation Treaty in autumn 2024 — culminating
+      in formal signature in Winnipeg on November 30, 2024.
+    actors_implicated:
+    - Manitoba Metis Federation
+    - David Chartrand
+    - CIRNAC Minister Gary Anandasangaree
+    - Red River Metis Citizens
+    follow_the_money: Focused on self-government recognition; expressly deferred historic land claims and harvesting rights.
+    motive_and_quid_pro_quo: Secure constitutionally protected governance recognition (requiring federal enabling legislation).
+    beneficiaries_and_dispossessed: First modern self-government treaty concluded with a Metis government in Canada.
+    primary_source: MMF Official Treaty Announcements; Government of Canada Backgrounder
+    corroborating_sources:
+    - Bill C-21 LEGISinfo capture (MET-SRC-002)
+    source_families:
+    - metis_governance
+    - government_archive
+    bluebook_mcgill_citation: Red River Metis Self-Government Recognition and Implementation Treaty (Nov. 30, 2024) [PENDING_PRIMARY_SOURCE
+      full treaty PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0185
+    - MET-VEC-0192
+    - MET-VEC-0222
+    - MET-VEC-0224
+    source_artifact_id: MET-GAP-039
+    traceability_tier: 1
+    source_artifact_hash: ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9
+    source_artifact_file: MET-GAP-039_RCAANC_Red_River_Metis_Treaty_Summary.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-031: 6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5ca4b973fb042ca9902f637bfb62bc091198bd02c52f137be76d48bf4f495966
+  - vector_id: MET-VEC-0222
+    vector_name: 2024-11-30 Signature of Red River Metis Self-Government Treaty — Scope Limits
+    historical_date: '2024-11-30'
+    year_start: 2024
+    year_end: 2024
+    era: 'Era 13: Mikisew, UNDRIP Act, Resource Corridors & 2024 Treaty (2016-2024)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: On November 30, 2024 in Winnipeg, MMF President David Chartrand and Crown-Indigenous Relations Minister Gary
+      Anandasangaree signed the Red River Metis Self-Government Recognition and Implementation Treaty, recognizing inherent
+      jurisdiction over citizenship, elections, and internal operations — while explicitly EXCLUDING land claims and harvesting
+      rights, and remaining legally inoperative until Parliament enacts enabling legislation (Bill C-21, still pending in
+      committee Dec 2026!).
+    actors_implicated:
+    - Manitoba Metis Federation
+    - David Chartrand
+    - Gary Anandasangaree
+    - Government of Canada
+    - Assembly of First Nations (concerns)
+    follow_the_money: Does not resolve s. 31/32 monetary restitution or land-base compensation; operational effect contingent
+      on Bill C-21 Royal Assent.
+    motive_and_quid_pro_quo: Achieve historic constitutional governance milestone without adjudicating contested lands/resources.
+    beneficiaries_and_dispossessed: Starkly contrasts with speed of Bill C-5 (20 days) and Bill C-39 (86 days) — showing legislative
+      priority asymmetry!
+    primary_source: Red River Metis Treaty (Nov. 30, 2024); Bill C-21 (MET-SRC-002)
+    corroborating_sources:
+    - AFN public critique
+    source_families:
+    - metis_governance
+    - parliamentary_legislation
+    bluebook_mcgill_citation: 'Red River Metis Treaty (Nov. 30, 2024); Bill C-21 (45-1) [PUBLIC_CAPTURE_UNAUTHENTICATED tracker:
+      MET-SRC-002]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0020
+    - MET-VEC-0159
+    - MET-VEC-0185
+    - MET-VEC-0192
+    - MET-VEC-0205
+    - MET-VEC-0219
+    - MET-VEC-0221
+    - MET-VEC-0224
+    - MET-VEC-0231
+    source_artifact_id: MET-GAP-037
+    traceability_tier: 1
+    source_artifact_hash: 91bbfab0e174c7b1e2b4ecc0404f5c859b6fac855a7b26a3e4a0885fca94d55a
+    source_artifact_file: MET-GAP-037_Red_River_Metis_Treaty_2024-11-30.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-GAP-039
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-031: 6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535
+      MET-GAP-039: ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f0a15a8fe352299e6fb60288ec28f144480c15eb11f751a38d24a545426992d6
+  - vector_id: MET-VEC-0223
+    vector_name: 2025-09-29 Saskatchewan Apology & $40.2M AIP — Ile-a-la-Crosse Boarding School
+    historical_date: '2025-09-29'
+    year_start: 2025
+    year_end: 2025
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: On September 29, 2025, Saskatchewan Premier Scott Moe travelled to Ile-a-la-Crosse to formally apologize
+      to Metis and First Nations survivors of the Sainte-Famille Mission boarding school (1860-1975/76), signing a $40.2M
+      provincial Agreement-in-Principle after nearly 20 years of litigation following exclusion from the 2006 IRSSA.
+    actors_implicated:
+    - Premier Scott Moe
+    - Government of Saskatchewan
+    - Ile-a-la-Crosse Survivors
+    - Metis Nation—Saskatchewan (MN-S)
+    follow_the_money: $40,200,000 CAD provincial Agreement-in-Principle (component of $92.14M total settlement approved April
+      29, 2026).
+    motive_and_quid_pro_quo: Resolve mounting provincial court liability and acknowledge documented century-long institutional
+      harm.
+    beneficiaries_and_dispossessed: Historic partial vindication for northern Saskatchewan Metis survivors — precedent for
+      remaining excluded schools.
+    primary_source: Ile-a-la-Crosse Settlement Portal (locally captured MET-SRC-034); CBC/MN-S reports
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - litigation_settlement
+    - metis_governance
+    - press_archive
+    bluebook_mcgill_citation: 'Ile-a-la-Crosse Provincial AIP (Sept. 29, 2025) [PUBLIC_CAPTURE_UNAUTHENTICATED: MET-SRC-034]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0041
+    - MET-VEC-0155
+    - MET-VEC-0225
+    source_artifact_id: MET-GAP-035
+    traceability_tier: 1
+    source_artifact_hash: fe7de6f692abd5284db05d1c136f54fa540ea7f5da3da9dc34ad3babbb39b5f9
+    source_artifact_file: MET-GAP-035_ILEX_Settlement_Agreement_Saskatchewan_2026.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 3269e53f2b997c7723aa6d35ea902fc5a249d6305526e04f36a76b7a62433a99
+  - vector_id: MET-VEC-0224
+    vector_name: 2026-02-12 to 2026-12-09 Bill C-21 (45-1) — Red River Metis Treaty Act Stalled in Committee
+    historical_date: 2026-02-12 to 2026-12-09
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Introduced February 12, 2026 by the Minister of Crown-Indigenous Relations, Bill C-21 (45th Parl., 1st Sess.),
+      the Red River Metis Self-Government Recognition and Implementation Treaty Act, took **300 days** just to complete Second
+      Reading (Dec 9, 2026) and remains **in House committee with NO Royal Assent** — contrasted directly with **Bill C-5
+      (20 days)** and **Bill C-39 (86 days)** enacted in the exact same Parliament!
+    actors_implicated:
+    - Parliament of Canada
+    - Minister of Crown-Indigenous Relations
+    - Manitoba Metis Federation
+    - Assembly of First Nations (concerns)
+    follow_the_money: Delays legal effectiveness of the Nov 30, 2024 Red River Metis Treaty — leaving MMF without full statutory
+      treaty shield as Bill C-39 takes effect Dec 16, 2026.
+    motive_and_quid_pro_quo: Stark legislative-priority asymmetry between extractive/infrastructure acceleration and Indigenous
+      self-government ratification.
+    beneficiaries_and_dispossessed: 'Verified directly from locally captured LEGISinfo HTML MET-SRC-002 (SHA-256: 695b01071fe7...).'
+    primary_source: LEGISinfo Bill C-21 (45-1) — locally captured MET-SRC-002
+    corroborating_sources:
+    - AFN / MMF public releases
+    source_families:
+    - parliamentary_legislation
+    - metis_governance
+    bluebook_mcgill_citation: 'Bill C-21, 45th Parl., 1st Sess. (Can., 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED: MET-SRC-002]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0206
+    - MET-VEC-0220
+    - MET-VEC-0221
+    - MET-VEC-0222
+    - MET-VEC-0226
+    - MET-VEC-0231
+    - MET-VEC-0240
+    source_artifact_id: MET-ALT-004
+    traceability_tier: 1
+    source_artifact_hash: 9d8036dbdadb36e0f46d52bf3f5ccebcc8b649a0295ddbbc0d487c4f4f312378
+    source_artifact_file: MET-ALT-004_bill_c_21_45_1_first_reading_full_text_red_r.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-042
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-042: c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5cb13549b3842ec925fce1df94ac0e26be0194030f3af5d73f1c347686f868e4
+  - vector_id: MET-VEC-0225
+    vector_name: 2026-01-29 to 2026-04-29 Ile-a-la-Crosse $92.14M Joint Settlement Approval & Claims Window
+    historical_date: 2026-01-29 to 2026-06-01
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Canada signed a proposed settlement on January 29, 2026 joining Saskatchewan's 2025 AIP. On **April 29, 2026**,
+      the Saskatchewan Court of King's Bench approved the joint settlement (~$92.14M total valuation; individual Experience/Abuse
+      payments $10,000–$235,000 + healing/language legacy fund). Claims opened June 1, 2026 (opt-out Aug 30, 2026; Experience
+      deadline June 1, 2027; Abuse deadline June 1, 2028).
+    actors_implicated:
+    - Saskatchewan Court of King's Bench
+    - Government of Canada
+    - Government of Saskatchewan
+    - Class Plaintiffs
+    - Metis Nation—Saskatchewan
+    - Settlement Administrator
+    follow_the_money: ~$92,140,000 CAD combined valuation (SK $40.2M AIP + federal share; individual tier $10k–$235k; verify
+      exact final court-approved judgment PDF in Phase F).
+    motive_and_quid_pro_quo: Conclude landmark class action over 115-year boarding school excluded from 2006 IRSSA.
+    beneficiaries_and_dispossessed: Confirms Crown liability for excluded Metis boarding schools — directly strengthening
+      parallel pending claims for other northern Prairie schools.
+    primary_source: Official Ile-a-la-Crosse School Settlement Portal — locally captured MET-SRC-034
+    corroborating_sources:
+    - MN-S / CIRNAC / Merchant Law notices
+    source_families:
+    - litigation_settlement
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: 'Ile-a-la-Crosse Settlement Approval Order (SKQB, Apr. 29, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-034]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0041
+    - MET-VEC-0155
+    - MET-VEC-0190
+    - MET-VEC-0203
+    - MET-VEC-0223
+    source_artifact_id: MET-GAP-033
+    traceability_tier: 1
+    source_artifact_hash: 6ba24bd6882999e3b1c459d568f20e9c615800f469fdfc6f249542ac4c910fd3
+    source_artifact_file: MET-GAP-033_ILEX_Settlement_Approval_Reasons_2026-04-29.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-034
+    - MET-GAP-035
+    - MET-GAP-036
+    - MET-GAP-040
+    - MET-GAP-041
+    - MET-GAP-042
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-GAP-034: 925383a45d5b1807ccdfc0351bcf5ab01b38e27bdf6ba183a1a8d6ac65b2cd42
+      MET-GAP-035: fe7de6f692abd5284db05d1c136f54fa540ea7f5da3da9dc34ad3babbb39b5f9
+      MET-GAP-036: c9d09c7ddabd96d53289da6c8fd38e28cc2271bc49ab6124f25ed432c62a976c
+      MET-GAP-040: 0be4f2de346d95a350e9a52b43bfac06ff36516d98282d2a6d767f5a6b34ebbe
+      MET-GAP-041: 8b882dac38e34fb07adfab7affc2addc2c903fddd06ac219a37e491f8215bd45
+      MET-GAP-042: 9f30e92582117fdd315e5330c738fd432857a3de1bd0762291a8b51f7bef9d3a
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 50cd6315b5d7821cb99d5adadde863a859ef0ed239705506eb0b81a630276b5d
+  - vector_id: MET-VEC-0226
+    vector_name: 2025-06-06 to 2025-06-26 Bill C-5 — One Canadian Economy Act / Building Canada Act (S.C. 2025, c. 2)
+    historical_date: 2025-06-06 to 2025-06-26
+    year_start: 2025
+    year_end: 2025
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Introduced June 6, 2025 (Sitting 10), passed 2nd Reading June 16, 3rd Reading June 20 (Sitting 20), and received
+      **Royal Assent June 26, 2025 — just 20 calendar days total!** — Bill C-5 (S.C. 2025, c. 2) enacted the Building Canada
+      Act (Part 2), creating the Major Projects Office and Cabinet authority to designate 'Projects of National Interest'
+      bypassing normal statutory delays. **DIRECT PRECURSOR EXPANDED BY BILL C-39 (2026).** Verified directly from locally
+      captured LEGISinfo HTML MET-SRC-003.
+    actors_implicated:
+    - Parliament of Canada
+    - PM Mark Carney Government
+    - President of the King's Privy Council
+    - Major Projects Office
+    - Indigenous Nations
+    follow_the_money: Enables rapid sovereign-backed approvals for multi-billion-dollar energy, port, mining, and rail corridors.
+    motive_and_quid_pro_quo: Address Canada-U.S. trade/tariff pressure and economic-sovereignty demands through emergency
+      executive speed.
+    beneficiaries_and_dispossessed: Immediately bypassed standard multi-year co-development — then widened from single 'Projects'
+      to whole 'Regions of National Interest' in Bill C-39.
+    primary_source: 'LEGISinfo Bill C-5 (45-1) — locally captured MET-SRC-003 (SHA-256: 6ca206635ab3...)'
+    corroborating_sources:
+    - C.D. Howe / WCEL / Parliamentary summaries
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    bluebook_mcgill_citation: 'One Canadian Economy Act / Building Canada Act, S.C. 2025, c. 2 [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-003]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0041
+    - MET-VEC-0188
+    - MET-VEC-0189
+    - MET-VEC-0197
+    - MET-VEC-0199
+    - MET-VEC-0201
+    - MET-VEC-0202
+    - MET-VEC-0212
+    - MET-VEC-0213
+    - MET-VEC-0224
+    - MET-VEC-0227
+    - MET-VEC-0231
+    - MET-VEC-0233
+    source_artifact_id: MET-ALT-003
+    traceability_tier: 1
+    source_artifact_hash: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+    source_artifact_file: MET-ALT-003_bill_c_5_45_1_royal_assent_full_text_one_can.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-041
+    - MET-SRC-003
+    supporting_artifact_hashes:
+      MET-ALT-041: 30f165b1d6f07dbfa40f6f3426b5b3bd28a19e7a4654e66f811b26c999e50060
+      MET-SRC-003: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 69c991d7d64aecf42ae7b367a2946d95b063a96b0f634ba5739f7bc08ccf4221
+  - vector_id: MET-VEC-0227
+    vector_name: 2026-09-21 Bill C-39 Introduction & First Reading — Building Canada Strong Act (45-1)
+    historical_date: '2026-09-21'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: 'On **Monday, September 21, 2026 (Sitting 140)**, Hon. Steven MacKinnon, P.C., M.P. (Minister of Transport
+      and Leader of the Government in the House of Commons) introduced Bill C-39 — *An Act respecting certain measures to
+      strengthen the economy* (*Building Canada Strong Act*), an omnibus bill amending roughly 18–20 federal statutes across
+      three parts: Part 1 (*Build Canada Now*), Part 2 (*Keep Canada Moving*), and Part 3 (*Canada Strong for All*). Verified
+      directly from locally captured LEGISinfo HTML MET-SRC-001.'
+    actors_implicated:
+    - Hon. Steven MacKinnon (Sponsor)
+    - Hon. Patty Hajdu
+    - PM Mark Carney Cabinet
+    - Parliament of Canada
+    follow_the_money: Omnibus regulatory vehicle restructuring approvals across billions in infrastructure, mining, nuclear,
+      hydro, rail, and port capital.
+    motive_and_quid_pro_quo: Accelerate capital deployment and trade-corridor execution following Bill C-5 (2025).
+    beneficiaries_and_dispossessed: Initiated 86-day sprint to Royal Assent without pre-tabling Indigenous co-development.
+    primary_source: 'LEGISinfo Bill C-39 (45-1) — locally captured MET-SRC-001 (SHA-256: 3e04c33259dc...)'
+    corroborating_sources:
+    - House of Commons Order Paper (Sept 21, 2026)
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    bluebook_mcgill_citation: 'Bill C-39, 45th Parl., 1st Sess., 1st Reading (Sept. 21, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-001]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0226
+    - MET-VEC-0228
+    - MET-VEC-0231
+    - MET-VEC-0235
+    - MET-VEC-0236
+    - MET-VEC-0240
+    source_artifact_id: MET-ALT-001
+    traceability_tier: 1
+    source_artifact_hash: 5acae4079a99c53489dcc55921802979b5ef6783922f64dbe34bed914b8b14cd
+    source_artifact_file: MET-ALT-001_bill_c_39_45_1_first_reading_full_text_build.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a227ab39a19ab251e0dd8d971a131e4188535e26c2ba4c3133651037c5f813f5
+  - vector_id: MET-VEC-0228
+    vector_name: 2026-10-08 Bill C-39 Second Reading & Special House Committee CC39 Referral
+    historical_date: '2026-10-08'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Seventeen days after introduction, the House of Commons completed **Second Reading on Thursday, October 8,
+      2026**, referring Bill C-39 to dedicated Legislative Committee **CC39** (rather than splitting environmental, Indigenous,
+      transport, and labour parts across standing subject committees!). Verified via captured MET-SRC-001.
+    actors_implicated:
+    - House of Commons of Canada
+    - Legislative Committee CC39
+    - Government House Leader Steven MacKinnon
+    follow_the_money: Compressed multi-ministry scrutiny into a single accelerated legislative committee track.
+    motive_and_quid_pro_quo: Avoid prolonged hearings in Standing Committees on Environment (ENVI) or Indigenous and Northern
+      Affairs (INAN).
+    beneficiaries_and_dispossessed: Restricted witness time available to Prairie Metis governments, First Nations, unions,
+      and environmental-law experts.
+    primary_source: LEGISinfo Bill C-39 (45-1) — locally captured MET-SRC-001
+    corroborating_sources:
+    - House of Commons Debates / CC39 Committee records
+    source_families:
+    - parliamentary_legislation
+    - parliamentary_committee
+    bluebook_mcgill_citation: 'Bill C-39, 45th Parl., 1st Sess., 2nd Reading (Oct. 8, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-001]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0227
+    - MET-VEC-0229
+    - MET-VEC-0236
+    - MET-VEC-0239
+    source_artifact_id: MET-SRC-001
+    traceability_tier: 1
+    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-GAP-058
+    - MET-GAP-059
+    - MET-GAP-069
+    - MET-GAP-070
+    supporting_artifact_hashes:
+      MET-GAP-052: bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6
+      MET-GAP-058: 727b0775675934dc3bfc24718098170626a2f5c3d137d5b0df737342402eca5e
+      MET-GAP-059: 99439f1fe9b61b9a96a56963ba7476408822b68a0526cb7fabce9271c7695e4c
+      MET-GAP-069: 512ba67ca932fee56bfbea203f5d3f4b994fe578bb07f6db994f77897673e119
+      MET-GAP-070: 83a175a8ddbc2bccb87ea9cd9a94934ca0f674a427789ccea3ab240806f8fa15
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5f709b718a292ab357760585d19b3ef033d20ca878b54512fffa277a713330ac
+  - vector_id: MET-VEC-0229
+    vector_name: 2026-12-03 Bill C-39 House Third Reading Passage (Sitting 176)
+    historical_date: '2026-12-03'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Following compressed CC39 study and report-stage debates (Sitting 175 Dec 1, 2026), the House of Commons
+      passed Bill C-39 at **Third Reading on Thursday, December 3, 2026 (Sitting 176)** — advancing the omnibus package to
+      the Senate just 13 days before Royal Assent. Verified via captured MET-SRC-001.
+    actors_implicated:
+    - House of Commons of Canada
+    - Opposition Parties
+    - PM Mark Carney Cabinet
+    follow_the_money: Kept fast-track capital-project timeline intact before winter recess.
+    motive_and_quid_pro_quo: Secure year-end enactment before 2027 project-permitting cycles.
+    beneficiaries_and_dispossessed: Shifted final Indigenous amendment push solely onto the Special Senate Committee.
+    primary_source: LEGISinfo Bill C-39 (45-1) — locally captured MET-SRC-001
+    corroborating_sources:
+    - Hansard Sitting 176 (Dec 3, 2026)
+    source_families:
+    - parliamentary_legislation
+    - parliamentary_committee
+    - statutory_text
+    bluebook_mcgill_citation: 'Bill C-39, 45th Parl., 1st Sess., 3rd Reading (Dec. 3, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-001]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0228
+    - MET-VEC-0230
+    - MET-VEC-0237
+    - MET-VEC-0240
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-052: bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 22cdd2adfdf62999fc00692e6abb5b6f4366ea4bf6485428c3735439133985f6
+  - vector_id: MET-VEC-0230
+    vector_name: 2026-12-16 Senate Passage Without Amendment & Royal Assent (S.C. 2026, c. 36)
+    historical_date: '2026-12-16'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: After compressed Special Senate Committee review, the Senate passed Bill C-39 **without amendments** and
+      it received **Royal Assent on Wednesday, December 16, 2026**, becoming **Statutes of Canada 2026, c. 36 (`S.C. 2026,
+      c. 36`)** — overriding formal amendment demands from MNO, MNC, Otipemisiwak Metis Government, AFN, and UBCIC. Verified
+      directly via captured MET-SRC-001.
+    actors_implicated:
+    - Senate of Canada
+    - Governor General of Canada
+    - Hon. Steven MacKinnon
+    - MNC / MNO / Otipemisiwak
+    - AFN / UBCIC
+    follow_the_money: Enacted full omnibus framework governing billions in infrastructure/resource approvals with zero statutory
+      consultation-timeline safeguard amendment.
+    motive_and_quid_pro_quo: Ensure unbroken year-end enactment without bouncing bill back to the House.
+    beneficiaries_and_dispossessed: 'Winners: industrial/infrastructure proponents seeking rapid certainty. Unresolved harms:
+      Indigenous s. 35/UNDRIP consultation protection deferred to post-enactment litigation and executive discretion.'
+    primary_source: 'LEGISinfo Bill C-39 (45-1) — locally captured MET-SRC-001 (SHA-256: 3e04c33259dc...)'
+    corroborating_sources:
+    - CBC / Senate Debates (Dec 16, 2026)
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    - press_archive
+    bluebook_mcgill_citation: 'Building Canada Strong Act, S.C. 2026, c. 36 (Royal Assent Dec. 16, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
+      MET-SRC-001]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0229
+    - MET-VEC-0231
+    - MET-VEC-0237
+    - MET-VEC-0238
+    - MET-VEC-0240
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-053
+    - MET-GAP-061
+    - MET-GAP-062
+    - MET-GAP-095
+    - MET-GAP-096
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-053: 34b5d2d41268e07fa5ed9f7c3a979f808a830854fad772b3ba30f8650ae18cc8
+      MET-GAP-061: 2fbb8d3c125d8ebac472f8ba83e51a7d8d0409c3761a9039265603f006451cfb
+      MET-GAP-062: 157963b2e9df3c2b9ccfce97bc621a2cebf9d0891361b9892ef80d4b6b0cadb8
+      MET-GAP-095: d7275320c75e661ccee1966d568b8fbde262f7b1615aa754dba7fc7934c2120c
+      MET-GAP-096: 6b28c7968efc8840ac4561323696c136562307f808cbfddcbbe5ca10c8e77daf
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: acc80dbf99ed5a4af0d995cf386b4a54f18db3499f34fd15237cd7888b0e479d
+  - vector_id: MET-VEC-0231
+    vector_name: 2026 Bill C-39 Retroactive Master Spine Node — 418-Year Structural Continuity (1608–2026)
+    historical_date: 1608-2026
+    year_start: 1608
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: 'Master cross-era correlation node linking **S.C. 2026, c. 36 (Bill C-39)** retroactively across all 12 statutory/sovereign
+      predecessors: Bill C-5 (2025) → Bill C-38 (2012) → Constitution Act 1982 s. 35(2) → NRTA (1930) → Criminal Code s. 20
+      immunity (1921) → Scrip OICs (1885–1900) → CPR Act (1881) → Dominion Lands Act (1872) → Manitoba Act (1870) → Rupert''s
+      Land Act/Deed (1868–70) → HBC Charter (1670). Establishes continuous structural pattern of prioritizing capital/corridor
+      velocity over Metis consent.'
+    actors_implicated:
+    - Global Restitution Alliance
+    - Parliament of Canada (Historical Continuum)
+    - Hudson's Bay Company
+    - Canadian Pacific Railway
+    - Prairie Metis Nation
+    follow_the_money: Cumulative 418-year dispossession/royalty/land transfer chain remains formally **UNQUANTIFIED** pending
+      forensic-economic Phase H audit.
+    motive_and_quid_pro_quo: Document continuity across eras rather than treating Bill C-39 as an isolated 2026 policy dispute.
+    beneficiaries_and_dispossessed: Central evidentiary backbone tying together The_418-Year_Colonization_and_Subjugation_Thesis.md
+      and Bill_C-39_Retroactive_Genealogy_Compendium.md.
+    primary_source: Bill C-39 Retroactive Genealogy Compendium; captured MET-SRC-001..004
+    corroborating_sources:
+    - The_418-Year_Colonization_and_Subjugation_Thesis.md
+    - LEGISinfo Bills C-5, C-21, C-39
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: 'Master Continuum Synthesis: S.C. 2026, c. 36 ← HBC Charter 1670 [PENDING_PRIMARY_SOURCE official
+      c. 36 PDF]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0010
+    - MET-VEC-0062
+    - MET-VEC-0083
+    - MET-VEC-0133
+    - MET-VEC-0140
+    - MET-VEC-0167
+    - MET-VEC-0179
+    - MET-VEC-0188
+    - MET-VEC-0197
+    - MET-VEC-0207
+    - MET-VEC-0222
+    - MET-VEC-0224
+    - MET-VEC-0226
+    - MET-VEC-0227
+    - MET-VEC-0230
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-001
+    - MET-ALT-012
+    - MET-ALT-013
+    - MET-GAP-011
+    - MET-GAP-028
+    - MET-GAP-048
+    - MET-GAP-060
+    - MET-GAP-067
+    - MET-GAP-068
+    - MET-SRC-001
+    - MET-TXT-013
+    supporting_artifact_hashes:
+      MET-ALT-001: 5acae4079a99c53489dcc55921802979b5ef6783922f64dbe34bed914b8b14cd
+      MET-ALT-012: ad4b4c833d7aa67cf938ce660fcdd0127bd402b21fdfeddb3980e869c83f8d1d
+      MET-ALT-013: 2b016b8235aea043c5a58b3b2a1f944d5fc743c610ae70f37ece996c8ca7ce0b
+      MET-GAP-011: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+      MET-GAP-048: 3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621
+      MET-GAP-060: b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+      MET-TXT-013: 9e91158f419944c495837e44fbaefee1387c2f736369af9292b64a732e7b12bf
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8871adc1168d6a7268d1bff8b030157b36604881e613e4a278f88e7b221a909a
+  - vector_id: MET-VEC-0232
+    vector_name: 2026 Bill C-39 Part 1 — IAA One-Year Decision Cap, Permit Bundling & CER/CNSC Delegation
+    historical_date: '2026-12-16'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Part 1 ('Build Canada Now') of S.C. 2026, c. 36 amends the Impact Assessment Act to target a **one-year federal
+      decision** from complete application ('one project, one decision, in one year'), replaces sequential reviews with concurrent
+      tracks, allows the Environment Minister to bundle multiple federal permits into one decision statement, and shifts designated
+      project assessments to the **CER** (energy/pipelines/power lines) and **CNSC** (nuclear/uranium — impacting northern
+      Saskatchewan Metis!).
+    actors_implicated:
+    - Impact Assessment Agency of Canada
+    - Canadian Energy Regulator
+    - Canadian Nuclear Safety Commission
+    - Minister of the Environment
+    - Uranium/Energy Proponents
+    - Prairie Metis
+    follow_the_money: Compresses technical review and Indigenous consultation windows for multi-billion-dollar nuclear, pipeline,
+      mine, and grid projects.
+    motive_and_quid_pro_quo: Deliver investor certainty and project-approval speed.
+    beneficiaries_and_dispossessed: Prime executive-action litigation target under Haida Nation (2004 SCC 73) whenever compressed
+      deadlines truncate meaningful Metis consultation!
+    primary_source: Bill C-39 Part 1 summary; MET-SRC-001 (official clause-level c. 36 PDF pending)
+    corroborating_sources:
+    - Gowling WLG / WCEL / CELA public analyses
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    bluebook_mcgill_citation: Building Canada Strong Act, S.C. 2026, c. 36, Part 1 (IAA/CER/CNSC amendments) [PENDING_PRIMARY_SOURCE
+      full statute PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0199
+    - MET-VEC-0212
+    - MET-VEC-0214
+    - MET-VEC-0233
+    - MET-VEC-0234
+    - MET-VEC-0237
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SCC-012
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-091: 76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee
+      MET-GAP-092: 3930a0325fd10248ce51e78c9f4b6a8d00bba86a135cff3e9157dfb811ec8605
+      MET-SCC-012: 3aa24635d5c5b3d8856c03a80f885064d139221daba15444df26d658dac74fc2
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 40ea0cc87ee24c379e705ef854f2519376102b23e952f053459a2ff2321cc1e1
+  - vector_id: MET-VEC-0233
+    vector_name: 2026 Bill C-39 Part 1 — 'Regions of National Interest' & Major Projects Office Synergy
+    historical_date: '2026-12-16'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: 'Building directly on Bill C-5''s Building Canada Act (S.C. 2025, c. 2), Bill C-39 enables the Governor in
+      Council — operating in tandem with the **Major Projects Office** — to designate entire **''Regions of National Interest''**
+      qualifying projects within those regions for accelerated/pre-approved federal regulatory pathways. **Key Judicial Review
+      Trigger**: each Governor-in-Council regional designation is an **executive action** squarely subject to *Haida* consultation
+      and *Federal Courts Act* s. 18.1 review!'
+    actors_implicated:
+    - Governor in Council (Cabinet)
+    - Major Projects Office
+    - Industrial Proponents
+    - Prairie Metis Governments
+    follow_the_money: Creates fast-track investment zones potentially encompassing Prairie oil sands, potash, uranium, hydro,
+      and rail corridors.
+    motive_and_quid_pro_quo: Scale Bill C-5 from single projects to sweeping geographic corridors.
+    beneficiaries_and_dispossessed: Creates the SINGLE HIGHEST-LEVERAGE post-enactment executive litigation target (avoiding
+      Mikisew Cree legislative immunity!).
+    primary_source: Bill C-39 Part 1 / Building Canada Act amendments; MET-SRC-001 & MET-SRC-003
+    corroborating_sources:
+    - WCEL / Legal 500 summaries
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    bluebook_mcgill_citation: Building Canada Strong Act, S.C. 2026, c. 36 (BCA 'Regions of National Interest') [PENDING_PRIMARY_SOURCE
+      full statute PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0179
+    - MET-VEC-0211
+    - MET-VEC-0218
+    - MET-VEC-0226
+    - MET-VEC-0232
+    - MET-VEC-0239
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-GAP-087
+    - MET-GAP-089
+    - MET-GAP-090
+    - MET-GAP-094
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-ALT-003: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+      MET-GAP-087: f64e1e2a06e927eb10fb257624db7cdc760f2e7227a91766bea8b7503df79761
+      MET-GAP-089: 8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd
+      MET-GAP-090: 24e2d4f0857d2e2c1dcd33b488acc81d3bb95a8f17e20016fb29f7b2e1b2077c
+      MET-GAP-094: f6d289239284fcfbf787156cdebdc903fc81f6725c42b15de3a54d6b85e6d5db
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a15f368b3ff77793d10e28d4247475851acb859fe3d55afd67c51d1777dfed1e
+  - vector_id: MET-VEC-0234
+    vector_name: 2026 Bill C-39 Part 1 — CNWA Ministerial Exemptions, SARA, Fisheries Act & CEPA Amendments
+    historical_date: '2026-12-16'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Bill C-39 expands **Minister of Transport** authority under the Canadian Navigable Waters Act (shifting power
+      from Governor in Council to issue public-interest exemptions for dewatering/depositing material and exclude 'works'
+      by regulation); alters **Species at Risk Act** permit conditions to weigh technical/economic/practical feasibility;
+      streamlines **Fisheries Act** habitat-offsetting permits; and aligns **CEPA 1999** assessment tracks with single-window
+      approval.
+    actors_implicated:
+    - Minister of Transport
+    - Minister of Fisheries and Oceans
+    - Minister of the Environment
+    - Prairie Watersheds & Caribou/Fish Habitats
+    - Metis Harvesters
+    follow_the_money: Reduces environmental-mitigation compliance costs for mines, hydro dams, pipelines, and bridges.
+    motive_and_quid_pro_quo: Remove statutory veto/delay points across federal water, fish, species, and pollution laws.
+    beneficiaries_and_dispossessed: Threatens navigable Prairie rivers (Red, Assiniboine, Saskatchewan, Churchill, Athabasca),
+      fish-bearing waters, and species habitats tied directly to s. 35 harvesting rights.
+    primary_source: Bill C-39 Part 1; Canada.ca backgrounders; MET-SRC-001
+    corroborating_sources:
+    - WCEL / CELA / Canadian Offset Registry analyses
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    bluebook_mcgill_citation: Building Canada Strong Act, S.C. 2026, c. 36 (CNWA/SARA/Fisheries/CEPA) [PENDING_PRIMARY_SOURCE
+      full statute PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0188
+    - MET-VEC-0210
+    - MET-VEC-0232
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-091: 76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee
+      MET-GAP-092: 3930a0325fd10248ce51e78c9f4b6a8d00bba86a135cff3e9157dfb811ec8605
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 55e98662aa6dbb934e5ec657257710d22972757c84d0e8038d308ba3ac552222
+  - vector_id: MET-VEC-0235
+    vector_name: 2026 Bill C-39 Parts 2 & 3 — Transport Corridors, Canada Labour Code & WEPPA
+    historical_date: '2026-12-16'
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: '**Part 2 (''Keep Canada Moving'')** upgrades federal transport, port, trade-corridor, and digital-trade
+      infrastructure (directly benefiting CPKC/CN Prairie corridors). **Part 3 (''Canada Strong for All'')** overhauls **Canada
+      Labour Code** Part I (90-day conciliation, special mediation, contractor successor rights, revised s. 107 ministerial
+      directives managing national-impact strikes/lockouts), Part III (unpaid wage recovery / unionized paid medical leave),
+      and the **Wage Earner Protection Program Act** — bundling labour-dispute controls inside an infrastructure omnibus bill.'
+    actors_implicated:
+    - Transport Canada
+    - Labour Canada
+    - CPKC / CN
+    - Port Authorities
+    - Federally Regulated Unions
+    - Indigenous Logistics Workers
+    follow_the_money: Reduces strike-disruption risk along export rail/port arteries carrying Prairie commodities.
+    motive_and_quid_pro_quo: Couple physical permitting speed with labour-continuity levers across export supply chains.
+    beneficiaries_and_dispossessed: Demonstrates omni-sector executive centralization mirroring 1881 CPR statutory protection.
+    primary_source: Bill C-39 Parts 2-3; MLT Aikins / Canada.ca summaries; MET-SRC-001
+    corroborating_sources:
+    - The Narwhal / Global News labour coverage
+    source_families:
+    - parliamentary_legislation
+    - statutory_text
+    - press_archive
+    bluebook_mcgill_citation: Building Canada Strong Act, S.C. 2026, c. 36, Parts 2-3 [PENDING_PRIMARY_SOURCE full statute
+      PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0209
+    - MET-VEC-0227
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-088
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-088: d0960fcd9113510dbb3fe56272dddc6c7d1b10ac7c904e06902220e00415b1cd
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 68d48a86dc5d6693ff7078bfdc2d313dcb63a75e54c6a7c08ad3e844246cdb27
+  - vector_id: MET-VEC-0236
+    vector_name: 2026-10 to 2026-12 MNC & Otipemisiwak Metis Government Opposition — UNDRIP Act s. 5 Breach
+    historical_date: 2026-09 to 2026-12
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: Both the **Metis National Council (MNC)** and the **Otipemisiwak Metis Government (Alberta)** publicly condemned
+      Bill C-39 for lack of early nation-to-nation consultation and co-development, emphasizing that soliciting brief written
+      submissions fails the Crown's statutory obligation under **Section 5 of the UNDRIP Act (S.C. 2021, c. 14)** and undermines
+      s. 35 constitutional protections.
+    actors_implicated:
+    - Metis National Council (MNC)
+    - Otipemisiwak Metis Government (MNA)
+    - Government of Canada
+    - Parliament of Canada
+    follow_the_money: Creates contemporaneous written evidentiary record proving Crown knowledge of Metis rights objections
+      prior to Royal Assent.
+    motive_and_quid_pro_quo: Demand genuine co-development and protection of constitutional rights rather than retroactive
+      consultation.
+    beneficiaries_and_dispossessed: Establishes constructive/actual Crown knowledge element required under Haida Nation (2004
+      SCC 73)!
+    primary_source: MNC Official Portal (MET-SRC-031) & Otipemisiwak Portal (MET-SRC-033)
+    corroborating_sources:
+    - CC39 / Special Senate Committee witness submissions (pending PDF)
+    source_families:
+    - metis_governance
+    - parliamentary_committee
+    bluebook_mcgill_citation: MNC & Otipemisiwak Public Statements on Bill C-39 (2026) [PUBLIC_CAPTURE_UNAUTHENTICATED portals]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0168
+    - MET-VEC-0201
+    - MET-VEC-0227
+    - MET-VEC-0228
+    - MET-VEC-0237
+    - MET-VEC-0238
+    source_artifact_id: MET-GAP-071
+    traceability_tier: 1
+    source_artifact_hash: 9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96
+    source_artifact_file: MET-GAP-071_CC39_Brief_Otipemisiwak_Metis_Gov.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-072
+    - MET-SRC-031
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-GAP-072: ba63610f9ff77acbdbb775fc57f3b97bcecc49aaa9884587542497863dcb11d8
+      MET-SRC-031: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 72e5e12bad932c14884dc23d80fd5b4a477e35e3b524c7cd40ec53b6d0ce68ee
+  - vector_id: MET-VEC-0237
+    vector_name: 2026-11 to 2026-12 MNO Senate Amendment Proposals — Consultation Timeline Safeguards
+    historical_date: 2026-11 to 2026-12
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Modern Self-Government & Consultation Conflicts
+    description: As Bill C-39 moved to the Senate, the **Metis Nation of Ontario (MNO)** submitted targeted proposed amendments
+      aimed at guaranteeing that fast-tracked statutory timelines could not truncate constitutionally required consultation,
+      ensuring adequate participant resources/funding, and mandating review of project alternatives and mitigation — **all
+      rejected/omitted** when the Senate passed the bill unamended on Dec 16, 2026.
+    actors_implicated:
+    - Metis Nation of Ontario (MNO)
+    - Special Senate Committee
+    - Government of Canada
+    follow_the_money: Proposed concrete, workable legislative safeguards adding minimal delay while protecting s. 35 integrity.
+    motive_and_quid_pro_quo: Fix statutory flaw constructively before Royal Assent rather than forcing post-enactment litigation.
+    beneficiaries_and_dispossessed: Rejection proves Parliament knowingly declined least-restrictive s. 35 accommodation amendments
+      — directly useful in future proportionality/justification analysis (and international shadow reports!).
+    primary_source: MNO Official Portal (MET-SRC-032) — exact PDF brief capture pending Phase F follow-up
+    corroborating_sources:
+    - Senate Committee transcript (pending)
+    source_families:
+    - metis_governance
+    - parliamentary_committee
+    bluebook_mcgill_citation: MNO Proposed Senate Amendments to Bill C-39 (2026) [PUBLIC_CAPTURE_UNAUTHENTICATED portal]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0218
+    - MET-VEC-0229
+    - MET-VEC-0230
+    - MET-VEC-0232
+    - MET-VEC-0236
+    - MET-VEC-0239
+    source_artifact_id: MET-GAP-073
+    traceability_tier: 1
+    source_artifact_hash: 75633189d59a013b0b6cc3d78c1a501455c69731716191a43051205f8e7a10df
+    source_artifact_file: MET-GAP-073_CC39_Brief_Metis_Nation_of_Ontario.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-032
+    supporting_artifact_hashes:
+      MET-SRC-032: 28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f0c53668de9b87ffe5b632566aca4f3e147999140ab40280039eabc046d1d9f8
+  - vector_id: MET-VEC-0238
+    vector_name: 2026-12 Post-Enactment Litigation Matrix — Mikisew Workaround, UNDRIP s. 5 & Shot Both Sides
+    historical_date: 2026-12
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Constitutional & Section 35 Jurisprudence
+    description: 'Because Mikisew Cree (2018 SCC 40) shields legislative drafting from Haida injunctions, post-Dec 16, 2026
+      litigation strategy routes through **three viable tracks**: (1) **Federal Court s. 18.1 judicial review & *RJR-MacDonald*
+      injunction** against any **executive** ''Region of National Interest'' OIC, CNWA exemption, or bundled IAA/CER/CNSC
+      permit; (2) **Declaratory Action** (*MMF* 2013 + *Shot Both Sides* 2024) testing Crown honour and UNDRIP Act s. 5 statutory
+      compliance; and (3) **IACHR / UN CERD / HRC / SRIP international filings**.'
+    actors_implicated:
+    - Prairie Metis Claimants
+    - Qualified Canadian Counsel (Phase H)
+    - Federal Court of Canada
+    - Attorney General of Canada
+    - IACHR / UN Treaty Bodies
+    follow_the_money: Preserves injunctive leverage at project/designation level while building non-statute-barred declaratory
+      record.
+    motive_and_quid_pro_quo: Navigate adverse SCC precedent candidly without relying on legally foreclosed pre-enactment Mikisew
+      theories.
+    beneficiaries_and_dispossessed: Operationalized in 01_Pleadings_and_Complaints/, 03_Motions_and_Briefs/, and 04_International_Tribunals/.
+    primary_source: Mikisew Cree 2018 SCC 40; Shot Both Sides 2024 SCC 12; UNDRIP Act S.C. 2021, c. 14
+    corroborating_sources:
+    - 03_Motions_and_Briefs/Legal_Memo_Bill_C39_Constitutional_and_UNDRIP_Analysis.md
+    - 04_International_Tribunals/IACHR_Petition_Framework_Prairie_Metis.md
+    source_families:
+    - judicial_docket
+    - statutory_text
+    - international_law
+    bluebook_mcgill_citation: Litigation Strategy Synthesis (DRAFT_FOR_COUNSEL_REVIEW, Dec. 2026)
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0183
+    - MET-VEC-0197
+    - MET-VEC-0201
+    - MET-VEC-0207
+    - MET-VEC-0216
+    - MET-VEC-0230
+    - MET-VEC-0236
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-006
+    - MET-GAP-028
+    - MET-SCC-003
+    - MET-SCC-006
+    - MET-SCC-010
+    supporting_artifact_hashes:
+      MET-ALT-006: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+      MET-SCC-003: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+      MET-SCC-006: 4d38c7341f4e7edfb2164f348326c39e2e949741aa8e564a160e9ed7c805091b
+      MET-SCC-010: 84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bb111152f3ad990bf12a80f528d0d8c26cd603a1073d5b02fcec74570b03ceac
+  - vector_id: MET-VEC-0239
+    vector_name: 2026-09 to 2026-12 Cross-Indigenous Coalition Alignment (AFN, UBCIC & Metis Objections)
+    historical_date: 2026-09 to 2026-12
+    year_start: 2026
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Metis Governance, Resistance & Treaties
+    description: Parallel opposition to Bill C-39 united **First Nations and Metis** critiques on compressed timelines, UNDRIP
+      s. 5 breaches, and executive overreach — led by the Assembly of First Nations (AFN), Union of B.C. Indian Chiefs (UBCIC),
+      MNC, MNO, and Otipemisiwak Metis Government — echoing rare pan-Indigenous mobilization last seen during the 1969 White
+      Paper, 1981 s. 35 protest, and 2012 Idle No More.
+    actors_implicated:
+    - Assembly of First Nations (AFN)
+    - Union of B.C. Indian Chiefs (UBCIC)
+    - MNC
+    - MNO
+    - Otipemisiwak Metis Government
+    - Environmental Coalitions
+    follow_the_money: Creates strong foundation for coordinated intervener / amicus curiae coalitions in future Federal Court
+      and SCC challenges.
+    motive_and_quid_pro_quo: Shared constitutional defense of s. 35, clean water, fish habitats, and meaningful consent.
+    beneficiaries_and_dispossessed: Tracked in 06_Trial_and_Appellate_Prep/ Intervener & Amicus Curiae Coordination Protocol.
+    primary_source: AFN, UBCIC, MNC, MNO, Otipemisiwak public statements (2026)
+    corroborating_sources:
+    - CC39 / Senate briefs (pending capture)
+    source_families:
+    - metis_governance
+    - parliamentary_committee
+    - press_archive
+    bluebook_mcgill_citation: Pan-Indigenous Submissions re Bill C-39 (Sept.-Dec. 2026) [PENDING_PRIMARY_SOURCE transcripts]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0228
+    - MET-VEC-0233
+    - MET-VEC-0237
+    source_artifact_id: MET-GAP-074
+    traceability_tier: 1
+    source_artifact_hash: 4180b4e08a23654af449894e8e1730aeea2874818bf55dd91e164135d476f72f
+    source_artifact_file: MET-GAP-074_CC39_Brief_Assembly_of_First_Nations.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-071
+    - MET-GAP-072
+    - MET-GAP-075
+    - MET-GAP-076
+    - MET-GAP-077
+    - MET-GAP-078
+    - MET-GAP-079
+    - MET-GAP-080
+    - MET-GAP-081
+    - MET-GAP-082
+    - MET-GAP-083
+    - MET-GAP-084
+    - MET-GAP-085
+    - MET-GAP-086
+    supporting_artifact_hashes:
+      MET-GAP-071: 9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96
+      MET-GAP-072: ba63610f9ff77acbdbb775fc57f3b97bcecc49aaa9884587542497863dcb11d8
+      MET-GAP-075: 9dce55a7a9a33aa7d224ca851b7d25ea0527a2b47f1de0369a4c3e2450421c3b
+      MET-GAP-076: 0bad208359802ff30f7d302abb1ce5da8a20c83b72fd26768afe833500bd8dd7
+      MET-GAP-077: 6e77ecf8bfe4cf818a0032a2e2d93a3f22d58241306b368681cf358644d946ba
+      MET-GAP-078: d36dc13ce837cdac5b1c91860681da8b30dc47bc28e4fd0c800ef26fda2a6e79
+      MET-GAP-079: e52d10c20f113c5b6ae2d221436fa641adc118dd75eb4a2d29f23d8f3c99704f
+      MET-GAP-080: 1073fa2d4c860b1b2a309c7b93b0692ed129612f93ea6573183fd1eb43d7f6ec
+      MET-GAP-081: 3d6d037fc6f0494da70f76f89468743d2da1ecaa2722372d278eaea2b3b94cdf
+      MET-GAP-082: 8f3c62dfcdccfc2df530eba03cb5e92fcc24c1bbbc7dbd5ade178049af1b3ffa
+      MET-GAP-083: 034e79ad885818b49897ca8f08f236cb7855169062e58fe0f8f68953f9a8e6ce
+      MET-GAP-084: f9710aafaead33086faa2f522a5af2c8b55bbeee5ca429a1e3e1b310cf6d363c
+      MET-GAP-085: e19ab47a277a3f09efbc7ad93652683d02fce65ff9e2bdb340a15ca35485853e
+      MET-GAP-086: 99fa9ae4b7e22361e81f1a7f823c2141c725cabf5017117cc27e6f3580408908
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f2d4c03ea325a3706b043a5a4d571d2a3d9f9be45ec8f752622be5125bfd3462
+  - vector_id: MET-VEC-0240
+    vector_name: '2026-12-30 Statutory Priority Asymmetry: Bill C-5 (20 Days) & Bill C-39 (86 Days) vs. Bill C-21 (300+ Days
+      Unenacted)'
+    historical_date: 2025-06 to 2026-12
+    year_start: 2025
+    year_end: 2026
+    era: 'Era 14: Bill C-5, Settlement, Bill C-21 & Bill C-39 Apex (2025-2026)'
+    category: Bill C-39 & Omnibus Legislative Continuum
+    description: Measured directly from locally hashed `parl.ca` LEGISinfo records (`MET-SRC-001`, `MET-SRC-002`, `MET-SRC-003`),
+      Parliament enacted **Bill C-5 (*Building Canada Act*) in 20 calendar days** (June 6–26, 2025) and **Bill C-39 (*Building
+      Canada Strong Act*) in 86 calendar days** (Sept 21–Dec 16, 2026), while **Bill C-21 (*Red River Metis Self-Government
+      Treaty Act*)** languished **300+ calendar days** from Feb 12, 2026 through Dec 9, 2026 2nd Reading — still unenacted
+      in committee! Objective, cryptographically hashed proof of modern legislative-priority asymmetry.
+    actors_implicated:
+    - Parliament of Canada
+    - Government of Canada
+    - Manitoba Metis Federation
+    - Industrial/Infrastructure Proponents
+    follow_the_money: Quantitative parliamentary-velocity disparity verifiable directly from primary HTML captures (20 d vs.
+      86 d vs. 300+ d unenacted).
+    motive_and_quid_pro_quo: 'Illustrates enduring systemic imbalance: extractive/corridor statutes move at emergency speed;
+      Indigenous treaty ratification waits in queue.'
+    beneficiaries_and_dispossessed: Exhibit-grade objective comparative datum anchored in 3 locally hashed `parl.ca` captures.
+    primary_source: MET-SRC-001 (3e04c33259dc), MET-SRC-002 (695b01071fe7), MET-SRC-003 (6ca206635ab3)
+    corroborating_sources:
+    - LEGISinfo parliamentary sitting calendars
+    source_families:
+    - parliamentary_legislation
+    - parliamentary_committee
+    - statutory_text
+    bluebook_mcgill_citation: Parliament of Canada LEGISinfo, Bills C-5, C-21, C-39 (45th Parl., 1st Sess.) [PUBLIC_CAPTURE_UNAUTHENTICATED]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0224
+    - MET-VEC-0227
+    - MET-VEC-0229
+    - MET-VEC-0230
+    source_artifact_id: MET-ALT-002
+    traceability_tier: 1
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-ALT-004
+    - MET-ALT-042
+    - MET-SRC-001
+    - MET-SRC-002
+    - MET-SRC-003
+    supporting_artifact_hashes:
+      MET-ALT-003: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+      MET-ALT-004: 9d8036dbdadb36e0f46d52bf3f5ccebcc8b649a0295ddbbc0d487c4f4f312378
+      MET-ALT-042: c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
+      MET-SRC-003: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7e206c6fb3768f7ccd0e7b2bacb9f40516555469cb73903fdb969909c8664371

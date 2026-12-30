@@ -28,9 +28,9 @@ REQUIRED_DIRS = [
     ".github/ISSUE_TEMPLATE", ".github/workflows",
     "00_Master_Knowledge_Base", "01_Pleadings_and_Complaints",
     "02_Discovery_and_Evidentiary", "03_Evidentiary_Exhibits/Immutable_Ledger",
-    "03_Motions_and_Briefs", "04_International_Tribunals",
-    "05_Strategic_Doctrines_and_Red_Team", "06_Trial_and_Appellate_Prep",
-    "07_Enforcement_and_Restitution", "99_Archives_and_Manifests", "VERIFICATION_KEYS",
+    "04_Motions_and_Briefs", "05_International_Tribunals",
+    "07_Strategic_Doctrines_and_Red_Team", "08_Trial_and_Appellate_Prep",
+    "09_Enforcement_and_Restitution", "99_Archives_and_Manifests", "VERIFICATION_KEYS",
 ]
 REQUIRED_ROOT = [
     "README.md", "MANIFESTO.md", "GOVERNANCE.md", "CONTRIBUTING.md", "SECURITY.md",
@@ -46,7 +46,8 @@ REQUIRED_VEC_FIELDS = [
     "motive_and_quid_pro_quo", "beneficiaries_and_dispossessed",
     "primary_source", "corroborating_sources", "source_families",
     "bluebook_mcgill_citation", "evidentiary_hooks", "linked_vectors",
-    "source_artifact_id", "source_artifact_hash", "record_sha256",
+    "source_artifact_id", "source_artifact_hash",
+    "supporting_artifact_ids", "supporting_artifact_hashes", "record_sha256",
     "status", "traceability_tier", "verification_agent",
     "verification_authority", "hardened_date",
 ]
@@ -64,10 +65,22 @@ def main() -> int:
         if not (REPO_ROOT / rf).is_file():
             errors.append(f"MISSING ROOT FILE: {rf}")
 
-    # 2. Load shards
+    # 2. Load ledger index (for supporting_artifact_hashes verification) + shards
+    ledger_dir = REPO_ROOT / "03_Evidentiary_Exhibits" / "Immutable_Ledger"
+    ledger_index: dict[str, tuple[Path, str]] = {}
+    for mp in sorted(ledger_dir.glob("*.meta.json")):
+        if mp.name.endswith("_FAILED.meta.json"):
+            continue
+        meta = json.loads(mp.read_text(encoding="utf-8"))
+        lid = (meta.get("source_id") or meta.get("artifact_id") or "").replace("_", "-").strip()
+        lfn = (meta.get("artifact_filename") or meta.get("filename") or "").strip()
+        if lid and lfn:
+            ledger_index[lid] = (ledger_dir / lfn, (meta.get("sha256") or "").strip())
+
     vdir = REPO_ROOT / ".antigravity" / "knowledge" / "vector-index"
     all_vecs: dict[str, dict] = {}
     names_seen: dict[str, str] = {}
+    bound_artifacts: set[str] = set()
     shards = sorted(vdir.glob("vectors-*.yaml"))
     for sp in shards:
         data = yaml.safe_load(sp.read_text(encoding="utf-8"))
@@ -95,13 +108,31 @@ def main() -> int:
                 errors.append(f"RECORD_SHA256 MISMATCH in {vid}")
             # Verify real artifact hash if present
             if vec.get("source_artifact_hash"):
-                af = REPO_ROOT / "03_Evidentiary_Exhibits" / "Immutable_Ledger" / vec["source_artifact_file"]
+                bound_artifacts.add(vec["source_artifact_id"])
+                af = ledger_dir / vec["source_artifact_file"]
                 if not af.exists():
                     errors.append(f"MISSING ARTIFACT FILE {af} for {vid}")
                 else:
                     actual = hashlib.sha256(af.read_bytes()).hexdigest()
                     if actual != vec["source_artifact_hash"]:
                         errors.append(f"ARTIFACT HASH MISMATCH for {vid}")
+            # Verify supporting_artifact_ids / supporting_artifact_hashes
+            sup_ids = vec.get("supporting_artifact_ids") or []
+            sup_hashes = vec.get("supporting_artifact_hashes") or {}
+            if set(sup_ids) != set(sup_hashes.keys()):
+                errors.append(f"SUPPORTING ARTIFACT KEY MISMATCH in {vid}")
+            for sid in sup_ids:
+                bound_artifacts.add(sid)
+                if sid not in ledger_index:
+                    errors.append(f"UNKNOWN SUPPORTING ARTIFACT {sid} in {vid}")
+                else:
+                    saf, exp_meta = ledger_index[sid]
+                    if not saf.exists():
+                        errors.append(f"MISSING SUPPORTING ARTIFACT FILE {saf} for {vid}")
+                    else:
+                        actual_s = hashlib.sha256(saf.read_bytes()).hexdigest()
+                        if actual_s != sup_hashes.get(sid) or actual_s != exp_meta:
+                            errors.append(f"SUPPORTING ARTIFACT HASH MISMATCH {sid} in {vid}")
 
     # 3. Bidirectional graph symmetry
     asym = 0
@@ -145,8 +176,10 @@ def main() -> int:
     if single_fam:
         warnings.append(f"{single_fam} vectors have <2 source families (flagged for Phase F/G corroboration)")
 
+    orphans = sorted(set(ledger_index.keys()) - bound_artifacts)
     print("=== POST-EXPANSION AUDIT GATE ===")
     print(f"Shards: {len(shards)} | Vectors: {len(all_vecs)} | Edges: {edges}")
+    print(f"Bound Ledger Artifacts: {len(bound_artifacts & set(ledger_index))} / {len(ledger_index)} | Orphans: {len(orphans)}")
     print(f"Status: PUBLIC_CAPTURE_UNAUTHENTICATED={cap_n} | PENDING_PRIMARY_SOURCE={len(all_vecs)-cap_n} | VERIFIED=0")
     print(f"Dangling links: {dangling} | Asymmetric links: {asym} | CRLF files: {len(crlf_files)}")
     print(f"Errors: {len(errors)} | Warnings: {len(warnings)}")

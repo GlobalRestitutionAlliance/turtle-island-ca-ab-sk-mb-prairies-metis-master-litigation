@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-TXT-019",
+  "filename": "MET-TXT-019_cihm_23097_IA_OCR.txt",
+  "source_url": "https://archive.org/download/cihm_23097/cihm_23097_djvu.txt",
+  "final_url": "https://dn760102.eu.archive.org/0/items/cihm_23097/cihm_23097_djvu.txt",
+  "captured_at_utc": "2026-12-30T06:40:30Z",
+  "byte_size": 10318,
+  "sha256": "aa32985c20badc519de2ccc56e1f113df9ca398e4f43f802cc78bc9c1dd41a0a",
+  "content_type": "text/plain; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "International Financial Society Ltd.: Issue of Stock in HBC (1863, IA OCR) — HBC finance."
+}

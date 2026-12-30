@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-TXT-024",
+  "filename": "MET-TXT-024_P000605_IA_OCR.txt",
+  "source_url": "https://archive.org/download/P000605/P000605_djvu.txt",
+  "final_url": "https://ia800708.us.archive.org/8/items/P000605/P000605_djvu.txt",
+  "captured_at_utc": "2026-12-30T06:40:46Z",
+  "byte_size": 47694,
+  "sha256": "c7a5304b9828028e7fa6181a0f196bec21b3fbfe1976c57ebd333fce004f589d",
+  "content_type": "text/plain; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "Archbishop Tache Open Letter (1888, IA OCR) — Red River/Oblate primary."
+}

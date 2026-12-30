@@ -1,6 +1,6 @@
 # EXPANSION PLAN — Prairie Métis Master Litigation Framework
 
-**Campaign:** `GlobalRestitutionAlliance/turtle-island-ca-prairies-metis-master-litigation`  
+**Campaign:** `GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`  
 **Standard:** `CUBA_BASELINE_STANDARD.md` (permanent, 2026-12-28) & `AGENTS.md` §6 (Vector/Node Construction Doctrine)  
 **Target:** Equal or surpass the structural rigor, graph density, multi-era actor wiring, evidentiary provenance, and drafting breadth of `latam-us-cu-cuba-master-litigation` — with **zero fabrication** and **100% status/hash discipline**.
 

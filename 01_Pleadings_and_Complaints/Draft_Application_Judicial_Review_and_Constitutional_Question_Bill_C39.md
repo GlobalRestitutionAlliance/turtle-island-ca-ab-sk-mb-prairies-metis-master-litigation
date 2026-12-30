@@ -20,3 +20,21 @@
   1. Do impugned provisions or executive regulations of the *Building Canada Strong Act*, `S.C. 2026, c. 36` — insofar as they truncate consultation timelines or delegate *CNWA*/*IAA*/*SARA*/*Fisheries Act* exemptions impairing s. 35 Métis harvesting/cultural rights — infringe s. 35(1) of the *Constitution Act, 1982* without justification under *Sparrow* / *Tsilhqot'in*?
   2. Is the failure to incorporate co-developed consultation safeguards inconsistent with the Honour of the Crown embedded in s. 35 and `UNDRIP Act`, s. 5?
   3. *(Optional Federalism Question)* Does `S.C. 2026, c. 36` comply with division-of-powers boundaries clarified in *Reference re Impact Assessment Act*, 2023 SCC 23 (`MET-VEC-0212`)?
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-ALT-002` | `MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html` | 1,628,774 | `248698538bce130e…` | `S.C. 2026, c. 36` enacted text: cl. 114 (*Federal Courts Act* amendment), Part 1 Divs. 1–7 executive/OIC powers, *Northern Pipeline Act* s. 7(1). |
+| `MET-SCC-005` | `MET-SCC-005_2004scr3_511.pdf` | 340,935 | `2c3ea9821e6d09aa…` | *Haida Nation v. British Columbia (Minister of Forests)*, 2004 SCC 73 (post-enactment executive duty to consult & accommodate). |
+| `MET-SCC-012` | `MET-SCC-012_Attorney_General_of_Canada_v._Attorney_General_of_Alberta-en.pdf` | 1,179,198 | `3aa24635d5c5b3d8…` | *Reference re Impact Assessment Act*, 2023 SCC 23 (federal jurisdiction boundaries). |
+| `MET-ALT-006` | `MET-ALT-006_bill_c_15_43_2_royal_assent_full_text_undrip.html` | 128,835 | `612ddbde699159ee…` | *UNDRIP Act*, `S.C. 2021, c. 14` (Bill C-15 Royal Assent text, ss. 4–6 alignment mandate). |
+| `MET-GAP-121` | `MET-GAP-121_CSCF_Brief_Brief_IBA_e.pdf` | 424,937 | `e5ce6a4f19d21102…` | Senate `CSCF` Brief — Indigenous Bar Association in Canada (`Brief_IBA_e.pdf`). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

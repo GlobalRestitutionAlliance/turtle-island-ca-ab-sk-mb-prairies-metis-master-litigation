@@ -1,0 +1,12 @@
+{
+  "artifact_id": "MET-GAP-157",
+  "filename": "MET-GAP-157_R_v_Goodon_2008_MBPC_59_CAID.pdf",
+  "source_url": "https://caid.ca/GooDec2009.pdf",
+  "captured_at_utc": "2026-12-30T11:22:19Z",
+  "byte_size": 77735,
+  "sha256": "8f12fd73db90dd345e286a2cbe78957be577c25d8074d78c3dfa08aee2019085",
+  "content_type": "application/pdf",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
+  "notes": "R. v. Goodon, 2008 MBPC 59 (Manitoba Provincial Court, Judge John Combs) — full judgment PDF mirrored on caid.ca (closes MET-VEC-0181 without bypassing CanLII DataDome)."
+}

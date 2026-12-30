@@ -8120,7 +8120,7 @@ actor_node_matrix:
     vector_ids:
     - MET-VEC-0181
     first_year: 2008
-    last_year: 2008
+    last_year: 2009
     eras:
     - 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
     strata:
@@ -12472,7 +12472,7 @@ actor_node_matrix:
     vector_ids:
     - MET-VEC-0181
     first_year: 2008
-    last_year: 2008
+    last_year: 2009
     eras:
     - 'Era 12: Post-1982 Litigation, Powley, MMF, Daniels & Bill C-38 (1983-2016)'
     strata:

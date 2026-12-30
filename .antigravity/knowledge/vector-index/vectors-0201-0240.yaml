@@ -1,8 +1,8 @@
 vector_index:
-  campaign: turtle-island-ca-prairies-metis-master-litigation
+  campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
   file_range: 0201-0240
   total_vectors: 40
-  last_updated: '2026-12-30T06:07:53Z'
+  last_updated: '2026-12-30T11:33:16Z'
   status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
   vectors:
   - vector_id: MET-VEC-0201
@@ -48,15 +48,21 @@ vector_index:
     - MET-VEC-0226
     - MET-VEC-0236
     - MET-VEC-0238
-    source_artifact_id: null
+    source_artifact_id: MET-ALT-006
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+    source_artifact_file: MET-ALT-006_bill_c_15_43_2_royal_assent_full_text_undrip.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-050
+    - MET-GAP-028
+    supporting_artifact_hashes:
+      MET-ALT-050: efb70ed5453c88a0f829d072740f0f0987a2b3673cf35454985662fd2b11858a
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: bf91894626083204276e62fffa4677ef9e3e4480ab796b7cdf31cd9a67520664
+    record_sha256: 2f6d79296f642bc5d7c884678d1a0bed42348216243e94d3ea5a8688c520235c
   - vector_id: MET-VEC-0202
     vector_name: 2019-2023 Trans Mountain Expansion (TMX) — Federal Crown Buyout & Prairie Corridor
     historical_date: 2018-2024
@@ -85,6 +91,9 @@ vector_index:
     source_families:
     - corporate_financial
     - government_archive
+    - executive_order_or_oic
+    - secondary_reference
+    - official_gazette
     bluebook_mcgill_citation: Parliamentary Budget Officer, Trans Mountain Pipeline Valuation Reports [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -92,15 +101,21 @@ vector_index:
     - MET-VEC-0210
     - MET-VEC-0215
     - MET-VEC-0226
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-172
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125
+    source_artifact_file: MET-GAP-172_Canada_Gazette_2019-06-22_TMX_PC_2019_820_FullText.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-163
+    - MET-GAP-165
+    supporting_artifact_hashes:
+      MET-GAP-163: 49001d3731df95012ce8abd9bfe464ecd24aa4786dfe686b32cac28f296b45a5
+      MET-GAP-165: de9225b96ef7bbe2965180ba511c203d12ec7590bd3b4b67feb334f13557daff
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 1572acaec53df4b12b34b59625b1777ccc1017a76c131b74074c5b59d5452c4c
+    record_sha256: a30767ceff9ae1442270fd011a915e12e3d0996a8509db08e724c34884adfe9f
   - vector_id: MET-VEC-0203
     vector_name: 2019 Federal Indian Day Schools Settlement — Exclusion of Provincial/Metis Boarding Schools
     historical_date: '2019'
@@ -136,10 +151,16 @@ vector_index:
     source_artifact_hash: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
     source_artifact_file: MET-SRC-034_official_ile_a_la_crosse_boarding_school_class_a.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-068
+    supporting_artifact_hashes:
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: acafa7d992995d8c530025dcf4c9df8fd0df6d53cd1aa5128e872f25c4cce4c6
+    record_sha256: 1172d10aa1a63922752c7d342b7871efc6871fd5fd11a0a8eeda6dad4a8d7b3d
   - vector_id: MET-VEC-0204
     vector_name: 2019-2024 Self-Government Recognition & Implementation Agreements (MNA/MNO/MN-S)
     historical_date: 2019-2024
@@ -180,10 +201,12 @@ vector_index:
     source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 67fc758a3f9ed9abc3b9474ada5220ec5ae307f5529fb41e8a35f125b86f2025
+    record_sha256: c8017f870fdf4d5dd0b3d200d88ee29fa04f1e2ef2310e5885d862fd211f8762
   - vector_id: MET-VEC-0205
     vector_name: 2017-2024 Metis Child Welfare & Bill C-92 (S.C. 2019, c. 24) Implementation
     historical_date: 2019-2024
@@ -218,15 +241,17 @@ vector_index:
     - MET-VEC-0157
     - MET-VEC-0187
     - MET-VEC-0222
-    source_artifact_id: null
+    source_artifact_id: MET-SCC-011
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 0ecbb9212bed648e20cf3bdfd5c1c3d83ffdca7ccc0b84d0ed6c6178aa747e83
+    source_artifact_file: MET-SCC-011_Attorney_General_of_Quebec-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 3ad7b7ac3be29f7b206a23766dbd08a92071e382db742d6fd5d470365a2d9d6f
+    record_sha256: ff40fbd9eb0012ec774f405dd9c7ac9dcb9b52aa184e8af11bbb27f210c2217d
   - vector_id: MET-VEC-0206
     vector_name: 2023-2024 Bill C-53 (44-1) — Multi-Province Metis Self-Government Bill Dies on Order Paper
     historical_date: 2023-06-21 to 2024
@@ -265,15 +290,19 @@ vector_index:
     - MET-VEC-0204
     - MET-VEC-0220
     - MET-VEC-0224
-    source_artifact_id: MET-SRC-004
+    source_artifact_id: MET-ALT-005
     traceability_tier: 1
-    source_artifact_hash: 67958be946b265be7da9f612b3cadcae213e14bceae23f39e6de3503f53a7a9b
-    source_artifact_file: MET-SRC-004_bill_c_53_44_1_recognition_of_certain_metis_gove.html
+    source_artifact_hash: 79c8055f7897009f82cfbb2abb6f313b0a76b55ed56a80b32a0711393329bb67
+    source_artifact_file: MET-ALT-005_bill_c_53_44_1_first_reading_full_text_metis.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-004
+    supporting_artifact_hashes:
+      MET-SRC-004: 67958be946b265be7da9f612b3cadcae213e14bceae23f39e6de3503f53a7a9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f09dc836162534fd360dcc0001782b2466cbe481cdd02d3501e4e39e3da27c1b
+    record_sha256: bb5fcf2a5e2ebdd282b07126212afb4c5aa3897f94b7f2601585f22fb2abe475
   - vector_id: MET-VEC-0207
     vector_name: 2024-04-12 Shot Both Sides v. Canada (2024 SCC 12) — Declaratory Relief Survives Limitations
     historical_date: '2024-04-12'
@@ -294,12 +323,13 @@ vector_index:
     follow_the_money: Reopens judicial spotlight on unredressed historic Crown breaches regardless of Lameman (2008) monetary
       limitation bars.
     motive_and_quid_pro_quo: Prevent procedural time-bars from obscuring substantive dishonour of the Crown.
-    beneficiaries_and_dispossessed: Cornerstone modern authority anchoring 01_Pleadings_and_Complaints/ & 03_Motions_and_Briefs/.
+    beneficiaries_and_dispossessed: Cornerstone modern authority anchoring 01_Pleadings_and_Complaints/ & 04_Motions_and_Briefs/.
     primary_source: Shot Both Sides v. Canada, 2024 SCC 12 (MET-SRC-020 pending capture)
     corroborating_sources:
     - SCC Decisions database
     source_families:
     - judicial_docket
+    - secondary_historiography
     bluebook_mcgill_citation: Shot Both Sides v. Canada, 2024 SCC 12 [PENDING_PRIMARY_SOURCE PDF]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
       FRE 201
@@ -308,15 +338,19 @@ vector_index:
     - MET-VEC-0185
     - MET-VEC-0231
     - MET-VEC-0238
-    source_artifact_id: null
+    source_artifact_id: MET-SCC-010
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8
+    source_artifact_file: MET-SCC-010_Jim_Shot_Both_Sides-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-103
+    supporting_artifact_hashes:
+      MET-GAP-103: 833c3a8b816796502fa4b75331b77867c38226c68a4bcf9cb77b882e0cf99ae0
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 41115f633d2845ad5c93a9089fc4aec32b4c90d16a9b010671a625c0b7c9ccc3
+    record_sha256: 2a669d3f5cc2ba66a47e4fe5753c7d7c2156d00ebdf64e56e9428f2c80432cb2
   - vector_id: MET-VEC-0208
     vector_name: 2021-2024 Senate APPA & Independent Inquiries into Historic Metis Scrip Grievances
     historical_date: 2021-2024
@@ -347,15 +381,21 @@ vector_index:
     - MET-VEC-0003
     - MET-VEC-0133
     - MET-VEC-0204
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-050
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: ce021211c79f53d8882aacb30eb4e220fa09160c4fa75a3841f22d7b525a7a20
+    record_sha256: 810ac961851c7e3bfe5ebf4eef2e5134f0bd52c9046f06029e4dc936e338dc1b
   - vector_id: MET-VEC-0209
     vector_name: 2020-2024 CN / CPKC Railway Consolidation & Prairie Grain/Resource Freight Corridors
     historical_date: 2021-2024
@@ -396,10 +436,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f8dd353145fbe26258211c18db92e914a581d870d80e1a27eb596820f0967660
+    record_sha256: 141a5b514d63c18c019b3278f82bc8a60fe11191b191103f22664853508fd1c3
   - vector_id: MET-VEC-0210
     vector_name: 2016-2024 Athabasca Oil Sands Tailings, Seepage & Downstream Metis Health Impacts
     historical_date: 2016-2024
@@ -443,10 +485,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 691b75f3659a0cd377b58af7c3ab50809902e178828d89139199a00b9abe5305
+    record_sha256: 0e34426f2cb71f08bfbd99af285e18d35dfbe51b61c299cfc06b52499181ea8f
   - vector_id: MET-VEC-0211
     vector_name: 2016-2024 Manitoba Hydro, SaskPower & Provincial Grid/Mining Transmission Expansions
     historical_date: 2016-2024
@@ -484,10 +528,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: dfdf43d655cc7a0d8e94313fb82a475ce0d326c90241aef69018449d5a0254d4
+    record_sha256: 4c7fe8314c12bfcad5f2707c9b9542493c24baad4e2fe212e4f85591e70ccf84
   - vector_id: MET-VEC-0212
     vector_name: 2023-10-13 Reference re Impact Assessment Act (2023 SCC 23) — Federal Jurisdiction Rift
     historical_date: '2023-10-13'
@@ -524,15 +570,19 @@ vector_index:
     - MET-VEC-0217
     - MET-VEC-0226
     - MET-VEC-0232
-    source_artifact_id: null
+    source_artifact_id: MET-SCC-012
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 3aa24635d5c5b3d8856c03a80f885064d139221daba15444df26d658dac74fc2
+    source_artifact_file: MET-SCC-012_Attorney_General_of_Canada_v._Attorney_General_of_Alberta-en.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-008
+    supporting_artifact_hashes:
+      MET-ALT-008: 8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f0123bb100ebc86ce9dc355d0a987ccd735370918d6186ad2cef467030374594
+    record_sha256: dbe337e8620639d8ef2e2b7612199d74ded22ae2211f34f7f87976f0c6a77545
   - vector_id: MET-VEC-0213
     vector_name: 2020-2024 Silica Sand, Lithium, Potash & Oil-Sands Lease Conflicts (Manitoba / SK / AB)
     historical_date: 2020-2024
@@ -573,10 +623,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: d52cfe6280ec5caef59037666cb32db17c3ca61988e7b602326bb3eb2e66d00f
+    record_sha256: a4fcccc5b0c02b35e3242a3471c054178d02e69907dc19c23202276ccf86b549
   - vector_id: MET-VEC-0214
     vector_name: 2021-2024 Northern Saskatchewan Uranium Expansion & Athabasca Basin Exploration
     historical_date: 2021-2024
@@ -605,6 +657,8 @@ vector_index:
     - corporate_financial
     - government_archive
     - metis_governance
+    - regulatory_docket
+    - government_portal
     bluebook_mcgill_citation: CNSC & IAAC Project Registry — Athabasca Basin Uranium Projects [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -612,15 +666,17 @@ vector_index:
     - MET-VEC-0195
     - MET-VEC-0213
     - MET-VEC-0232
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-171
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: eac1e244bf19705b40d43d8331af16ef4c457e62c76111f34e902bcfe70d04d7
+    source_artifact_file: MET-GAP-171_CNSC_Uranium_Saskatchewan_Portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e74f4e6f98f846cba08aab2a976f265ac762d1b8737c4b58c6d4459e7915a2f3
+    record_sha256: 454130a9360c3599d9a7f06883a3240c98197f301e8b0d45798b1bdc467fd524
   - vector_id: MET-VEC-0215
     vector_name: 2021-2024 Federal 'Reconciliation' Spending vs. Unquantified Historic Dispossession Gap
     historical_date: 2021-2024
@@ -646,21 +702,25 @@ vector_index:
     source_families:
     - government_archive
     - corporate_financial
+    - parliamentary_committee
+    - fiscal_budget_record
     bluebook_mcgill_citation: Public Accounts of Canada (2021-2024) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
     - MET-VEC-0136
     - MET-VEC-0202
     - MET-VEC-0216
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-167
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 288c63cb34168aaffa7a3815ce9294529176434fb7a885ffdd9d53cf387a2f81
+    source_artifact_file: MET-GAP-167_PBO_Overview_Contingent_Liabilities_Indigenous_Claims.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 2b73a4c250355682bf8caadb88946ae94c971f21572fdf544096519a3f057e04
+    record_sha256: 0b665ac5625ee879f06014d236c94e18f20e2419cdf40dd60721be9b8afe9472
   - vector_id: MET-VEC-0216
     vector_name: 2021-2024 UN Human Rights Committee / CERD / UNDRIP Compliance Concerns re Canada
     historical_date: 2021-2024
@@ -678,7 +738,7 @@ vector_index:
     - UN CESCR (ICESCR)
     - UN Special Rapporteur on Indigenous Peoples
     - Government of Canada
-    follow_the_money: International compliance reporting framework informing shadow-report filings (04_International_Tribunals/).
+    follow_the_money: International compliance reporting framework informing shadow-report filings (05_International_Tribunals/).
     motive_and_quid_pro_quo: Hold Canada to binding treaty commitments (ICCPR Arts. 1, 2, 26, 27; ICESCR; ICERD) and UNDRIP
       standards.
     beneficiaries_and_dispossessed: Provides international corroborative record complementing domestic declaratory litigation.
@@ -696,15 +756,27 @@ vector_index:
     - MET-VEC-0201
     - MET-VEC-0215
     - MET-VEC-0238
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-018
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 3eec813d9a36f41f3a8c11aed015e6c428b29db9b6bc266700ce3b74888978a6
+    source_artifact_file: MET-GAP-018_open.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-025
+    - MET-GAP-002
+    - MET-GAP-019
+    - MET-GAP-020
+    - MET-GAP-028
+    supporting_artifact_hashes:
+      MET-ALT-025: 2b78fdbdd1269a6fb4f4fc6580ffaa9219c930ab14eda001c28186c0465c25a2
+      MET-GAP-002: dfe8771d20d6355d9874471ee7e609465ddcb3fb9b4c05dafbb88754bdb864b7
+      MET-GAP-019: bcbb96a71aaaf818871fa1eef2f58ee35a787c76a6a7414dfacbcf4c4082a595
+      MET-GAP-020: 411a2b19609784c9e463cf45bd50dff30b4e4e916c3c40405703e1ec8d857f28
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 607abb1dbe90fc1538caab05706247efb5ff45350f95847a2980eadbf18021fd
+    record_sha256: b526a1a8e99a41dff21d2d62e66b0deb887fea61c6188ef84c9fb3f30b6dd468
   - vector_id: MET-VEC-0217
     vector_name: 2022-2024 Saskatchewan First Act (S.S. 2023, c. 9) & Alberta Sovereignty Act — Resource Assertion
     historical_date: 2022-2023
@@ -731,6 +803,7 @@ vector_index:
     source_families:
     - statutory_text
     - metis_governance
+    - government_portal
     bluebook_mcgill_citation: Saskatchewan First Act, S.S. 2023, c. 9 (Sask.) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
       FRE 201
@@ -738,15 +811,21 @@ vector_index:
     - MET-VEC-0140
     - MET-VEC-0212
     - MET-VEC-0218
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-161
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: fa53bff72963c199d8495fbd7fc37a70c71ce17a220f04309cbc5e76eeef04bd
+    source_artifact_file: MET-GAP-161_Saskatchewan_First_Act_SS_2023_c9_FAOLEX.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-162
+    - MET-GAP-166
+    supporting_artifact_hashes:
+      MET-GAP-162: 9038bcacbbba081d2b096021c8bd685fa3b2dc5d3e3cfc8ed6cd9b622c88d92a
+      MET-GAP-166: 82c341218f3d1b022b4831a1e36093365a6e7abc7fe0367212636d3dba3cb6cc
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 947f1a1b2b481daf0ce716d9ae291cd2af1413ab8f1bbd1a3164f3b6c8225f4e
+    record_sha256: d35f7b0a2cbf9314a21d289d42000403018d5284249345099911ae268860cee5
   - vector_id: MET-VEC-0218
     vector_name: 2023-2024 Prairie Metis Consultation Protocol Failures & Cumulative-Effects Gaps
     historical_date: 2023-2024
@@ -787,10 +866,12 @@ vector_index:
     source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e65dea4cf3a31028191ad0fd62b5c2d51b78f2d715229e7b51d0266914462fd6
+    record_sha256: b4726916325656565c6d3abd85be846820c918de7f198d74b011b9c6b0133d77
   - vector_id: MET-VEC-0219
     vector_name: 2023-2024 Metis Economic Development & Sovereign Infrastructure Counter-Models
     historical_date: 2023-2024
@@ -828,10 +909,12 @@ vector_index:
     source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
     source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: fcaa7b1b44a701332c58853850d304d72efbd0864ed46ad3423e99a6848fea22
+    record_sha256: 2cf706b5a8863cbf95a71ff6bd659966c72ba4f4990e0964a8189f8f0fb3e884
   - vector_id: MET-VEC-0220
     vector_name: 2021-2024 Realignment of MNC, MMF Withdrawal & Intra-Metis Identity Litigation
     historical_date: 2021-2024
@@ -851,7 +934,7 @@ vector_index:
     - Otipemisiwak Metis Government (MNA)
     follow_the_money: Fragmentation complicates unified national bargaining leverage on Bill C-39 and Crown consultation allocation.
     motive_and_quid_pro_quo: Competing definitions of historic Metis Nation homeland vs. provincial rights-bearing communities.
-    beneficiaries_and_dispossessed: Major litigation/advocacy vulnerability addressed candidly in 05_Strategic_Doctrines_and_Red_Team/.
+    beneficiaries_and_dispossessed: Major litigation/advocacy vulnerability addressed candidly in 07_Strategic_Doctrines_and_Red_Team/.
     primary_source: MNC / MMF / MNO Public Governance Releases (MET-SRC-031/032)
     corroborating_sources:
     - Court proceedings / Bill C-53 committee transcripts
@@ -866,15 +949,19 @@ vector_index:
     - MET-VEC-0204
     - MET-VEC-0206
     - MET-VEC-0224
-    source_artifact_id: MET-SRC-031
+    source_artifact_id: MET-GAP-038
     traceability_tier: 1
-    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
-    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    source_artifact_hash: ee4be31d8901bbd680a4eadc81de00fe526db05d2a24022903461cb1d4c03974
+    source_artifact_file: MET-GAP-038_MNC_v_Chartier_Costs_Endorsement_2026-05-04.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-031
+    supporting_artifact_hashes:
+      MET-SRC-031: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 03963ce1bf6bb3e4210fc16d4dd362b0e9ed395f880abf6b8af84594b5f1159f
+    record_sha256: 5a68fba1406eaa5d88ceb99f97b6baa121fbd5c0c12fc1cce2f4b5365d36ac61
   - vector_id: MET-VEC-0221
     vector_name: 2024-09 to 2024-11 Finalization & Ratification Prep of Red River Metis Treaty
     historical_date: 2024-09 to 2024-11
@@ -907,15 +994,21 @@ vector_index:
     - MET-VEC-0192
     - MET-VEC-0222
     - MET-VEC-0224
-    source_artifact_id: MET-SRC-002
+    source_artifact_id: MET-GAP-039
     traceability_tier: 1
-    source_artifact_hash: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
-    source_artifact_file: MET-SRC-002_bill_c_21_45_1_red_river_metis_self_government_r.html
+    source_artifact_hash: ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9
+    source_artifact_file: MET-GAP-039_RCAANC_Red_River_Metis_Treaty_Summary.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-031: 6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: d1a8fdce09a7027532324caea58b4704427437a2758524cab0640f032d33a25a
+    record_sha256: 5ca4b973fb042ca9902f637bfb62bc091198bd02c52f137be76d48bf4f495966
   - vector_id: MET-VEC-0222
     vector_name: 2024-11-30 Signature of Red River Metis Self-Government Treaty — Scope Limits
     historical_date: '2024-11-30'
@@ -958,15 +1051,23 @@ vector_index:
     - MET-VEC-0221
     - MET-VEC-0224
     - MET-VEC-0231
-    source_artifact_id: MET-SRC-002
+    source_artifact_id: MET-GAP-037
     traceability_tier: 1
-    source_artifact_hash: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
-    source_artifact_file: MET-SRC-002_bill_c_21_45_1_red_river_metis_self_government_r.html
+    source_artifact_hash: 91bbfab0e174c7b1e2b4ecc0404f5c859b6fac855a7b26a3e4a0885fca94d55a
+    source_artifact_file: MET-GAP-037_Red_River_Metis_Treaty_2024-11-30.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-GAP-039
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-031: 6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535
+      MET-GAP-039: ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f0e84a2a788cc06e226593c52fd79f0a7ecd45f0f05088d6dd11b63c6ca95b6e
+    record_sha256: f0a15a8fe352299e6fb60288ec28f144480c15eb11f751a38d24a545426992d6
   - vector_id: MET-VEC-0223
     vector_name: 2025-09-29 Saskatchewan Apology & $40.2M AIP — Ile-a-la-Crosse Boarding School
     historical_date: '2025-09-29'
@@ -1001,15 +1102,19 @@ vector_index:
     - MET-VEC-0041
     - MET-VEC-0155
     - MET-VEC-0225
-    source_artifact_id: MET-SRC-034
+    source_artifact_id: MET-GAP-035
     traceability_tier: 1
-    source_artifact_hash: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
-    source_artifact_file: MET-SRC-034_official_ile_a_la_crosse_boarding_school_class_a.html
+    source_artifact_hash: fe7de6f692abd5284db05d1c136f54fa540ea7f5da3da9dc34ad3babbb39b5f9
+    source_artifact_file: MET-GAP-035_ILEX_Settlement_Agreement_Saskatchewan_2026.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e7332ab64e7bf2b40fbf13b63da316eb85b4c5cb869737439303dd4b30bce13f
+    record_sha256: 3269e53f2b997c7723aa6d35ea902fc5a249d6305526e04f36a76b7a62433a99
   - vector_id: MET-VEC-0224
     vector_name: 2026-02-12 to 2026-12-09 Bill C-21 (45-1) — Red River Metis Treaty Act Stalled in Committee
     historical_date: 2026-02-12 to 2026-12-09
@@ -1047,15 +1152,21 @@ vector_index:
     - MET-VEC-0226
     - MET-VEC-0231
     - MET-VEC-0240
-    source_artifact_id: MET-SRC-002
+    source_artifact_id: MET-ALT-004
     traceability_tier: 1
-    source_artifact_hash: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
-    source_artifact_file: MET-SRC-002_bill_c_21_45_1_red_river_metis_self_government_r.html
+    source_artifact_hash: 9d8036dbdadb36e0f46d52bf3f5ccebcc8b649a0295ddbbc0d487c4f4f312378
+    source_artifact_file: MET-ALT-004_bill_c_21_45_1_first_reading_full_text_red_r.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-042
+    - MET-SRC-002
+    supporting_artifact_hashes:
+      MET-ALT-042: c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 53850a89d90c8ec22f76d91ffd1c9b53816055773b30c723627e90d72b64187d
+    record_sha256: 5cb13549b3842ec925fce1df94ac0e26be0194030f3af5d73f1c347686f868e4
   - vector_id: MET-VEC-0225
     vector_name: 2026-01-29 to 2026-04-29 Ile-a-la-Crosse $92.14M Joint Settlement Approval & Claims Window
     historical_date: 2026-01-29 to 2026-06-01
@@ -1095,15 +1206,31 @@ vector_index:
     - MET-VEC-0190
     - MET-VEC-0203
     - MET-VEC-0223
-    source_artifact_id: MET-SRC-034
+    source_artifact_id: MET-GAP-033
     traceability_tier: 1
-    source_artifact_hash: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
-    source_artifact_file: MET-SRC-034_official_ile_a_la_crosse_boarding_school_class_a.html
+    source_artifact_hash: 6ba24bd6882999e3b1c459d568f20e9c615800f469fdfc6f249542ac4c910fd3
+    source_artifact_file: MET-GAP-033_ILEX_Settlement_Approval_Reasons_2026-04-29.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-034
+    - MET-GAP-035
+    - MET-GAP-036
+    - MET-GAP-040
+    - MET-GAP-041
+    - MET-GAP-042
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-GAP-034: 925383a45d5b1807ccdfc0351bcf5ab01b38e27bdf6ba183a1a8d6ac65b2cd42
+      MET-GAP-035: fe7de6f692abd5284db05d1c136f54fa540ea7f5da3da9dc34ad3babbb39b5f9
+      MET-GAP-036: c9d09c7ddabd96d53289da6c8fd38e28cc2271bc49ab6124f25ed432c62a976c
+      MET-GAP-040: 0be4f2de346d95a350e9a52b43bfac06ff36516d98282d2a6d767f5a6b34ebbe
+      MET-GAP-041: 8b882dac38e34fb07adfab7affc2addc2c903fddd06ac219a37e491f8215bd45
+      MET-GAP-042: 9f30e92582117fdd315e5330c738fd432857a3de1bd0762291a8b51f7bef9d3a
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 169a3da7aa6abda7f80af562382e1b3aa092d2f40c322ce7e2f088e859443d26
+    record_sha256: 50cd6315b5d7821cb99d5adadde863a859ef0ed239705506eb0b81a630276b5d
   - vector_id: MET-VEC-0226
     vector_name: 2025-06-06 to 2025-06-26 Bill C-5 — One Canadian Economy Act / Building Canada Act (S.C. 2025, c. 2)
     historical_date: 2025-06-06 to 2025-06-26
@@ -1151,15 +1278,21 @@ vector_index:
     - MET-VEC-0227
     - MET-VEC-0231
     - MET-VEC-0233
-    source_artifact_id: MET-SRC-003
+    source_artifact_id: MET-ALT-003
     traceability_tier: 1
-    source_artifact_hash: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
-    source_artifact_file: MET-SRC-003_bill_c_5_45_1_one_canadian_economy_act_building.html
+    source_artifact_hash: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+    source_artifact_file: MET-ALT-003_bill_c_5_45_1_royal_assent_full_text_one_can.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-041
+    - MET-SRC-003
+    supporting_artifact_hashes:
+      MET-ALT-041: 30f165b1d6f07dbfa40f6f3426b5b3bd28a19e7a4654e66f811b26c999e50060
+      MET-SRC-003: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 8f79df3502260757b28dda67a7f37cdfa15eaaff4993f8a80e1b969ad60a2c18
+    record_sha256: 69c991d7d64aecf42ae7b367a2946d95b063a96b0f634ba5739f7bc08ccf4221
   - vector_id: MET-VEC-0227
     vector_name: 2026-09-21 Bill C-39 Introduction & First Reading — Building Canada Strong Act (45-1)
     historical_date: '2026-09-21'
@@ -1186,6 +1319,7 @@ vector_index:
     - House of Commons Order Paper (Sept 21, 2026)
     source_families:
     - parliamentary_legislation
+    - statutory_text
     bluebook_mcgill_citation: 'Bill C-39, 45th Parl., 1st Sess., 1st Reading (Sept. 21, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
       MET-SRC-001]'
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
@@ -1196,15 +1330,19 @@ vector_index:
     - MET-VEC-0235
     - MET-VEC-0236
     - MET-VEC-0240
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-001
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 5acae4079a99c53489dcc55921802979b5ef6783922f64dbe34bed914b8b14cd
+    source_artifact_file: MET-ALT-001_bill_c_39_45_1_first_reading_full_text_build.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 8d4c075ec8eb82d9b9d38c46b73bdc616bbbb4ab780a4af31d492d15c7dccca4
+    record_sha256: a227ab39a19ab251e0dd8d971a131e4188535e26c2ba4c3133651037c5f813f5
   - vector_id: MET-VEC-0228
     vector_name: 2026-10-08 Bill C-39 Second Reading & Special House Committee CC39 Referral
     historical_date: '2026-10-08'
@@ -1243,10 +1381,22 @@ vector_index:
     source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-GAP-058
+    - MET-GAP-059
+    - MET-GAP-069
+    - MET-GAP-070
+    supporting_artifact_hashes:
+      MET-GAP-052: bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6
+      MET-GAP-058: 727b0775675934dc3bfc24718098170626a2f5c3d137d5b0df737342402eca5e
+      MET-GAP-059: 99439f1fe9b61b9a96a56963ba7476408822b68a0526cb7fabce9271c7695e4c
+      MET-GAP-069: 512ba67ca932fee56bfbea203f5d3f4b994fe578bb07f6db994f77897673e119
+      MET-GAP-070: 83a175a8ddbc2bccb87ea9cd9a94934ca0f674a427789ccea3ab240806f8fa15
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: cc869d63ed80c537c36562f3fe00a3ea20030084ef92e7daff9eb4d512a80147
+    record_sha256: 5f709b718a292ab357760585d19b3ef033d20ca878b54512fffa277a713330ac
   - vector_id: MET-VEC-0229
     vector_name: 2026-12-03 Bill C-39 House Third Reading Passage (Sitting 176)
     historical_date: '2026-12-03'
@@ -1269,6 +1419,8 @@ vector_index:
     - Hansard Sitting 176 (Dec 3, 2026)
     source_families:
     - parliamentary_legislation
+    - parliamentary_committee
+    - statutory_text
     bluebook_mcgill_citation: 'Bill C-39, 45th Parl., 1st Sess., 3rd Reading (Dec. 3, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED:
       MET-SRC-001]'
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
@@ -1277,15 +1429,21 @@ vector_index:
     - MET-VEC-0230
     - MET-VEC-0237
     - MET-VEC-0240
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-052: bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: b4a45ab5e9a41684891f7ce265702e72655bb018a5015e636fc86fd6d3582ddf
+    record_sha256: 22cdd2adfdf62999fc00692e6abb5b6f4366ea4bf6485428c3735439133985f6
   - vector_id: MET-VEC-0230
     vector_name: 2026-12-16 Senate Passage Without Amendment & Royal Assent (S.C. 2026, c. 36)
     historical_date: '2026-12-16'
@@ -1325,15 +1483,115 @@ vector_index:
     - MET-VEC-0237
     - MET-VEC-0238
     - MET-VEC-0240
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-053
+    - MET-GAP-061
+    - MET-GAP-062
+    - MET-GAP-095
+    - MET-GAP-096
+    - MET-GAP-112
+    - MET-GAP-113
+    - MET-GAP-114
+    - MET-GAP-115
+    - MET-GAP-116
+    - MET-GAP-117
+    - MET-GAP-118
+    - MET-GAP-119
+    - MET-GAP-120
+    - MET-GAP-121
+    - MET-GAP-122
+    - MET-GAP-123
+    - MET-GAP-124
+    - MET-GAP-125
+    - MET-GAP-126
+    - MET-GAP-127
+    - MET-GAP-128
+    - MET-GAP-129
+    - MET-GAP-130
+    - MET-GAP-131
+    - MET-GAP-132
+    - MET-GAP-133
+    - MET-GAP-134
+    - MET-GAP-135
+    - MET-GAP-137
+    - MET-GAP-138
+    - MET-GAP-139
+    - MET-GAP-140
+    - MET-GAP-141
+    - MET-GAP-142
+    - MET-GAP-143
+    - MET-GAP-144
+    - MET-GAP-145
+    - MET-GAP-146
+    - MET-GAP-147
+    - MET-GAP-148
+    - MET-GAP-149
+    - MET-GAP-150
+    - MET-GAP-151
+    - MET-GAP-153
+    - MET-GAP-154
+    - MET-GAP-155
+    - MET-GAP-156
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-053: 34b5d2d41268e07fa5ed9f7c3a979f808a830854fad772b3ba30f8650ae18cc8
+      MET-GAP-061: 2fbb8d3c125d8ebac472f8ba83e51a7d8d0409c3761a9039265603f006451cfb
+      MET-GAP-062: 157963b2e9df3c2b9ccfce97bc621a2cebf9d0891361b9892ef80d4b6b0cadb8
+      MET-GAP-095: d7275320c75e661ccee1966d568b8fbde262f7b1615aa754dba7fc7934c2120c
+      MET-GAP-096: 6b28c7968efc8840ac4561323696c136562307f808cbfddcbbe5ca10c8e77daf
+      MET-GAP-112: 27c2470e02a8fa2f08ec5a223fc2b6527c4724b1f0170e06b0124287e7d2b071
+      MET-GAP-113: f1b3f2aa93095d3b11d108a449e3098fcfa8d902baf4164a00e2d7204888540c
+      MET-GAP-114: a8579a598b7672d850994807f38a6dc16b6e0f7fd5e86a10c3df213e4c6cb851
+      MET-GAP-115: ef504e733275868e2f4174f716b5a60cabca543a396ef8f3f83fff8401fb0fdc
+      MET-GAP-116: a138054f99b7c16bd51d7fe1bfbed6a09b9fd90d861b081918e1056a125ca6d9
+      MET-GAP-117: 868fe0c9d06ff34f4bd361a27ac513b4a8c05289b454a294dc30e85ad2aeb0b2
+      MET-GAP-118: c7faf4ca34cd428b6b26b29bc0cd0e9e22cbfe502d0b74631608fe47fadcd6ff
+      MET-GAP-119: 7aed6607ec83d59aadb4828aabccf95cf5ed893cbaa54548f5d82fdd51666d01
+      MET-GAP-120: 6e7f5f76518fe24c76c25fc473746f09c95dd8687b57eddbecfa5c82291931cb
+      MET-GAP-121: e5ce6a4f19d21102b2052e1d5ac702a38bc1ca6435945289b154c9ad98a84968
+      MET-GAP-122: 214cb644196de932ec5dbcedf3a33a3bebbf5075ab3240c6010ce467b205cdf5
+      MET-GAP-123: b5dd3b61df1db4b0d789eb9956c6f4752a07da294d2f41b2aa29dcf5d1b49ef6
+      MET-GAP-124: b92492c9eea3de249947081d9cf18878cb7ad9ca41f7bfc89bd600806d219d08
+      MET-GAP-125: 95e59b367aad30b21a6954532c086f011ede3e591526cae86f87d288555ccc71
+      MET-GAP-126: 3550fa9ec79efcec3c0321b2f832ec4c2799ea3034e717a2d240f05622954e4c
+      MET-GAP-127: a2cf80bc689b60c7efd56e7e948485e804307172137a59d5bcde974337cb4ef1
+      MET-GAP-128: 5bb3b6cc03b34248bb28a0b66cd311d9dd25b322bd165b197b966f2b8846bf90
+      MET-GAP-129: f9e42013a07d2eb03b690a5c1b21820edf6b93c9d75550aef2522787b31d5642
+      MET-GAP-130: 9840e5b35fed516979e01e203bdf22d94319ea1e77a586c10ba2e20c6b4f82b7
+      MET-GAP-131: 1b379c582d015e4385d1b82bddbc45d64520c47e7c3027676be1f1c1f52291bb
+      MET-GAP-132: cedbf73a32bd773a85252add263ea14a7d12a885bbea93e4930c3963df50174b
+      MET-GAP-133: 9352e68dfa167d101e587aa8a0293e026d4d697ef9a45b99725dcb51eacfdb78
+      MET-GAP-134: d7631f4049a038c45e77e1ec27f716d67f678838b6cbd9937f9a9b06ded88d92
+      MET-GAP-135: a9b16dd49a022629d059ce220eb03d3e184b9c0cb9c20e3dc0a9b53eed1c2952
+      MET-GAP-137: 52c2f36b861bf7cbb09df4c5d07aabe5a4b1324039ac68424f31b0ea6ee26ff7
+      MET-GAP-138: 58c391d183badebe7f4edfb2508c4e6633758df8397035029147409653fb0870
+      MET-GAP-139: 64fb1884e01a2d12d064717bbc65f18832faeef00c6e124b1c5849c0f35943b0
+      MET-GAP-140: 7bc82891f98eb42c1424775bf5c3db2de126dcb669fa16e569dbeb98262bee2c
+      MET-GAP-141: 8926e95420f857b6ec937c236a2f908ab145d13bb8e117b117fc893a410c0077
+      MET-GAP-142: a2402b606f54e1feac12eba0d9c42348731a6a8a49c5fe748c05d144172f35d3
+      MET-GAP-143: 2a87542cca6fed4b0a546f8a668299c78eeb0f8f727cea5798946fa666083a1d
+      MET-GAP-144: 4df2388c0f391623542ea19307242250c23daf666f85f08e5cbb03433763623d
+      MET-GAP-145: 4b2f94149930db86eff580137d4ca29033a3937556d6a16dbb544ed4b38ccb6c
+      MET-GAP-146: 3db26413a412f88e8f4a31372726a54d6b42f69e9cd40b023cfcd1ff0c698894
+      MET-GAP-147: c04dfb617571bb906563214bc5e2819ef30678fe060b96fc25f622ccfc86a444
+      MET-GAP-148: d927093cd92366d25077c7946a97fb3181bf0bbd73ab5a2870b1da9fb0ef31ef
+      MET-GAP-149: e2e4e6c0b2efa6cdc92117b5b2ac68a4451d6e2de28cc15b61d2efd12ba687a2
+      MET-GAP-150: 2b32927313ce1d7ccb84c2bf0d1f9948e47258b4922fcc2a7ab4ff4b644d8e39
+      MET-GAP-151: 249efc1d3f20caaca4e266278119c1f738ead42391f91d6d86c48a1e5de77759
+      MET-GAP-153: d36dc13ce837cdac5b1c91860681da8b30dc47bc28e4fd0c800ef26fda2a6e79
+      MET-GAP-154: 82fed6dcf8ed3edfed6005404fea6867cbc87f79db83434c88da5155465b9d52
+      MET-GAP-155: aa2d55f638533a75ee73c05a9ca7e90bb3e90e7d13dfa48125ac9ea1ce42dc71
+      MET-GAP-156: 4296b7a0c76eedc724f28ed22c9fd6fa1db12a3540014b408e3457faf00e45a4
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: bad7b612e75fb3cfdcf3a0d82345d691c74eda4d0db78d79e498da24ba1025ab
+    record_sha256: 1c7a13d7f721b7f1b79e8f59ee5df359282357a8f52523f3d3ce8fb7dc734f73
   - vector_id: MET-VEC-0231
     vector_name: 2026 Bill C-39 Retroactive Master Spine Node — 418-Year Structural Continuity (1608–2026)
     historical_date: 1608-2026
@@ -1387,15 +1645,39 @@ vector_index:
     - MET-VEC-0226
     - MET-VEC-0227
     - MET-VEC-0230
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-001
+    - MET-ALT-012
+    - MET-ALT-013
+    - MET-GAP-011
+    - MET-GAP-028
+    - MET-GAP-048
+    - MET-GAP-060
+    - MET-GAP-067
+    - MET-GAP-068
+    - MET-SRC-001
+    - MET-TXT-013
+    supporting_artifact_hashes:
+      MET-ALT-001: 5acae4079a99c53489dcc55921802979b5ef6783922f64dbe34bed914b8b14cd
+      MET-ALT-012: ad4b4c833d7aa67cf938ce660fcdd0127bd402b21fdfeddb3980e869c83f8d1d
+      MET-ALT-013: 2b016b8235aea043c5a58b3b2a1f944d5fc743c610ae70f37ece996c8ca7ce0b
+      MET-GAP-011: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+      MET-GAP-048: 3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621
+      MET-GAP-060: b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+      MET-TXT-013: 9e91158f419944c495837e44fbaefee1387c2f736369af9292b64a732e7b12bf
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 962302a7ef4b4528355c15a70c8f759a32525e806d8dd943aa160d174db188e9
+    record_sha256: 8871adc1168d6a7268d1bff8b030157b36604881e613e4a278f88e7b221a909a
   - vector_id: MET-VEC-0232
     vector_name: 2026 Bill C-39 Part 1 — IAA One-Year Decision Cap, Permit Bundling & CER/CNSC Delegation
     historical_date: '2026-12-16'
@@ -1437,15 +1719,25 @@ vector_index:
     - MET-VEC-0233
     - MET-VEC-0234
     - MET-VEC-0237
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SCC-012
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-091: 76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee
+      MET-GAP-092: 3930a0325fd10248ce51e78c9f4b6a8d00bba86a135cff3e9157dfb811ec8605
+      MET-SCC-012: 3aa24635d5c5b3d8856c03a80f885064d139221daba15444df26d658dac74fc2
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 9a64d3e183b3da08cfa516e184e170208b35b11933799d2f7fdc31e21263b6ac
+    record_sha256: 40ea0cc87ee24c379e705ef854f2519376102b23e952f053459a2ff2321cc1e1
   - vector_id: MET-VEC-0233
     vector_name: 2026 Bill C-39 Part 1 — 'Regions of National Interest' & Major Projects Office Synergy
     historical_date: '2026-12-16'
@@ -1485,15 +1777,29 @@ vector_index:
     - MET-VEC-0226
     - MET-VEC-0232
     - MET-VEC-0239
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-GAP-087
+    - MET-GAP-089
+    - MET-GAP-090
+    - MET-GAP-094
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-ALT-003: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+      MET-GAP-087: f64e1e2a06e927eb10fb257624db7cdc760f2e7227a91766bea8b7503df79761
+      MET-GAP-089: 8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd
+      MET-GAP-090: 24e2d4f0857d2e2c1dcd33b488acc81d3bb95a8f17e20016fb29f7b2e1b2077c
+      MET-GAP-094: f6d289239284fcfbf787156cdebdc903fc81f6725c42b15de3a54d6b85e6d5db
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: be7a17778699ce226a81a6a56d848c868b79ad4a0885b29f4f772c4f2c14bcce
+    record_sha256: a15f368b3ff77793d10e28d4247475851acb859fe3d55afd67c51d1777dfed1e
   - vector_id: MET-VEC-0234
     vector_name: 2026 Bill C-39 Part 1 — CNWA Ministerial Exemptions, SARA, Fisheries Act & CEPA Amendments
     historical_date: '2026-12-16'
@@ -1530,15 +1836,23 @@ vector_index:
     - MET-VEC-0188
     - MET-VEC-0210
     - MET-VEC-0232
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-091: 76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee
+      MET-GAP-092: 3930a0325fd10248ce51e78c9f4b6a8d00bba86a135cff3e9157dfb811ec8605
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 678ed93845745428d323a8d20eeef48ade52ed2cc1f87a045f8306461bcbd070
+    record_sha256: 55e98662aa6dbb934e5ec657257710d22972757c84d0e8038d308ba3ac552222
   - vector_id: MET-VEC-0235
     vector_name: 2026 Bill C-39 Parts 2 & 3 — Transport Corridors, Canada Labour Code & WEPPA
     historical_date: '2026-12-16'
@@ -1574,15 +1888,21 @@ vector_index:
     linked_vectors:
     - MET-VEC-0209
     - MET-VEC-0227
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-088
+    - MET-SRC-001
+    supporting_artifact_hashes:
+      MET-GAP-088: d0960fcd9113510dbb3fe56272dddc6c7d1b10ac7c904e06902220e00415b1cd
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 4a44db16d4fd7042c8d67be0bc00e66f7c1699576f1ae62f2cf4fe22d79ea703
+    record_sha256: 68d48a86dc5d6693ff7078bfdc2d313dcb63a75e54c6a7c08ad3e844246cdb27
   - vector_id: MET-VEC-0236
     vector_name: 2026-10 to 2026-12 MNC & Otipemisiwak Metis Government Opposition — UNDRIP Act s. 5 Breach
     historical_date: 2026-09 to 2026-12
@@ -1620,15 +1940,27 @@ vector_index:
     - MET-VEC-0228
     - MET-VEC-0237
     - MET-VEC-0238
-    source_artifact_id: MET-SRC-031
+    source_artifact_id: MET-GAP-071
     traceability_tier: 1
-    source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
-    source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
+    source_artifact_hash: 9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96
+    source_artifact_file: MET-GAP-071_CC39_Brief_Otipemisiwak_Metis_Gov.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-072
+    - MET-GAP-125
+    - MET-GAP-130
+    - MET-SRC-031
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-GAP-072: ba63610f9ff77acbdbb775fc57f3b97bcecc49aaa9884587542497863dcb11d8
+      MET-GAP-125: 95e59b367aad30b21a6954532c086f011ede3e591526cae86f87d288555ccc71
+      MET-GAP-130: 9840e5b35fed516979e01e203bdf22d94319ea1e77a586c10ba2e20c6b4f82b7
+      MET-SRC-031: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 9fb800c862dcf67dfbd61545a1b4e4bfda15019855922e5d3183a0fe85edbfd6
+    record_sha256: 11ceecdbe27bc13f880ffb19a32eccb6b1c68fe34e292575feb8fb455f7a2f19
   - vector_id: MET-VEC-0237
     vector_name: 2026-11 to 2026-12 MNO Senate Amendment Proposals — Consultation Timeline Safeguards
     historical_date: 2026-11 to 2026-12
@@ -1663,15 +1995,21 @@ vector_index:
     - MET-VEC-0232
     - MET-VEC-0236
     - MET-VEC-0239
-    source_artifact_id: MET-SRC-032
+    source_artifact_id: MET-GAP-073
     traceability_tier: 1
-    source_artifact_hash: 28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3
-    source_artifact_file: MET-SRC-032_mno_official_portal_bill_c_39_amendment_submissi.html
+    source_artifact_hash: 75633189d59a013b0b6cc3d78c1a501455c69731716191a43051205f8e7a10df
+    source_artifact_file: MET-GAP-073_CC39_Brief_Metis_Nation_of_Ontario.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-126
+    - MET-SRC-032
+    supporting_artifact_hashes:
+      MET-GAP-126: 3550fa9ec79efcec3c0321b2f832ec4c2799ea3034e717a2d240f05622954e4c
+      MET-SRC-032: 28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: dc349022864814b2339a68ea72cee9c1ad824b5ae14f5e295c25fe7f247bb3aa
+    record_sha256: 0089f29922f6189a0dd263898185cbff67ea396f039ee4d6e2b2b5086a2751fa
   - vector_id: MET-VEC-0238
     vector_name: 2026-12 Post-Enactment Litigation Matrix — Mikisew Workaround, UNDRIP s. 5 & Shot Both Sides
     historical_date: 2026-12
@@ -1694,11 +2032,11 @@ vector_index:
       record.
     motive_and_quid_pro_quo: Navigate adverse SCC precedent candidly without relying on legally foreclosed pre-enactment Mikisew
       theories.
-    beneficiaries_and_dispossessed: Operationalized in 01_Pleadings_and_Complaints/, 03_Motions_and_Briefs/, and 04_International_Tribunals/.
+    beneficiaries_and_dispossessed: Operationalized in 01_Pleadings_and_Complaints/, 04_Motions_and_Briefs/, and 05_International_Tribunals/.
     primary_source: Mikisew Cree 2018 SCC 40; Shot Both Sides 2024 SCC 12; UNDRIP Act S.C. 2021, c. 14
     corroborating_sources:
-    - 03_Motions_and_Briefs/Legal_Memo_Bill_C39_Constitutional_and_UNDRIP_Analysis.md
-    - 04_International_Tribunals/IACHR_Petition_Framework_Prairie_Metis.md
+    - 04_Motions_and_Briefs/Legal_Memo_Bill_C39_Constitutional_and_UNDRIP_Analysis.md
+    - 05_International_Tribunals/IACHR_Petition_Framework_Prairie_Metis.md
     source_families:
     - judicial_docket
     - statutory_text
@@ -1714,15 +2052,27 @@ vector_index:
     - MET-VEC-0216
     - MET-VEC-0230
     - MET-VEC-0236
-    source_artifact_id: null
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-006
+    - MET-GAP-028
+    - MET-SCC-003
+    - MET-SCC-006
+    - MET-SCC-010
+    supporting_artifact_hashes:
+      MET-ALT-006: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+      MET-GAP-028: a82f51f3297240581e33a2a997cd3f48d3fbae11f85a5f4f2b04449c41655632
+      MET-SCC-003: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+      MET-SCC-006: 4d38c7341f4e7edfb2164f348326c39e2e949741aa8e564a160e9ed7c805091b
+      MET-SCC-010: 84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: c4103816ae2455d4888f8806b62b7ebf3186aa93a711b975e12b63d3eae81f9b
+    record_sha256: bf92d5ec85e0fd83d0a127b5e68431095ef8ab781a21fe3e387d0dd23b06aef7
   - vector_id: MET-VEC-0239
     vector_name: 2026-09 to 2026-12 Cross-Indigenous Coalition Alignment (AFN, UBCIC & Metis Objections)
     historical_date: 2026-09 to 2026-12
@@ -1744,7 +2094,7 @@ vector_index:
     follow_the_money: Creates strong foundation for coordinated intervener / amicus curiae coalitions in future Federal Court
       and SCC challenges.
     motive_and_quid_pro_quo: Shared constitutional defense of s. 35, clean water, fish habitats, and meaningful consent.
-    beneficiaries_and_dispossessed: Tracked in 06_Trial_and_Appellate_Prep/ Intervener & Amicus Curiae Coordination Protocol.
+    beneficiaries_and_dispossessed: Tracked in 08_Trial_and_Appellate_Prep/ Intervener & Amicus Curiae Coordination Protocol.
     primary_source: AFN, UBCIC, MNC, MNO, Otipemisiwak public statements (2026)
     corroborating_sources:
     - CC39 / Senate briefs (pending capture)
@@ -1758,15 +2108,119 @@ vector_index:
     - MET-VEC-0228
     - MET-VEC-0233
     - MET-VEC-0237
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-074
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 4180b4e08a23654af449894e8e1730aeea2874818bf55dd91e164135d476f72f
+    source_artifact_file: MET-GAP-074_CC39_Brief_Assembly_of_First_Nations.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-071
+    - MET-GAP-072
+    - MET-GAP-075
+    - MET-GAP-076
+    - MET-GAP-077
+    - MET-GAP-078
+    - MET-GAP-079
+    - MET-GAP-080
+    - MET-GAP-081
+    - MET-GAP-082
+    - MET-GAP-083
+    - MET-GAP-084
+    - MET-GAP-085
+    - MET-GAP-086
+    - MET-GAP-112
+    - MET-GAP-113
+    - MET-GAP-114
+    - MET-GAP-115
+    - MET-GAP-116
+    - MET-GAP-117
+    - MET-GAP-118
+    - MET-GAP-119
+    - MET-GAP-120
+    - MET-GAP-121
+    - MET-GAP-123
+    - MET-GAP-124
+    - MET-GAP-127
+    - MET-GAP-128
+    - MET-GAP-129
+    - MET-GAP-131
+    - MET-GAP-132
+    - MET-GAP-133
+    - MET-GAP-134
+    - MET-GAP-135
+    - MET-GAP-137
+    - MET-GAP-138
+    - MET-GAP-139
+    - MET-GAP-140
+    - MET-GAP-142
+    - MET-GAP-143
+    - MET-GAP-144
+    - MET-GAP-145
+    - MET-GAP-146
+    - MET-GAP-147
+    - MET-GAP-148
+    - MET-GAP-149
+    - MET-GAP-150
+    - MET-GAP-151
+    - MET-GAP-153
+    - MET-GAP-154
+    - MET-GAP-155
+    supporting_artifact_hashes:
+      MET-GAP-071: 9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96
+      MET-GAP-072: ba63610f9ff77acbdbb775fc57f3b97bcecc49aaa9884587542497863dcb11d8
+      MET-GAP-075: 9dce55a7a9a33aa7d224ca851b7d25ea0527a2b47f1de0369a4c3e2450421c3b
+      MET-GAP-076: 0bad208359802ff30f7d302abb1ce5da8a20c83b72fd26768afe833500bd8dd7
+      MET-GAP-077: 6e77ecf8bfe4cf818a0032a2e2d93a3f22d58241306b368681cf358644d946ba
+      MET-GAP-078: d36dc13ce837cdac5b1c91860681da8b30dc47bc28e4fd0c800ef26fda2a6e79
+      MET-GAP-079: e52d10c20f113c5b6ae2d221436fa641adc118dd75eb4a2d29f23d8f3c99704f
+      MET-GAP-080: 1073fa2d4c860b1b2a309c7b93b0692ed129612f93ea6573183fd1eb43d7f6ec
+      MET-GAP-081: 3d6d037fc6f0494da70f76f89468743d2da1ecaa2722372d278eaea2b3b94cdf
+      MET-GAP-082: 8f3c62dfcdccfc2df530eba03cb5e92fcc24c1bbbc7dbd5ade178049af1b3ffa
+      MET-GAP-083: 034e79ad885818b49897ca8f08f236cb7855169062e58fe0f8f68953f9a8e6ce
+      MET-GAP-084: f9710aafaead33086faa2f522a5af2c8b55bbeee5ca429a1e3e1b310cf6d363c
+      MET-GAP-085: e19ab47a277a3f09efbc7ad93652683d02fce65ff9e2bdb340a15ca35485853e
+      MET-GAP-086: 99fa9ae4b7e22361e81f1a7f823c2141c725cabf5017117cc27e6f3580408908
+      MET-GAP-112: 27c2470e02a8fa2f08ec5a223fc2b6527c4724b1f0170e06b0124287e7d2b071
+      MET-GAP-113: f1b3f2aa93095d3b11d108a449e3098fcfa8d902baf4164a00e2d7204888540c
+      MET-GAP-114: a8579a598b7672d850994807f38a6dc16b6e0f7fd5e86a10c3df213e4c6cb851
+      MET-GAP-115: ef504e733275868e2f4174f716b5a60cabca543a396ef8f3f83fff8401fb0fdc
+      MET-GAP-116: a138054f99b7c16bd51d7fe1bfbed6a09b9fd90d861b081918e1056a125ca6d9
+      MET-GAP-117: 868fe0c9d06ff34f4bd361a27ac513b4a8c05289b454a294dc30e85ad2aeb0b2
+      MET-GAP-118: c7faf4ca34cd428b6b26b29bc0cd0e9e22cbfe502d0b74631608fe47fadcd6ff
+      MET-GAP-119: 7aed6607ec83d59aadb4828aabccf95cf5ed893cbaa54548f5d82fdd51666d01
+      MET-GAP-120: 6e7f5f76518fe24c76c25fc473746f09c95dd8687b57eddbecfa5c82291931cb
+      MET-GAP-121: e5ce6a4f19d21102b2052e1d5ac702a38bc1ca6435945289b154c9ad98a84968
+      MET-GAP-123: b5dd3b61df1db4b0d789eb9956c6f4752a07da294d2f41b2aa29dcf5d1b49ef6
+      MET-GAP-124: b92492c9eea3de249947081d9cf18878cb7ad9ca41f7bfc89bd600806d219d08
+      MET-GAP-127: a2cf80bc689b60c7efd56e7e948485e804307172137a59d5bcde974337cb4ef1
+      MET-GAP-128: 5bb3b6cc03b34248bb28a0b66cd311d9dd25b322bd165b197b966f2b8846bf90
+      MET-GAP-129: f9e42013a07d2eb03b690a5c1b21820edf6b93c9d75550aef2522787b31d5642
+      MET-GAP-131: 1b379c582d015e4385d1b82bddbc45d64520c47e7c3027676be1f1c1f52291bb
+      MET-GAP-132: cedbf73a32bd773a85252add263ea14a7d12a885bbea93e4930c3963df50174b
+      MET-GAP-133: 9352e68dfa167d101e587aa8a0293e026d4d697ef9a45b99725dcb51eacfdb78
+      MET-GAP-134: d7631f4049a038c45e77e1ec27f716d67f678838b6cbd9937f9a9b06ded88d92
+      MET-GAP-135: a9b16dd49a022629d059ce220eb03d3e184b9c0cb9c20e3dc0a9b53eed1c2952
+      MET-GAP-137: 52c2f36b861bf7cbb09df4c5d07aabe5a4b1324039ac68424f31b0ea6ee26ff7
+      MET-GAP-138: 58c391d183badebe7f4edfb2508c4e6633758df8397035029147409653fb0870
+      MET-GAP-139: 64fb1884e01a2d12d064717bbc65f18832faeef00c6e124b1c5849c0f35943b0
+      MET-GAP-140: 7bc82891f98eb42c1424775bf5c3db2de126dcb669fa16e569dbeb98262bee2c
+      MET-GAP-142: a2402b606f54e1feac12eba0d9c42348731a6a8a49c5fe748c05d144172f35d3
+      MET-GAP-143: 2a87542cca6fed4b0a546f8a668299c78eeb0f8f727cea5798946fa666083a1d
+      MET-GAP-144: 4df2388c0f391623542ea19307242250c23daf666f85f08e5cbb03433763623d
+      MET-GAP-145: 4b2f94149930db86eff580137d4ca29033a3937556d6a16dbb544ed4b38ccb6c
+      MET-GAP-146: 3db26413a412f88e8f4a31372726a54d6b42f69e9cd40b023cfcd1ff0c698894
+      MET-GAP-147: c04dfb617571bb906563214bc5e2819ef30678fe060b96fc25f622ccfc86a444
+      MET-GAP-148: d927093cd92366d25077c7946a97fb3181bf0bbd73ab5a2870b1da9fb0ef31ef
+      MET-GAP-149: e2e4e6c0b2efa6cdc92117b5b2ac68a4451d6e2de28cc15b61d2efd12ba687a2
+      MET-GAP-150: 2b32927313ce1d7ccb84c2bf0d1f9948e47258b4922fcc2a7ab4ff4b644d8e39
+      MET-GAP-151: 249efc1d3f20caaca4e266278119c1f738ead42391f91d6d86c48a1e5de77759
+      MET-GAP-153: d36dc13ce837cdac5b1c91860681da8b30dc47bc28e4fd0c800ef26fda2a6e79
+      MET-GAP-154: 82fed6dcf8ed3edfed6005404fea6867cbc87f79db83434c88da5155465b9d52
+      MET-GAP-155: aa2d55f638533a75ee73c05a9ca7e90bb3e90e7d13dfa48125ac9ea1ce42dc71
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e7384c2d2bf95816a8c7143e3099a7a97f6709facd876e53e5e994d0ad2d7cc3
+    record_sha256: b63869709b1afda82ed3e86804eb9e0b163b38e7e0d55f3ec223497acf1d81fd
   - vector_id: MET-VEC-0240
     vector_name: '2026-12-30 Statutory Priority Asymmetry: Bill C-5 (20 Days) & Bill C-39 (86 Days) vs. Bill C-21 (300+ Days
       Unenacted)'
@@ -1795,6 +2249,8 @@ vector_index:
     - LEGISinfo parliamentary sitting calendars
     source_families:
     - parliamentary_legislation
+    - parliamentary_committee
+    - statutory_text
     bluebook_mcgill_citation: Parliament of Canada LEGISinfo, Bills C-5, C-21, C-39 (45th Parl., 1st Sess.) [PUBLIC_CAPTURE_UNAUTHENTICATED]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -1802,12 +2258,26 @@ vector_index:
     - MET-VEC-0227
     - MET-VEC-0229
     - MET-VEC-0230
-    source_artifact_id: MET-SRC-001
+    source_artifact_id: MET-ALT-002
     traceability_tier: 1
-    source_artifact_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
-    source_artifact_file: MET-SRC-001_bill_c_39_45_1_building_canada_strong_act_s_c_20.html
+    source_artifact_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    source_artifact_file: MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-ALT-004
+    - MET-ALT-042
+    - MET-SRC-001
+    - MET-SRC-002
+    - MET-SRC-003
+    supporting_artifact_hashes:
+      MET-ALT-003: d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591
+      MET-ALT-004: 9d8036dbdadb36e0f46d52bf3f5ccebcc8b649a0295ddbbc0d487c4f4f312378
+      MET-ALT-042: c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa
+      MET-SRC-001: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+      MET-SRC-002: 695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a
+      MET-SRC-003: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 1bce9f4b9bbf0496d7d563a2f65f45db32179f549a29ca3236f757ff77c0eedd
+    record_sha256: 7e206c6fb3768f7ccd0e7b2bacb9f40516555469cb73903fdb969909c8664371

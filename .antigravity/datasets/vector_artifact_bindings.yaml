@@ -1,0 +1,1340 @@
+schema_version: '1.0'
+campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
+policy: Declarative primary + supporting artifact binding manifest linking locally hashed Immutable_Ledger/ exhibits to vector
+  records. Reusable modular pattern for all GRA <region><oppressing_nation><victim><master-litigation> sister repositories.
+  Zero VERIFIED claims; all captured artifacts remain PUBLIC_CAPTURE_UNAUTHENTICATED pending custodial authentication and
+  Phase H counsel sign-off.
+bindings:
+  MET-VEC-0001:
+    primary_artifact_id: MET-GAP-011
+    supporting_artifact_ids:
+    - MET-ALT-036
+    - MET-GAP-006
+    - MET-GAP-067
+    - MET-SCC-003
+    add_source_families: []
+  MET-VEC-0002:
+    primary_artifact_id: MET-TXT-003
+    supporting_artifact_ids:
+    - MET-ALT-029
+    - MET-ALT-036
+    - MET-ALT-037
+    - MET-TXT-010
+    - MET-TXT-029
+    add_source_families: []
+  MET-VEC-0003:
+    primary_artifact_id: MET-SRC-024
+    supporting_artifact_ids:
+    - MET-ALT-040
+    - MET-ALT-048
+    - MET-GAP-044
+    - MET-GAP-045
+    - MET-GAP-051
+    - MET-GAP-055
+    - MET-GAP-056
+    - MET-GAP-093
+    - MET-GAP-098
+    - MET-GAP-111
+    - MET-TXT-011
+    add_source_families: []
+  MET-VEC-0004:
+    primary_artifact_id: MET-TXT-033
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0005:
+    primary_artifact_id: MET-TXT-033
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0006:
+    primary_artifact_id: MET-TXT-033
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0008:
+    primary_artifact_id: MET-TXT-033
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0010:
+    primary_artifact_id: MET-TXT-013
+    supporting_artifact_ids:
+    - MET-GAP-023
+    - MET-GAP-027
+    - MET-SRC-027
+    - MET-TXT-014
+    add_source_families: []
+  MET-VEC-0014:
+    primary_artifact_id: MET-GAP-046
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0016:
+    primary_artifact_id: MET-TXT-034
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0017:
+    primary_artifact_id: MET-TXT-034
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0018:
+    primary_artifact_id: MET-TXT-021
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0019:
+    primary_artifact_id: null
+    supporting_artifact_ids:
+    - MET-TXT-034
+    add_source_families: []
+  MET-VEC-0020:
+    primary_artifact_id: MET-TXT-034
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0021:
+    primary_artifact_id: MET-GAP-021
+    supporting_artifact_ids:
+    - MET-ALT-017
+    - MET-GAP-009
+    add_source_families: []
+  MET-VEC-0024:
+    primary_artifact_id: MET-TXT-039
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0025:
+    primary_artifact_id: MET-TXT-051
+    supporting_artifact_ids: []
+    add_source_families:
+    - historical_archive
+    - published_primary_text
+  MET-VEC-0026:
+    primary_artifact_id: MET-GAP-105
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0027:
+    primary_artifact_id: MET-TXT-052
+    supporting_artifact_ids: []
+    add_source_families:
+    - historical_archive
+    - published_primary_text
+  MET-VEC-0028:
+    primary_artifact_id: MET-ALT-014
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0029:
+    primary_artifact_id: MET-TXT-008
+    supporting_artifact_ids:
+    - MET-TXT-012
+    add_source_families: []
+  MET-VEC-0030:
+    primary_artifact_id: MET-TXT-012
+    supporting_artifact_ids:
+    - MET-SRC-027
+    - MET-TXT-008
+    - MET-TXT-020
+    add_source_families: []
+  MET-VEC-0031:
+    primary_artifact_id: MET-TXT-004
+    supporting_artifact_ids:
+    - MET-TXT-012
+    add_source_families: []
+  MET-VEC-0032:
+    primary_artifact_id: MET-TXT-004
+    supporting_artifact_ids:
+    - MET-TXT-012
+    add_source_families: []
+  MET-VEC-0033:
+    primary_artifact_id: MET-TXT-004
+    supporting_artifact_ids:
+    - MET-TXT-012
+    add_source_families: []
+  MET-VEC-0034:
+    primary_artifact_id: MET-ALT-015
+    supporting_artifact_ids:
+    - MET-SRC-027
+    - MET-TXT-009
+    add_source_families: []
+  MET-VEC-0035:
+    primary_artifact_id: MET-TXT-023
+    supporting_artifact_ids:
+    - MET-TXT-022
+    add_source_families: []
+  MET-VEC-0036:
+    primary_artifact_id: MET-TXT-006
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0037:
+    primary_artifact_id: MET-TXT-007
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0038:
+    primary_artifact_id: MET-TXT-005
+    supporting_artifact_ids:
+    - MET-TXT-006
+    add_source_families: []
+  MET-VEC-0039:
+    primary_artifact_id: MET-TXT-020
+    supporting_artifact_ids:
+    - MET-TXT-021
+    add_source_families: []
+  MET-VEC-0040:
+    primary_artifact_id: MET-TXT-035
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0041:
+    primary_artifact_id: MET-GAP-041
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-068
+    - MET-SRC-034
+    add_source_families: []
+  MET-VEC-0042:
+    primary_artifact_id: MET-TXT-019
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0043:
+    primary_artifact_id: MET-ALT-009
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0044:
+    primary_artifact_id: MET-ALT-010
+    supporting_artifact_ids:
+    - MET-GAP-006
+    add_source_families: []
+  MET-VEC-0045:
+    primary_artifact_id: MET-GAP-057
+    supporting_artifact_ids:
+    - MET-ALT-010
+    - MET-GAP-006
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0046:
+    primary_artifact_id: MET-TXT-036
+    supporting_artifact_ids:
+    - MET-ALT-036
+    add_source_families: []
+  MET-VEC-0047:
+    primary_artifact_id: MET-TXT-036
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0048:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-TXT-059
+    add_source_families:
+    - royal_commission_or_inquiry
+  MET-VEC-0049:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-GAP-067
+    add_source_families: []
+  MET-VEC-0050:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-GAP-011
+    - MET-GAP-067
+    add_source_families: []
+  MET-VEC-0051:
+    primary_artifact_id: MET-ALT-033
+    supporting_artifact_ids:
+    - MET-TXT-025
+    - MET-TXT-026
+    - MET-TXT-058
+    add_source_families:
+    - historical_archive
+  MET-VEC-0052:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-TXT-036
+    add_source_families: []
+  MET-VEC-0053:
+    primary_artifact_id: MET-GAP-011
+    supporting_artifact_ids:
+    - MET-ALT-011
+    - MET-GAP-006
+    - MET-SCC-003
+    add_source_families: []
+  MET-VEC-0054:
+    primary_artifact_id: MET-TXT-036
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0055:
+    primary_artifact_id: MET-TXT-036
+    supporting_artifact_ids:
+    - MET-GAP-065
+    add_source_families: []
+  MET-VEC-0056:
+    primary_artifact_id: MET-TXT-024
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0057:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-TXT-024
+    - MET-TXT-057
+    add_source_families:
+    - judicial_docket
+    - published_primary_text
+  MET-VEC-0058:
+    primary_artifact_id: MET-GAP-011
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-SCC-003
+    add_source_families: []
+  MET-VEC-0059:
+    primary_artifact_id: MET-GAP-011
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-SCC-003
+    add_source_families: []
+  MET-VEC-0060:
+    primary_artifact_id: MET-GAP-011
+    supporting_artifact_ids:
+    - MET-SCC-003
+    add_source_families: []
+  MET-VEC-0061:
+    primary_artifact_id: MET-TXT-002
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0062:
+    primary_artifact_id: MET-TXT-027
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-TXT-028
+    - MET-TXT-030
+    - MET-TXT-058
+    - MET-TXT-059
+    add_source_families:
+    - historical_archive
+    - royal_commission_or_inquiry
+  MET-VEC-0063:
+    primary_artifact_id: MET-TXT-028
+    supporting_artifact_ids:
+    - MET-SRC-028
+    - MET-TXT-030
+    add_source_families: []
+  MET-VEC-0064:
+    primary_artifact_id: MET-TXT-028
+    supporting_artifact_ids:
+    - MET-TXT-027
+    add_source_families: []
+  MET-VEC-0065:
+    primary_artifact_id: MET-GAP-025
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0066:
+    primary_artifact_id: MET-TXT-038
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0067:
+    primary_artifact_id: MET-ALT-037
+    supporting_artifact_ids:
+    - MET-SRC-028
+    add_source_families: []
+  MET-VEC-0068:
+    primary_artifact_id: MET-TXT-002
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0069:
+    primary_artifact_id: MET-TXT-037
+    supporting_artifact_ids:
+    - MET-TXT-026
+    add_source_families: []
+  MET-VEC-0070:
+    primary_artifact_id: MET-TXT-039
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0071:
+    primary_artifact_id: MET-GAP-047
+    supporting_artifact_ids:
+    - MET-GAP-067
+    add_source_families: []
+  MET-VEC-0072:
+    primary_artifact_id: MET-TXT-038
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-TXT-039
+    add_source_families: []
+  MET-VEC-0073:
+    primary_artifact_id: MET-TXT-022
+    supporting_artifact_ids:
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0074:
+    primary_artifact_id: MET-ALT-039
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0075:
+    primary_artifact_id: MET-TXT-017
+    supporting_artifact_ids:
+    - MET-TXT-018
+    - MET-TXT-026
+    add_source_families: []
+  MET-VEC-0076:
+    primary_artifact_id: MET-TXT-028
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0078:
+    primary_artifact_id: MET-ALT-038
+    supporting_artifact_ids:
+    - MET-ALT-033
+    - MET-TXT-025
+    - MET-TXT-026
+    add_source_families: []
+  MET-VEC-0079:
+    primary_artifact_id: MET-TXT-025
+    supporting_artifact_ids:
+    - MET-ALT-033
+    - MET-ALT-038
+    add_source_families: []
+  MET-VEC-0080:
+    primary_artifact_id: MET-TXT-028
+    supporting_artifact_ids:
+    - MET-TXT-018
+    add_source_families: []
+  MET-VEC-0081:
+    primary_artifact_id: MET-TXT-017
+    supporting_artifact_ids:
+    - MET-GAP-048
+    - MET-TXT-018
+    add_source_families: []
+  MET-VEC-0082:
+    primary_artifact_id: MET-TXT-018
+    supporting_artifact_ids:
+    - MET-TXT-017
+    add_source_families: []
+  MET-VEC-0083:
+    primary_artifact_id: MET-GAP-048
+    supporting_artifact_ids:
+    - MET-TXT-017
+    - MET-TXT-018
+    add_source_families: []
+  MET-VEC-0084:
+    primary_artifact_id: MET-TXT-018
+    supporting_artifact_ids:
+    - MET-TXT-025
+    - MET-TXT-026
+    add_source_families: []
+  MET-VEC-0085:
+    primary_artifact_id: MET-ALT-034
+    supporting_artifact_ids:
+    - MET-SRC-027
+    add_source_families: []
+  MET-VEC-0086:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-SRC-028
+    add_source_families: []
+  MET-VEC-0087:
+    primary_artifact_id: MET-TXT-026
+    supporting_artifact_ids:
+    - MET-TXT-018
+    - MET-TXT-025
+    add_source_families: []
+  MET-VEC-0088:
+    primary_artifact_id: MET-TXT-040
+    supporting_artifact_ids:
+    - MET-TXT-003
+    add_source_families: []
+  MET-VEC-0091:
+    primary_artifact_id: MET-TXT-040
+    supporting_artifact_ids:
+    - MET-TXT-003
+    add_source_families: []
+  MET-VEC-0092:
+    primary_artifact_id: MET-TXT-010
+    supporting_artifact_ids:
+    - MET-TXT-003
+    add_source_families: []
+  MET-VEC-0093:
+    primary_artifact_id: MET-TXT-003
+    supporting_artifact_ids:
+    - MET-ALT-037
+    - MET-TXT-040
+    add_source_families: []
+  MET-VEC-0094:
+    primary_artifact_id: MET-TXT-040
+    supporting_artifact_ids:
+    - MET-TXT-003
+    add_source_families: []
+  MET-VEC-0095:
+    primary_artifact_id: MET-TXT-003
+    supporting_artifact_ids:
+    - MET-ALT-037
+    - MET-TXT-029
+    add_source_families: []
+  MET-VEC-0096:
+    primary_artifact_id: MET-ALT-036
+    supporting_artifact_ids:
+    - MET-ALT-037
+    - MET-SRC-028
+    add_source_families: []
+  MET-VEC-0097:
+    primary_artifact_id: MET-TXT-001
+    supporting_artifact_ids:
+    - MET-ALT-027
+    - MET-GAP-026
+    - MET-TXT-029
+    add_source_families: []
+  MET-VEC-0098:
+    primary_artifact_id: MET-TXT-015
+    supporting_artifact_ids:
+    - MET-ALT-036
+    - MET-TXT-001
+    add_source_families: []
+  MET-VEC-0100:
+    primary_artifact_id: MET-TXT-003
+    supporting_artifact_ids:
+    - MET-GAP-026
+    - MET-TXT-029
+    add_source_families: []
+  MET-VEC-0101:
+    primary_artifact_id: MET-TXT-038
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-TXT-040
+    add_source_families: []
+  MET-VEC-0102:
+    primary_artifact_id: MET-TXT-031
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0103:
+    primary_artifact_id: MET-TXT-031
+    supporting_artifact_ids:
+    - MET-SRC-033
+    - MET-TXT-032
+    add_source_families: []
+  MET-VEC-0104:
+    primary_artifact_id: MET-TXT-032
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-065
+    - MET-TXT-031
+    add_source_families:
+    - human_rights_report
+    - metis_governance
+  MET-VEC-0105:
+    primary_artifact_id: MET-GAP-044
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-051
+    - MET-GAP-111
+    - MET-SRC-033
+    - MET-TXT-031
+    add_source_families: []
+  MET-VEC-0106:
+    primary_artifact_id: MET-GAP-044
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-050
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0107:
+    primary_artifact_id: MET-GAP-045
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-050
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0108:
+    primary_artifact_id: MET-TXT-025
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-051
+    add_source_families: []
+  MET-VEC-0109:
+    primary_artifact_id: MET-TXT-028
+    supporting_artifact_ids:
+    - MET-GAP-067
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0110:
+    primary_artifact_id: MET-TXT-026
+    supporting_artifact_ids:
+    - MET-TXT-025
+    add_source_families: []
+  MET-VEC-0111:
+    primary_artifact_id: MET-SCC-017
+    supporting_artifact_ids:
+    - MET-GAP-011
+    - MET-SCC-016
+    add_source_families: []
+  MET-VEC-0112:
+    primary_artifact_id: MET-TXT-022
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0113:
+    primary_artifact_id: MET-TXT-026
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-GAP-068
+    add_source_families:
+    - human_rights_report
+    - secondary_historiography
+  MET-VEC-0114:
+    primary_artifact_id: MET-GAP-044
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-055
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0116:
+    primary_artifact_id: MET-GAP-050
+    supporting_artifact_ids:
+    - MET-GAP-043
+    add_source_families: []
+  MET-VEC-0117:
+    primary_artifact_id: MET-TXT-046
+    supporting_artifact_ids:
+    - MET-ALT-011
+    - MET-GAP-065
+    - MET-TXT-043
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0118:
+    primary_artifact_id: MET-SRC-028
+    supporting_artifact_ids:
+    - MET-GAP-055
+    add_source_families: []
+  MET-VEC-0119:
+    primary_artifact_id: MET-GAP-158
+    supporting_artifact_ids: []
+    add_source_families:
+    - treaty_instrument
+    - statutory_text
+  MET-VEC-0120:
+    primary_artifact_id: MET-TXT-053
+    supporting_artifact_ids: []
+    add_source_families:
+    - royal_commission_or_inquiry
+    - historical_archive
+  MET-VEC-0121:
+    primary_artifact_id: MET-TXT-054
+    supporting_artifact_ids: []
+    add_source_families:
+    - royal_commission_or_inquiry
+    - historical_archive
+  MET-VEC-0122:
+    primary_artifact_id: MET-TXT-042
+    supporting_artifact_ids:
+    - MET-GAP-067
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0123:
+    primary_artifact_id: MET-ALT-035
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0124:
+    primary_artifact_id: MET-ALT-039
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0125:
+    primary_artifact_id: MET-TXT-041
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0129:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-064
+    - MET-GAP-066
+    - MET-GAP-067
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0130:
+    primary_artifact_id: MET-GAP-159
+    supporting_artifact_ids: []
+    add_source_families:
+    - treaty_instrument
+    - statutory_text
+  MET-VEC-0131:
+    primary_artifact_id: MET-GAP-050
+    supporting_artifact_ids:
+    - MET-GAP-016
+    - MET-GAP-043
+    - MET-GAP-044
+    - MET-GAP-045
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0132:
+    primary_artifact_id: MET-GAP-050
+    supporting_artifact_ids:
+    - MET-ALT-035
+    - MET-GAP-043
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0133:
+    primary_artifact_id: MET-GAP-060
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-GAP-050
+    - MET-GAP-051
+    - MET-SRC-024
+    - MET-TXT-016
+    add_source_families: []
+  MET-VEC-0134:
+    primary_artifact_id: MET-GAP-050
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-GAP-044
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0135:
+    primary_artifact_id: MET-GAP-060
+    supporting_artifact_ids:
+    - MET-GAP-050
+    - MET-TXT-016
+    add_source_families: []
+  MET-VEC-0136:
+    primary_artifact_id: MET-GAP-051
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-111
+    add_source_families: []
+  MET-VEC-0137:
+    primary_artifact_id: MET-GAP-045
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-GAP-068
+    add_source_families: []
+  MET-VEC-0138:
+    primary_artifact_id: MET-TXT-047
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-TXT-044
+    add_source_families: []
+  MET-VEC-0139:
+    primary_artifact_id: MET-TXT-055
+    supporting_artifact_ids: []
+    add_source_families:
+    - royal_commission_or_inquiry
+    - historical_archive
+  MET-VEC-0140:
+    primary_artifact_id: MET-ALT-012
+    supporting_artifact_ids:
+    - MET-ALT-020
+    add_source_families: []
+  MET-VEC-0142:
+    primary_artifact_id: MET-GAP-026
+    supporting_artifact_ids:
+    - MET-SRC-029
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0143:
+    primary_artifact_id: MET-SRC-029
+    supporting_artifact_ids:
+    - MET-GAP-026
+    add_source_families: []
+  MET-VEC-0149:
+    primary_artifact_id: MET-GAP-067
+    supporting_artifact_ids:
+    - MET-GAP-068
+    add_source_families: []
+  MET-VEC-0150:
+    primary_artifact_id: MET-GAP-068
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-065
+    add_source_families: []
+  MET-VEC-0153:
+    primary_artifact_id: MET-GAP-068
+    supporting_artifact_ids:
+    - MET-GAP-049
+    add_source_families: []
+  MET-VEC-0154:
+    primary_artifact_id: MET-TXT-064
+    supporting_artifact_ids: []
+    add_source_families:
+    - government_portal
+    - published_primary_text
+  MET-VEC-0155:
+    primary_artifact_id: MET-GAP-068
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-GAP-041
+    - MET-GAP-049
+    - MET-SRC-034
+    add_source_families: []
+  MET-VEC-0156:
+    primary_artifact_id: MET-GAP-068
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-GAP-049
+    add_source_families: []
+  MET-VEC-0157:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-068
+    - MET-SCC-011
+    add_source_families: []
+  MET-VEC-0158:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-064
+    - MET-SCC-011
+    add_source_families: []
+  MET-VEC-0159:
+    primary_artifact_id: MET-ALT-031
+    supporting_artifact_ids:
+    - MET-SCC-003
+    - MET-SCC-015
+    add_source_families: []
+  MET-VEC-0160:
+    primary_artifact_id: MET-SRC-031
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-065
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0161:
+    primary_artifact_id: MET-GAP-109
+    supporting_artifact_ids:
+    - MET-GAP-067
+    add_source_families: []
+  MET-VEC-0162:
+    primary_artifact_id: MET-SCC-009
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-067
+    add_source_families:
+    - human_rights_report
+  MET-VEC-0163:
+    primary_artifact_id: MET-GAP-168
+    supporting_artifact_ids: []
+    add_source_families:
+    - government_portal
+    - corporate_filing
+  MET-VEC-0166:
+    primary_artifact_id: MET-SCC-015
+    supporting_artifact_ids:
+    - MET-ALT-031
+    add_source_families: []
+  MET-VEC-0167:
+    primary_artifact_id: MET-ALT-013
+    supporting_artifact_ids:
+    - MET-ALT-019
+    - MET-GAP-012
+    add_source_families: []
+  MET-VEC-0168:
+    primary_artifact_id: MET-SRC-031
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-GAP-072
+    add_source_families:
+    - human_rights_report
+    - parliamentary_committee
+  MET-VEC-0169:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-063
+    add_source_families: []
+  MET-VEC-0170:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-044
+    add_source_families:
+    - human_rights_report
+    - metis_governance
+  MET-VEC-0171:
+    primary_artifact_id: MET-SCC-017
+    supporting_artifact_ids:
+    - MET-GAP-011
+    - MET-GAP-065
+    - MET-SCC-016
+    add_source_families:
+    - human_rights_report
+    - statutory_text
+  MET-VEC-0172:
+    primary_artifact_id: MET-SRC-029
+    supporting_artifact_ids:
+    - MET-SCC-013
+    add_source_families: []
+  MET-VEC-0174:
+    primary_artifact_id: MET-GAP-065
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-064
+    - MET-GAP-066
+    - MET-GAP-067
+    add_source_families: []
+  MET-VEC-0176:
+    primary_artifact_id: MET-SCC-008
+    supporting_artifact_ids:
+    - MET-ALT-050
+    - MET-GAP-063
+    add_source_families:
+    - human_rights_report
+    - secondary_historiography
+  MET-VEC-0177:
+    primary_artifact_id: MET-SCC-001
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-SRC-032
+    add_source_families: []
+  MET-VEC-0178:
+    primary_artifact_id: MET-SCC-002
+    supporting_artifact_ids:
+    - MET-ALT-012
+    - MET-GAP-065
+    add_source_families:
+    - human_rights_report
+    - statutory_text
+  MET-VEC-0179:
+    primary_artifact_id: MET-SCC-005
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-074
+    add_source_families:
+    - human_rights_report
+    - parliamentary_committee
+  MET-VEC-0180:
+    primary_artifact_id: MET-SCC-014
+    supporting_artifact_ids:
+    - MET-GAP-102
+    add_source_families:
+    - secondary_historiography
+  MET-VEC-0181:
+    primary_artifact_id: MET-GAP-157
+    supporting_artifact_ids: []
+    add_source_families:
+    - judicial_docket
+    - published_primary_text
+  MET-VEC-0182:
+    primary_artifact_id: MET-SCC-013
+    supporting_artifact_ids:
+    - MET-SRC-029
+    add_source_families:
+    - provincial_government
+  MET-VEC-0183:
+    primary_artifact_id: MET-GAP-028
+    supporting_artifact_ids:
+    - MET-ALT-006
+    add_source_families: []
+  MET-VEC-0184:
+    primary_artifact_id: MET-GAP-099
+    supporting_artifact_ids:
+    - MET-GAP-100
+    add_source_families:
+    - secondary_historiography
+  MET-VEC-0185:
+    primary_artifact_id: MET-SCC-003
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-011
+    add_source_families: []
+  MET-VEC-0186:
+    primary_artifact_id: MET-SCC-007
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-067
+    add_source_families:
+    - human_rights_report
+    - secondary_historiography
+  MET-VEC-0187:
+    primary_artifact_id: MET-SCC-004
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-065
+    add_source_families:
+    - human_rights_report
+    - secondary_historiography
+  MET-VEC-0188:
+    primary_artifact_id: MET-ALT-007
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0189:
+    primary_artifact_id: MET-GAP-164
+    supporting_artifact_ids:
+    - MET-GAP-160
+    add_source_families:
+    - statutory_text
+    - parliamentary_committee
+  MET-VEC-0190:
+    primary_artifact_id: MET-GAP-068
+    supporting_artifact_ids:
+    - MET-ALT-043
+    - MET-ALT-048
+    - MET-GAP-049
+    add_source_families:
+    - secondary_historiography
+  MET-VEC-0191:
+    primary_artifact_id: MET-GAP-170
+    supporting_artifact_ids:
+    - MET-TXT-066
+    add_source_families:
+    - regulatory_docket
+    - parliamentary_committee
+  MET-VEC-0192:
+    primary_artifact_id: MET-SCC-003
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-GAP-037
+    add_source_families: []
+  MET-VEC-0197:
+    primary_artifact_id: MET-SCC-006
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-GAP-076
+    add_source_families:
+    - parliamentary_committee
+    - secondary_historiography
+  MET-VEC-0198:
+    primary_artifact_id: MET-SRC-031
+    supporting_artifact_ids:
+    - MET-GAP-037
+    - MET-GAP-038
+    add_source_families: []
+  MET-VEC-0199:
+    primary_artifact_id: MET-ALT-008
+    supporting_artifact_ids:
+    - MET-SCC-012
+    add_source_families: []
+  MET-VEC-0200:
+    primary_artifact_id: MET-TXT-045
+    supporting_artifact_ids:
+    - MET-GAP-065
+    add_source_families: []
+  MET-VEC-0201:
+    primary_artifact_id: MET-ALT-006
+    supporting_artifact_ids:
+    - MET-ALT-050
+    - MET-GAP-028
+    add_source_families: []
+  MET-VEC-0202:
+    primary_artifact_id: MET-GAP-172
+    supporting_artifact_ids:
+    - MET-GAP-163
+    - MET-GAP-165
+    add_source_families:
+    - executive_order_or_oic
+    - secondary_reference
+    - official_gazette
+  MET-VEC-0203:
+    primary_artifact_id: MET-SRC-034
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-068
+    add_source_families: []
+  MET-VEC-0205:
+    primary_artifact_id: MET-SCC-011
+    supporting_artifact_ids: []
+    add_source_families: []
+  MET-VEC-0206:
+    primary_artifact_id: MET-ALT-005
+    supporting_artifact_ids:
+    - MET-SRC-004
+    add_source_families: []
+  MET-VEC-0207:
+    primary_artifact_id: MET-SCC-010
+    supporting_artifact_ids:
+    - MET-GAP-103
+    add_source_families:
+    - secondary_historiography
+  MET-VEC-0208:
+    primary_artifact_id: MET-GAP-050
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-SRC-024
+    add_source_families: []
+  MET-VEC-0212:
+    primary_artifact_id: MET-SCC-012
+    supporting_artifact_ids:
+    - MET-ALT-008
+    add_source_families: []
+  MET-VEC-0214:
+    primary_artifact_id: MET-GAP-171
+    supporting_artifact_ids: []
+    add_source_families:
+    - regulatory_docket
+    - government_portal
+  MET-VEC-0215:
+    primary_artifact_id: MET-GAP-167
+    supporting_artifact_ids: []
+    add_source_families:
+    - parliamentary_committee
+    - fiscal_budget_record
+  MET-VEC-0216:
+    primary_artifact_id: MET-GAP-018
+    supporting_artifact_ids:
+    - MET-ALT-025
+    - MET-GAP-002
+    - MET-GAP-019
+    - MET-GAP-020
+    - MET-GAP-028
+    add_source_families: []
+  MET-VEC-0217:
+    primary_artifact_id: MET-GAP-161
+    supporting_artifact_ids:
+    - MET-GAP-162
+    - MET-GAP-166
+    add_source_families:
+    - statutory_text
+    - government_portal
+  MET-VEC-0220:
+    primary_artifact_id: MET-GAP-038
+    supporting_artifact_ids:
+    - MET-SRC-031
+    add_source_families: []
+  MET-VEC-0221:
+    primary_artifact_id: MET-GAP-039
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-SRC-002
+    add_source_families: []
+  MET-VEC-0222:
+    primary_artifact_id: MET-GAP-037
+    supporting_artifact_ids:
+    - MET-ALT-031
+    - MET-GAP-039
+    - MET-SRC-002
+    add_source_families: []
+  MET-VEC-0223:
+    primary_artifact_id: MET-GAP-035
+    supporting_artifact_ids:
+    - MET-SRC-034
+    add_source_families: []
+  MET-VEC-0224:
+    primary_artifact_id: MET-ALT-004
+    supporting_artifact_ids:
+    - MET-ALT-042
+    - MET-SRC-002
+    add_source_families: []
+  MET-VEC-0225:
+    primary_artifact_id: MET-GAP-033
+    supporting_artifact_ids:
+    - MET-GAP-034
+    - MET-GAP-035
+    - MET-GAP-036
+    - MET-GAP-040
+    - MET-GAP-041
+    - MET-GAP-042
+    - MET-SRC-034
+    add_source_families: []
+  MET-VEC-0226:
+    primary_artifact_id: MET-ALT-003
+    supporting_artifact_ids:
+    - MET-ALT-041
+    - MET-SRC-003
+    add_source_families: []
+  MET-VEC-0227:
+    primary_artifact_id: MET-ALT-001
+    supporting_artifact_ids:
+    - MET-SRC-001
+    add_source_families:
+    - statutory_text
+  MET-VEC-0228:
+    primary_artifact_id: MET-SRC-001
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-GAP-058
+    - MET-GAP-059
+    - MET-GAP-069
+    - MET-GAP-070
+    add_source_families: []
+  MET-VEC-0229:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-GAP-052
+    - MET-SRC-001
+    add_source_families:
+    - parliamentary_committee
+    - statutory_text
+  MET-VEC-0230:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-GAP-053
+    - MET-GAP-061
+    - MET-GAP-062
+    - MET-GAP-095
+    - MET-GAP-096
+    - MET-GAP-112
+    - MET-GAP-113
+    - MET-GAP-114
+    - MET-GAP-115
+    - MET-GAP-116
+    - MET-GAP-117
+    - MET-GAP-118
+    - MET-GAP-119
+    - MET-GAP-120
+    - MET-GAP-121
+    - MET-GAP-122
+    - MET-GAP-123
+    - MET-GAP-124
+    - MET-GAP-125
+    - MET-GAP-126
+    - MET-GAP-127
+    - MET-GAP-128
+    - MET-GAP-129
+    - MET-GAP-130
+    - MET-GAP-131
+    - MET-GAP-132
+    - MET-GAP-133
+    - MET-GAP-134
+    - MET-GAP-135
+    - MET-GAP-137
+    - MET-GAP-138
+    - MET-GAP-139
+    - MET-GAP-140
+    - MET-GAP-141
+    - MET-GAP-142
+    - MET-GAP-143
+    - MET-GAP-144
+    - MET-GAP-145
+    - MET-GAP-146
+    - MET-GAP-147
+    - MET-GAP-148
+    - MET-GAP-149
+    - MET-GAP-150
+    - MET-GAP-151
+    - MET-GAP-153
+    - MET-GAP-154
+    - MET-GAP-155
+    - MET-GAP-156
+    - MET-SRC-001
+    add_source_families: []
+  MET-VEC-0231:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-ALT-001
+    - MET-ALT-012
+    - MET-ALT-013
+    - MET-GAP-011
+    - MET-GAP-028
+    - MET-GAP-048
+    - MET-GAP-060
+    - MET-GAP-067
+    - MET-GAP-068
+    - MET-SRC-001
+    - MET-TXT-013
+    add_source_families: []
+  MET-VEC-0232:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SCC-012
+    - MET-SRC-001
+    add_source_families: []
+  MET-VEC-0233:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-GAP-087
+    - MET-GAP-089
+    - MET-GAP-090
+    - MET-GAP-094
+    - MET-SRC-001
+    add_source_families: []
+  MET-VEC-0234:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-GAP-091
+    - MET-GAP-092
+    - MET-SRC-001
+    add_source_families: []
+  MET-VEC-0235:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-GAP-088
+    - MET-SRC-001
+    add_source_families: []
+  MET-VEC-0236:
+    primary_artifact_id: MET-GAP-071
+    supporting_artifact_ids:
+    - MET-GAP-072
+    - MET-GAP-125
+    - MET-GAP-130
+    - MET-SRC-031
+    - MET-SRC-033
+    add_source_families: []
+  MET-VEC-0237:
+    primary_artifact_id: MET-GAP-073
+    supporting_artifact_ids:
+    - MET-GAP-126
+    - MET-SRC-032
+    add_source_families: []
+  MET-VEC-0238:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-ALT-006
+    - MET-GAP-028
+    - MET-SCC-003
+    - MET-SCC-006
+    - MET-SCC-010
+    add_source_families: []
+  MET-VEC-0239:
+    primary_artifact_id: MET-GAP-074
+    supporting_artifact_ids:
+    - MET-GAP-071
+    - MET-GAP-072
+    - MET-GAP-075
+    - MET-GAP-076
+    - MET-GAP-077
+    - MET-GAP-078
+    - MET-GAP-079
+    - MET-GAP-080
+    - MET-GAP-081
+    - MET-GAP-082
+    - MET-GAP-083
+    - MET-GAP-084
+    - MET-GAP-085
+    - MET-GAP-086
+    - MET-GAP-112
+    - MET-GAP-113
+    - MET-GAP-114
+    - MET-GAP-115
+    - MET-GAP-116
+    - MET-GAP-117
+    - MET-GAP-118
+    - MET-GAP-119
+    - MET-GAP-120
+    - MET-GAP-121
+    - MET-GAP-123
+    - MET-GAP-124
+    - MET-GAP-127
+    - MET-GAP-128
+    - MET-GAP-129
+    - MET-GAP-131
+    - MET-GAP-132
+    - MET-GAP-133
+    - MET-GAP-134
+    - MET-GAP-135
+    - MET-GAP-137
+    - MET-GAP-138
+    - MET-GAP-139
+    - MET-GAP-140
+    - MET-GAP-142
+    - MET-GAP-143
+    - MET-GAP-144
+    - MET-GAP-145
+    - MET-GAP-146
+    - MET-GAP-147
+    - MET-GAP-148
+    - MET-GAP-149
+    - MET-GAP-150
+    - MET-GAP-151
+    - MET-GAP-153
+    - MET-GAP-154
+    - MET-GAP-155
+    add_source_families: []
+  MET-VEC-0240:
+    primary_artifact_id: MET-ALT-002
+    supporting_artifact_ids:
+    - MET-ALT-003
+    - MET-ALT-004
+    - MET-ALT-042
+    - MET-SRC-001
+    - MET-SRC-002
+    - MET-SRC-003
+    add_source_families:
+    - parliamentary_committee
+    - statutory_text

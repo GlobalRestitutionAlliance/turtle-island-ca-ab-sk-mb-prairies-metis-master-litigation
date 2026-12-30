@@ -1,0 +1,12 @@
+{
+  "artifact_id": "MET-GAP-156",
+  "filename": "MET-GAP-156_Senate_CSCF_158_Org_Briefs_DOM_Index.json",
+  "source_url": "https://sencanada.ca/en/committees/CSCF/briefs/45-1",
+  "captured_at_utc": "2026-12-30T07:53:20Z",
+  "byte_size": 29032,
+  "sha256": "4296b7a0c76eedc724f28ed22c9fd6fa1db12a3540014b408e3457faf00e45a4",
+  "content_type": "application/json",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-7 (Browser Session Ingest — JAED/Erudit Tough 2013 & 40 Senate CSCF Briefs)",
+  "notes": "Complete extracted DOM JSON index of 158 organization briefs submitted to the Special Senate Committee on Bill C-39 (CSCF, 45-1). Local host filesystem paths scrubbed to <REDACTED_LOCAL_PATH> prior to repository ledger finalization (pre-redaction raw capture: 30,264 B, SHA-256 fbdec2cef533cc187087facc0068df9b9a84802f9357d412bb76b04c0d57cc5e)."
+}

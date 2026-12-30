@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-GAP-052",
+  "filename": "MET-GAP-052_CC39_House_Committee_Report1_Bill_C39.html",
+  "source_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/report-1",
+  "final_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/report-1",
+  "captured_at_utc": "2026-12-30T06:35:12Z",
+  "byte_size": 105350,
+  "sha256": "bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6",
+  "content_type": "text/html; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "House of Commons Legislative Committee on Bill C-39 (CC39) Report 1."
+}

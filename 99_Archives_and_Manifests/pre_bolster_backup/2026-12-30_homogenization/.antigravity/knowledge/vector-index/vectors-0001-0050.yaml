@@ -1,0 +1,2551 @@
+vector_index:
+  campaign: turtle-island-ca-prairies-metis-master-litigation
+  file_range: 0001-0050
+  total_vectors: 50
+  last_updated: '2026-12-30T07:33:01Z'
+  status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
+  vectors:
+  - vector_id: MET-VEC-0001
+    vector_name: 1869-70 Red River Resistance and Manitoba Act s. 31-32 Land Promises
+    historical_date: 1869-1870
+    year_start: 1869
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: Master anchor record for the 1869-1870 Red River Resistance led by Louis Riel and the Provisional Government
+      of Assiniboia, culminating in negotiation of the Manitoba Act, 1870 (33 Vict., c. 3). Section 31 appropriated 1,400,000
+      acres of ungranted land for children of half-breed heads of families to extinguish Indian title, and s. 32 recognized
+      existing peaceable river-lot occupancies. Subsequent federal administration delayed allotment for approximately 15 years,
+      imposed administrative barriers, and facilitated mass alienation to speculators, later held dishonourable in Manitoba
+      Metis Federation Inc. v. Canada (AG), 2013 SCC 14.
+    actors_implicated:
+    - Louis Riel
+    - Provisional Government of Assiniboia
+    - Rev. Noel-Joseph Ritchot
+    - Sir John A. Macdonald
+    - Sir George-Etienne Cartier
+    - Hudson's Bay Company
+    - Manitoba Metis Federation
+    follow_the_money: 1,400,000 acres reserved under s. 31 Manitoba Act, 1870; monetary restitution value remains UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE (verify exact patent/acreage shortfall from primary LAC RG 15 ledgers).
+    motive_and_quid_pro_quo: Ottawa sought rapid peaceful annexation of Rupert's Land and exclusion of U.S. expansion while
+      avoiding armed conflict in 1870; Metis sought constitutional guarantees for land, language, religion, and self-governance.
+    beneficiaries_and_dispossessed: 'Winners: incoming Ontario/Eastern settlers, land speculators, mortgage/banking intermediaries,
+      Dominion Treasury. Dispossessed: Red River Metis families and children.'
+    primary_source: Manitoba Act, 1870, 33 Vict., c. 3 (Can.); Manitoba Metis Federation Inc. v. Canada (AG), 2013 SCC 14
+    corroborating_sources:
+    - LAC RG 15 Department of the Interior
+    - Archives of Manitoba
+    - MMF historical record
+    source_families:
+    - statutory_text
+    - judicial_docket
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: Manitoba Act, 1870, 33 Vict., c. 3, ss. 31-32 (Can.); Manitoba Metis Federation Inc. v. Canada
+      (AG), 2013 SCC 14 [PENDING_PRIMARY_SOURCE capture]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0050
+    - MET-VEC-0051
+    - MET-VEC-0053
+    - MET-VEC-0055
+    - MET-VEC-0058
+    - MET-VEC-0166
+    - MET-VEC-0185
+    - MET-VEC-0231
+    source_artifact_id: MET-GAP-011
+    traceability_tier: 1
+    source_artifact_hash: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+    source_artifact_file: MET_GAP_011_manitoba_act_1870_primarydocumentsc.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-036
+    - MET-GAP-006
+    - MET-GAP-067
+    - MET-SCC-003
+    supporting_artifact_hashes:
+      MET-ALT-036: 6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90
+      MET-GAP-006: 0d851e62d505b884198ae50344c33740e248e3924f1cb5e62701a6f3ceebe87f
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+      MET-SCC-003: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2b7b66947995f7ee6c95ffb0ca398144bebcfc8b68425a0311311b233124b4d8
+  - vector_id: MET-VEC-0002
+    vector_name: 1885 North-West Resistance and Battle of Batoche Aftermath
+    historical_date: 1885-03 to 1885-11
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Master anchor record for the 1885 North-West Resistance centered in the South Saskatchewan River basin (Batoche,
+      Duck Lake, Fish Creek, Tourond's Coulee), precipitated by unanswered Metis land-survey and river-lot petitions and aggravated
+      by HBC Chief Factor Lawrence Clarke's conduct. Canadian Militia forces under Maj.-Gen. Frederick Middleton transported
+      west via the incomplete Canadian Pacific Railway defeated Metis defenders under Gabriel Dumont and Louis Riel at Batoche
+      (May 9-12, 1885). Aftermath included property destruction, looting, mass displacement, Riel's treason execution (Nov
+      16, 1885), and the Battleford hangings of eight First Nations men (Nov 27, 1885).
+    actors_implicated:
+    - Louis Riel
+    - Gabriel Dumont
+    - Maj.-Gen. Frederick Middleton
+    - Lawrence Clarke
+    - Sir John A. Macdonald
+    - Canadian Pacific Railway
+    - North-West Mounted Police
+    - Provisional Government of Saskatchewan
+    follow_the_money: 'Direct federal military suppression expenditure and Batoche property-loss claims: UNQUANTIFIED — PENDING_PRIMARY_SOURCE
+      (verify via 1885-1886 Sessional Papers and Rebellion Losses Commission files).'
+    motive_and_quid_pro_quo: Metis demanded secure river-lot title and parliamentary representation; Ottawa utilized the crisis
+      to consolidate federal control, justify emergency CPR bailout financing, and dismantle armed Indigenous resistance on
+      the Prairies.
+    beneficiaries_and_dispossessed: 'Winners: CPR syndicate (secured loan/bailout political cover), Dominion of Canada, incoming
+      rail/land speculators. Dispossessed: Batoche/Saskatchewan Metis communities and allied Cree/Dakota/Assiniboine nations.'
+    primary_source: Department of Militia and Defence Report on Suppression of the Rebellion (1886); LAC RG 18 / RG 13
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan
+    - Gabriel Dumont Institute
+    - Sessional Papers of Canada 1886
+    source_families:
+    - government_archive
+    - provincial_archive
+    - metis_governance
+    - military_record
+    bluebook_mcgill_citation: Canada, Dept. of Militia & Defence, Report upon the Suppression of the Rebellion in the North-West
+      Territories (1886) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0085
+    - MET-VEC-0089
+    - MET-VEC-0092
+    - MET-VEC-0095
+    - MET-VEC-0096
+    - MET-VEC-0098
+    - MET-VEC-0099
+    - MET-VEC-0100
+    - MET-VEC-0101
+    source_artifact_id: MET-TXT-003
+    traceability_tier: 1
+    source_artifact_hash: cb0d459e70a1e1c5271a7a18d4628c806e1a680700cabf62ff08d584a344521c
+    source_artifact_file: MET-TXT-003_cihm_50982_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-029
+    - MET-ALT-036
+    - MET-ALT-037
+    - MET-TXT-010
+    - MET-TXT-029
+    supporting_artifact_hashes:
+      MET-ALT-029: eda4216c45aa81c201059f1269ac4eada161ad405cd334aadfa44107a1980b54
+      MET-ALT-036: 6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90
+      MET-ALT-037: 706f652563b1ed8bda530226602897b468815dedb47e06c1da4c90760800ea9c
+      MET-TXT-010: 6135e15cbad8fbf31de7a513ccf903be5f29aaddbf88b94fa68d4f7e0ae97bff
+      MET-TXT-029: 5d2ec40d1cbe5e89a0698db48af46daaa174e546e76d4f12ba4b37d69b3ddb97
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2ce2696e2bb9795227777ee6a99dd8d43ad46db94906814ab16634846f72e921
+  - vector_id: MET-VEC-0003
+    vector_name: 19th-Century Metis Scrip Administration and Systemic Dispossession Overview
+    historical_date: 1874-1921
+    year_start: 1874
+    year_end: 1921
+    era: 'Era 8: North-West Scrip Commissions & Speculator Cartels (1885-1920)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: Master anchor record documenting the federal substitution of individual, transferable land or money scrip
+      certificates (e.g., 160-acre or 240-acre denominations, or dollar equivalents) for collective Aboriginal title across
+      Manitoba and the North-West Territories from 1874 through Treaty 11 (1921). Operated through travelling Half-Breed Commissions
+      under Orders-in-Council and Dominion Lands Act provisions. Structural flaws — bearer assignability, cash-distress timing,
+      remote Dominion Lands Office redemption, English-only documentation, powers of attorney, and impersonation — transferred
+      the majority of scrip benefits into the hands of land speculators, brokers, lawyers, and bank-backed syndicates.
+    actors_implicated:
+    - Department of the Interior
+    - North-West Half-Breed Commission
+    - McDougall & Secord
+    - Dominion Lands Office
+    - Chartered Bank Intermediaries
+    - Speculator Syndicates
+    follow_the_money: Nominal scrip denominations issued historically (160/240 acres; $160/$240 per claimant where authorized);
+      aggregate total acreage/value alienated remains UNQUANTIFIED — PENDING_PRIMARY_SOURCE (verify against complete LAC RG
+      15 ledgers).
+    motive_and_quid_pro_quo: Federal government sought rapid low-cost extinguishment of Metis Indian title to clear unencumbered
+      patents for homesteaders and railway land grants; speculators sought deep discounts on fertile Prairie quarter-sections.
+    beneficiaries_and_dispossessed: 'Winners: land speculators, private banks/loan companies, corporate landowners, railway
+      town-site developers. Dispossessed: multi-generational Metis families excluded from collective land tenure.'
+    primary_source: LAC RG 15, Department of the Interior, Half-Breed Scrip Records (1870-1921)
+    corroborating_sources:
+    - Standing Senate Committee on Aboriginal Peoples portal (MET-SRC-024)
+    - Otipemisiwak Metis Government portal (MET-SRC-033)
+    source_families:
+    - government_archive
+    - parliamentary_committee
+    - metis_governance
+    bluebook_mcgill_citation: Library and Archives Canada, RG 15, Department of the Interior, Metis Scrip Records (Series
+      D-II-8-b/c) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0059
+    - MET-VEC-0065
+    - MET-VEC-0076
+    - MET-VEC-0102
+    - MET-VEC-0103
+    - MET-VEC-0105
+    - MET-VEC-0106
+    - MET-VEC-0114
+    - MET-VEC-0115
+    - MET-VEC-0131
+    - MET-VEC-0133
+    - MET-VEC-0208
+    source_artifact_id: MET-SRC-024
+    traceability_tier: 1
+    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
+    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-040
+    - MET-ALT-048
+    - MET-GAP-044
+    - MET-GAP-045
+    - MET-GAP-055
+    - MET-GAP-056
+    - MET-GAP-093
+    - MET-GAP-098
+    - MET-TXT-011
+    supporting_artifact_hashes:
+      MET-ALT-040: 42e53055552ba2cda07b480c719750551eaede3ef48aa2773699eebd6c61e45f
+      MET-ALT-048: 3521d989be90eafd96c0d5977aed1e4fadc7294bbadd575e187b0cad845c2ae8
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-045: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+      MET-GAP-055: 5be2c17a41bc531255e51293ea9998d2c1c1ecf18f8b5ea7f456b290a3dc3089
+      MET-GAP-056: 37613e1163c1865855bff9bfac7a0cf8134afa872ea393199cc5448922e98b48
+      MET-GAP-093: a63523c9acba3b9b151747bb0573d280a8242ff3c9eef17653cb9240125e1b61
+      MET-GAP-098: 060d0c1fd5f45b83c4cea5d542ed9125c5504b06c60a27916389356ee8883e46
+      MET-TXT-011: d9100b61079d7381dcd21830f1e996a227e4228ae523df1089f912888b540205
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5d880792aa512c30a3498fc50f2cdf925819ad74cbb548093f99e03eecb9087a
+  - vector_id: MET-VEC-0004
+    vector_name: 1608 Founding of Quebec and Permanent French Colonial Presence
+    historical_date: '1608'
+    year_start: 1608
+    year_end: 1608
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Royal Charters & Territorial Transfers
+    description: Samuel de Champlain established a permanent French trading post at Quebec in 1608, initiating sustained commercial,
+      military, and diplomatic alliances with Innu, Algonquin, and Wendat nations. This beachhead created the institutional
+      origin point for European-Indigenous fur-trade partnerships across the St. Lawrence-Great Lakes corridor that eventually
+      expanded to the Prairie interior.
+    actors_implicated:
+    - Samuel de Champlain
+    - Compagnie de la Nouvelle-France
+    - Innu Nation
+    - Algonquin Nation
+    - Wendat Confederacy
+    follow_the_money: French fur-trade monopoly capital financed via merchant companies; exact 1608 outlay UNQUANTIFIED —
+      PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: France sought direct access to beaver-pelt supply chains without costly Spanish/English maritime
+      chokepoints; First Nations sought iron goods and military alliances.
+    beneficiaries_and_dispossessed: 'Winners: French Crown and merchant syndicate shareholders. Early impact: launched colonial
+      extraction networks penetrating Indigenous territories.'
+    primary_source: Champlain Voyages (1613/1632); Library and Archives Canada New France holdings
+    corroborating_sources:
+    - Dictionary of Canadian Biography
+    - Canadian Encyclopedia
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: Samuel de Champlain, Les Voyages du Sieur de Champlain (1613) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0005
+    - MET-VEC-0006
+    - MET-VEC-0010
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d0a178fc415153e3cc9082a0d484843cbb7d4aaff1ebb7b5258c5aac538d7475
+  - vector_id: MET-VEC-0005
+    vector_name: 1610-1615 Interior Penetration and Early French-Indigenous Kinship Networks
+    historical_date: 1610-1615
+    year_start: 1610
+    year_end: 1615
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Metis Governance, Resistance & Treaties
+    description: Champlain's deployment of young French interpreters (truchements, including Etienne Brule) into Wendat and
+      Algonquin communities, followed by his 1615 voyage into Huronia, established a pattern of cross-cultural living, intermarriage,
+      and bilingual diplomacy that laid the earliest demographic roots of Great Lakes mixed-ancestry (proto-Metis) communities.
+    actors_implicated:
+    - Samuel de Champlain
+    - Etienne Brule
+    - Wendat Confederacy
+    - Algonquin Nation
+    - Recollet Missionaries
+    follow_the_money: Trade-goods exchanges governed by Indigenous diplomatic gift protocols; monetary value UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: French Crown sought inland cartography, fur access, and Catholic conversion; First Nations sought
+      diplomatic leverage against Haudenosaunee rivals.
+    beneficiaries_and_dispossessed: Early dual-heritage children acted as trade and cultural mediators; European empires later
+      capitalized on these alliances while denying Indigenous political sovereignty.
+    primary_source: Champlain Voyages (1619); Jesuit Relations
+    corroborating_sources:
+    - LAC New France Colonial Correspondence
+    source_families:
+    - church_institutional
+    - government_archive
+    bluebook_mcgill_citation: Jesuit Relations and Allied Documents (ed. Thwaites) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0004
+    - MET-VEC-0006
+    - MET-VEC-0007
+    - MET-VEC-0012
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c2e4a108924a9585746c66a4fc78fad5287ed22b19a00011428e3d1d259845d9
+  - vector_id: MET-VEC-0006
+    vector_name: 1627 Company of One Hundred Associates (Compagnie des Cent-Associes) Charter
+    historical_date: '1627'
+    year_start: 1627
+    year_end: 1663
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Royal Charters & Territorial Transfers
+    description: Cardinal Richelieu chartered the Compagnie des Cent-Associes in 1627, purporting to grant perpetual monopoly
+      over the fur trade and seigneurial land distribution across New France from Florida to the Arctic without Indigenous
+      consent. This French royal-charter template anticipated England's 1670 HBC Charter in using private corporate vehicles
+      to assert imperial title.
+    actors_implicated:
+    - Cardinal Richelieu
+    - King Louis XIII
+    - Compagnie des Cent-Associes
+    follow_the_money: Nominal shareholder capital subscription of 300,000 livres historically reported — verify primary charter
+      text; marked PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: French state outsourced colonial settlement, Catholic conversion, and territorial claim maintenance
+      to private merchant capital.
+    beneficiaries_and_dispossessed: 'Winners: Crown strategic claim and monopoly directors. Losers: Indigenous polities whose
+      territorial sovereignty was ignored in European corporate grants.'
+    primary_source: Charter of the Compagnie des Cent-Associes (1627), Archives nationales d'outre-mer
+    corroborating_sources:
+    - LAC New France Edicts and Ordinances
+    source_families:
+    - government_archive
+    - statutory_text
+    bluebook_mcgill_citation: Acte d'etablissement de la Compagnie des Cent-Associes, Apr. 29, 1627 (Fr.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0004
+    - MET-VEC-0005
+    - MET-VEC-0010
+    - MET-VEC-0011
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 4e3f979a73db477b4e24f463bf5e99bdc75a5297471886edbf7c3c9b22501bf4
+  - vector_id: MET-VEC-0007
+    vector_name: 1634-1660 Coureurs des Bois Expansion into the Upper Great Lakes
+    historical_date: 1634-1660
+    year_start: 1634
+    year_end: 1660
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Unlicensed independent French-Canadian traders (coureurs des bois) bypassed official St. Lawrence fairs to
+      winter directly in Ojibwe, Odawa, Potawatomi, and Cree territories (including Lake Superior and Green Bay corridors
+      via Jean Nicolet, Radisson, and Groseilliers). Marriage a la facon du pays became the normative economic and familial
+      foundation of proto-Metis society.
+    actors_implicated:
+    - Jean Nicolet
+    - Pierre-Esprit Radisson
+    - Medard Chouart des Groseilliers
+    - Coureurs des bois
+    - Ojibwe Nation
+    - Cree Nation
+    follow_the_money: Direct interior fur exchanges capturing margins above St. Lawrence Crown monopolies; total volume UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Independent traders escaped colonial taxation and monopoly restrictions; First Nations families
+      secured direct kinship obligations and year-round supply.
+    beneficiaries_and_dispossessed: 'Winners: independent traders and ultimately English HBC recruiters after French authorities
+      fined Radisson and Groseilliers. Long-term effect: emerged distinct Metis social networks.'
+    primary_source: Relations des Jesuites; Radisson's Voyages (Bodleian Library ms.)
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    - Dictionary of Canadian Biography
+    source_families:
+    - government_archive
+    - corporate_financial
+    - metis_governance
+    bluebook_mcgill_citation: Pierre-Esprit Radisson, Voyages (1652-1684 ms.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0005
+    - MET-VEC-0008
+    - MET-VEC-0009
+    - MET-VEC-0010
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7659769431ab6b9b65e5f5b7c2382692b870b002c81d4cd9689bdd839a31a72f
+  - vector_id: MET-VEC-0008
+    vector_name: 1654-1663 French Colonial Restrictions on Unlicensed Fur Traders
+    historical_date: 1654-1663
+    year_start: 1654
+    year_end: 1663
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Criminal Code, Limitations & Statutory Shields
+    description: Royal decrees and ordinances of New France sought to prohibit or license coureurs des bois travel west of
+      Montreal under penalty of fines, confiscation, and galley servitude. This early criminalization of mobile Indigenous-linked
+      trade preceded later HBC monopoly bans (1814-1849) and Canadian regulatory restrictions on Metis economic autonomy.
+    actors_implicated:
+    - Sovereign Council of New France
+    - King Louis XIV
+    - Jean-Baptiste Colbert
+    - Coureurs des bois
+    follow_the_money: Confiscated fur cargoes and punitive fines directed to colonial treasury; aggregate sum UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Imperial authorities sought to centralize fur-trade tax receipts, enforce agricultural seigneurial
+      labour, and regulate Indigenous diplomacy.
+    beneficiaries_and_dispossessed: 'Winners: Montreal licensed merchants and Crown tax farmers. Losers: free traders and
+      interior Indigenous kinship communities.'
+    primary_source: Edits et ordonnances royaux de la Nouvelle-France (1663-1700)
+    corroborating_sources:
+    - LAC MG 1 Colonial Archives
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: Ordinances of the Sovereign Council of New France (1663) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0007
+    - MET-VEC-0009
+    - MET-VEC-0037
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: eb5a74bcde585a3b9e0ef6e06295259c9ee2baceea5041f503c42075d733c165
+  - vector_id: MET-VEC-0009
+    vector_name: 1663-1669 Radisson and Groseilliers Defection to English Crown Financing
+    historical_date: 1663-1669
+    year_start: 1663
+    year_end: 1669
+    era: 'Era 1: Early Contact & Proto-Metis Ethnogenesis (1608-1669)'
+    category: Corporate, Banking & Railway Extraction
+    description: After New France confiscated their unlicensed northern fur haul and fined them, Pierre-Esprit Radisson and
+      Medard Chouart des Groseilliers pitched a northern sea-route bypass via Hudson Bay to Prince Rupert and London merchant
+      financiers, leading directly to the Nonsuch voyage (1668) and founding of the Hudson's Bay Company (1670).
+    actors_implicated:
+    - Pierre-Esprit Radisson
+    - Medard Chouart des Groseilliers
+    - Prince Rupert of the Rhine
+    - London Merchant Adventurers
+    - King Charles II
+    follow_the_money: Expedition financed by London syndicate aboard ketch Nonsuch (1668); exact investor subscriptions verified
+      only upon HBC Ledger capture — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Traders retaliated against French monopoly confiscation; English courtiers sought a share of
+      lucrative North American beaver-pelt rents.
+    beneficiaries_and_dispossessed: 'Winners: Prince Rupert and 18 original HBC adventurers who acquired continental-scale
+      trade monopoly. Losers: Indigenous nations of the Hudson Bay watershed who were excluded from the London transaction.'
+    primary_source: HBC Archives (MET-SRC-027) — Founding Committee Records
+    corroborating_sources:
+    - Archives of Manitoba
+    - Royal Society of London archives
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: Hudson's Bay Company Archives, A.1 London Minute Books (1668-1671) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0007
+    - MET-VEC-0008
+    - MET-VEC-0010
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 52bdd97f240bffe32c60800e3bf2c0eae3a70c5e228403a29e80b125c7a7dc5a
+  - vector_id: MET-VEC-0010
+    vector_name: 1670 Hudson's Bay Company Royal Charter — Rupert's Land Legal Fiction
+    historical_date: '1670-05-02'
+    year_start: 1670
+    year_end: 1670
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Royal Charters & Territorial Transfers
+    description: On May 2, 1670, King Charles II granted the Royal Charter incorporating the Governor and Company of Adventurers
+      of England trading into Hudson's Bay, purporting to confer exclusive trade monopoly, legislative/judicial authority,
+      and proprietary fee-simple dominion over all lands draining into Hudson Bay ('Rupert's Land', spanning modern northern
+      Quebec/Ontario, Manitoba, most of Saskatchewan, southern Alberta, and parts of NWT/Nunavut/US Midwest) — without Indigenous
+      knowledge or consent. This Charter is the root legal fiction underpinning Canada's 1869-70 purchase and modern Crown
+      land assertions.
+    actors_implicated:
+    - King Charles II
+    - Prince Rupert of the Rhine
+    - Hudson's Bay Company
+    - London Committee of Adventurers
+    - Cree, Anishinaabe, Assiniboine, Inuit & Proto-Metis Peoples
+    follow_the_money: 'Symbolic annual rent of two elks and two black beavers when the Sovereign entered the territory; monopolized
+      continental fur extraction for 200 years. Aggregate HBC dividend extraction 1670-1870: UNQUANTIFIED — PENDING_PRIMARY_SOURCE.'
+    motive_and_quid_pro_quo: English Crown asserted geopolitical claim over northern North America against France via private
+      capital at zero Exchequer cost; investors secured sovereign-backed monopoly rents.
+    beneficiaries_and_dispossessed: 'Winners: HBC shareholders (English aristocracy and London merchant class), British Empire,
+      and successor Dominion of Canada (1870). Dispossessed: sovereign Indigenous and emerging Metis polities across ~1.5M
+      sq mi watershed.'
+    primary_source: Royal Charter of the Hudson's Bay Company, May 2, 1670 (HBC Archives / Archives of Manitoba, MET-SRC-027)
+    corroborating_sources:
+    - Rupert's Land Act, 1868
+    - Deed of Surrender 1869
+    source_families:
+    - corporate_financial
+    - statutory_text
+    - provincial_archive
+    bluebook_mcgill_citation: Royal Charter for Incorporating the Hudson's Bay Company, May 2, 1670 (Eng.) [PENDING_PRIMARY_SOURCE
+      full charter PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0004
+    - MET-VEC-0006
+    - MET-VEC-0007
+    - MET-VEC-0009
+    - MET-VEC-0011
+    - MET-VEC-0012
+    - MET-VEC-0013
+    - MET-VEC-0014
+    - MET-VEC-0018
+    - MET-VEC-0021
+    - MET-VEC-0030
+    - MET-VEC-0044
+    - MET-VEC-0231
+    source_artifact_id: MET-TXT-013
+    traceability_tier: 1
+    source_artifact_hash: 9e91158f419944c495837e44fbaefee1387c2f736369af9292b64a732e7b12bf
+    source_artifact_file: MET-TXT-013_primary.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-023
+    - MET-GAP-027
+    - MET-SRC-027
+    - MET-TXT-014
+    supporting_artifact_hashes:
+      MET-GAP-023: 41198d69432c2322606a0f0d8ef8f3c543dc77b65b8a520e8331dfbddbebdcc4
+      MET-GAP-027: 7da1e116e1aa1815a737dda5479ce520e178f0d7557e0d7b639460dc0f9eec79
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+      MET-TXT-014: ab9af95568a41d0b7571384855ebf36d219e80aa2c5e35ee4689ae573b5b49a4
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d8a2330e6e40f208b99b0670202f35c7b1aa4557ea97451cc0dfac05e958b859
+  - vector_id: MET-VEC-0011
+    vector_name: 1670-1700 HBC Official Prohibition on Country Marriages vs. Factory Reality
+    historical_date: 1670-1700
+    year_start: 1670
+    year_end: 1700
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Church & Missionary Institutions
+    description: The HBC London Committee formally forbade European employees at Bay factories (York Factory, Fort Albany,
+      Moose Factory) from entering relationships with Indigenous women, yet tolerated and depended upon 'country marriages'
+      with Cree and Anishinaabe women whose labour (snowshoes, moccasins, pemmican, translation, kinship trade access) kept
+      posts alive. Children born of these unions formed the English/Scottish-Cree 'Country-born' (half-breed) lineage intertwined
+      with the broader Metis Nation.
+    actors_implicated:
+    - Hudson's Bay Company London Committee
+    - York Factory Officers
+    - Cree Women
+    - Anishinaabe Women
+    - Scottish Orkney Labourers
+    follow_the_money: Uncompensated or under-compensated Indigenous women's domestic and diplomatic labour subsidized HBC
+      operating margins — exact imputed value UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: London sought moral control and minimized pension liabilities for mixed-ancestry dependents,
+      while local factors needed Indigenous kinship alliances to survive and secure pelts.
+    beneficiaries_and_dispossessed: 'Winners: HBC profitability. Disadvantaged: Indigenous women and mixed-ancestry children
+      denied formal British legal status, inheritance rights, and company pensions.'
+    primary_source: HBC Archives Standing Rules and Post Journals (MET-SRC-027)
+    corroborating_sources:
+    - Sylvia Van Kirk, Many Tender Ties (secondary historiography)
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: HBC Archives, B.239 York Factory Post Journals & London Correspondence [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0006
+    - MET-VEC-0010
+    - MET-VEC-0012
+    - MET-VEC-0015
+    - MET-VEC-0023
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 469a86c28551c501a08fea89111c593c2108d7bb8095c1c0559ed94e1b56b748
+  - vector_id: MET-VEC-0012
+    vector_name: 1679-1688 Great Lakes Sault Ste. Marie & Michilimackinac Metis Trading Hubs
+    historical_date: 1679-1688
+    year_start: 1679
+    year_end: 1688
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Metis Governance, Resistance & Treaties
+    description: French-Indigenous trade communities coalesced around Michilimackinac, Sault Ste. Marie, and Kaministiquia
+      (Thunder Bay), creating durable multi-generational Metis communities linked by voyageur canoe brigades to the Red River
+      and Saskatchewan basins — historic corridors later recognized in R. v. Powley, 2003 SCC 43 (Upper Great Lakes).
+    actors_implicated:
+    - Daniel Greysolon Dulhut
+    - Jacques de Noyon
+    - Ojibwe Nation
+    - Odawa Nation
+    - Voyageur/Metis Families
+    follow_the_money: Strategic bottleneck controlling Great Lakes–western watershed fur movement; revenue share UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Merchants sought direct access to western beaver stocks; Indigenous-Metis kin groups managed
+      transit, guiding, and winter provisioning.
+    beneficiaries_and_dispossessed: Established self-governing, bilingual trade nodes that sustained Metis ethnogenesis prior
+      to British control.
+    primary_source: LAC MG 1 New France Records; R. v. Powley, 2003 SCC 43 evidentiary background
+    corroborating_sources:
+    - Metis Nation of Ontario portal (MET-SRC-032)
+    source_families:
+    - government_archive
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: R. v. Powley, 2003 SCC 43, [2003] 2 S.C.R. 207 (historical context) [PENDING_PRIMARY_SOURCE
+      full judgment PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0005
+    - MET-VEC-0010
+    - MET-VEC-0011
+    - MET-VEC-0014
+    - MET-VEC-0017
+    - MET-VEC-0177
+    source_artifact_id: MET-SRC-032
+    traceability_tier: 1
+    source_artifact_hash: 28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3
+    source_artifact_file: MET-SRC-032_mno_official_portal_bill_c_39_amendment_submissi.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 87d3dd0c645c98368c1b48cb067e4a11e049e5115c78afa251f0283b4e24eab1
+  - vector_id: MET-VEC-0013
+    vector_name: 1686-1697 Anglo-French Hudson Bay Wars and Indigenous Proxy Pressures
+    historical_date: 1686-1697
+    year_start: 1686
+    year_end: 1697
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Armed raids by Chevalier de Troyes and Pierre Le Moyne d'Iberville contested English HBC posts on Hudson
+      Bay, ending temporarily with the Treaty of Ryswick (1697). Competing European empires drew Indigenous and voyageur allies
+      into imperial conflict over sovereignty claims neither Crown actually occupied beyond fortified shore posts.
+    actors_implicated:
+    - Pierre Le Moyne d'Iberville
+    - Chevalier de Troyes
+    - Hudson's Bay Company
+    - French Crown
+    - English Crown
+    - Cree Allies
+    follow_the_money: War-insurance and post-reconstruction losses asserted by HBC against France in subsequent treaty talks;
+      exact figure UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Imperial rivalry to capture the northern beaver-pelt export monopoly.
+    beneficiaries_and_dispossessed: 'Winners: European diplomatic bargainers. Losers: local Indigenous communities drawn into
+      European trade disruption and firearms escalation.'
+    primary_source: Treaty of Ryswick (1697); HBC Archives memorial claims
+    corroborating_sources:
+    - LAC Treaty Records
+    source_families:
+    - government_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Treaty of Ryswick, Sept. 20, 1697 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0014
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7f3e13c2bed047e435ba4c3c0978be5dfad1fa40f71ef19c87d06bb46abba568
+  - vector_id: MET-VEC-0014
+    vector_name: 1713 Treaty of Utrecht — European Cession of Hudson Bay Claims
+    historical_date: '1713-04-11'
+    year_start: 1713
+    year_end: 1713
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Royal Charters & Territorial Transfers
+    description: Under Article X of the Treaty of Utrecht ending the War of the Spanish Succession, France ceded all claims
+      to Hudson Bay and straits to Great Britain without any Indigenous or proto-Metis participation. Article XV referenced
+      'subjects or friends' of the Crowns, yet Britain treated the treaty as validating exclusive HBC jurisdiction over inland
+      Rupert's Land.
+    actors_implicated:
+    - Kingdom of Great Britain
+    - Kingdom of France
+    - Hudson's Bay Company
+    - Indigenous Nations of Rupert's Land
+    follow_the_money: Restoration of HBC trading posts and imperial claim to northern fur revenue; indemnification amount
+      UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: European dynastic settlement balancing continental power by trading North American territories
+      as diplomatic chips.
+    beneficiaries_and_dispossessed: 'Winners: British Crown and HBC. Losers: Indigenous nations whose lands were partitioned
+      on paper without notice or consent; intensified inland Montreal–Bay rivalry.'
+    primary_source: Treaty of Peace and Friendship (Utrecht), Apr. 11, 1713, Arts. X & XV
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    - UK National Archives
+    source_families:
+    - statutory_text
+    - international_law
+    - corporate_financial
+    bluebook_mcgill_citation: Treaty of Utrecht, Apr. 11, 1713, Arts. X, XV (Gr. Brit.-Fr.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0012
+    - MET-VEC-0013
+    - MET-VEC-0015
+    - MET-VEC-0019
+    - MET-VEC-0026
+    source_artifact_id: MET-GAP-046
+    traceability_tier: 1
+    source_artifact_hash: 9cfc6f4491a3cc1b50ccf6b2b2af4d771bb9b028dccb07e405d94768aad67236
+    source_artifact_file: MET-GAP-046_Treaty_of_Utrecht_1713_Solon.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c3ea29d5632076716e473708dc3d83253b232d8c2ce221178dfdc6ad2841d346
+  - vector_id: MET-VEC-0015
+    vector_name: 1714-1737 HBC Inland Reliance on Cree/Assiniboine Middlemen & Mixed-Ancestry Families
+    historical_date: 1714-1737
+    year_start: 1714
+    year_end: 1737
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Following Utrecht, HBC rebuilt York Factory (1714) and Fort Prince of Wales (1717-1731) while continuing
+      a 'sleep by the frozen sea' posture, forcing Indigenous traders to haul furs hundreds of miles inland. Meanwhile, permanent
+      mixed-ancestry households took root near Bay forts and interior French posts, expanding the distinct cultural stratum
+      later termed 'bois-brules' and 'Otipemisiwak'.
+    actors_implicated:
+    - Hudson's Bay Company
+    - James Knight
+    - Cree Middlemen
+    - Assiniboine Nation
+    - Proto-Metis Households
+    follow_the_money: Standardized HBC 'Made Beaver' accounting token extracted steep mark-ups on European ironware and woollens
+      vs. raw pelts — verify schedules via HBCA ledger.
+    motive_and_quid_pro_quo: HBC minimized inland capital/labour cost by shifting transportation risk onto Indigenous canoe
+      brigades.
+    beneficiaries_and_dispossessed: 'Winners: HBC London dividends. Cost borne by: Indigenous middlemen and mixed-ancestry
+      families.'
+    primary_source: HBC Archives York Factory Account Books (MET-SRC-027)
+    corroborating_sources:
+    - Archives of Manitoba
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: HBC Archives, B.239/d York Factory Account Books [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0011
+    - MET-VEC-0014
+    - MET-VEC-0016
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a5146e554cc260611796eab54ae25cad458e78212f116e53103b3b696b6aec2f
+  - vector_id: MET-VEC-0016
+    vector_name: 1731-1737 La Verendrye Post Network from Rainy Lake to Lake Winnipeg
+    historical_date: 1731-1737
+    year_start: 1731
+    year_end: 1737
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Royal Charters & Territorial Transfers
+    description: Pierre Gaultier de Varennes, sieur de La Verendrye, and his sons constructed Fort St. Pierre (1731), Fort
+      St. Charles (1732), and Fort Maurepas (1734), establishing France's western fur-trade highway directly into HBC's claimed
+      watershed. Voyageurs accompanying the expeditions deepened kinship marriages with Cree and Assiniboine communities across
+      the Boundary Waters and Red River corridor.
+    actors_implicated:
+    - Pierre Gaultier de Varennes de La Verendrye
+    - Jean-Baptiste La Verendrye
+    - Montreal Merchant Creditors
+    - Cree Nation
+    - Assiniboine Nation
+    follow_the_money: Private Montreal merchant financing secured by monopoly fur-trade lease granted by Governor Beauharnois;
+      exact debts UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: French Crown aimed to intercept northern furs before reaching Hudson Bay and search for the Western
+      Sea (Mer de l'Ouest).
+    beneficiaries_and_dispossessed: 'Winners: inland fur-trade alliances; triggered permanent French-Indigenous presence across
+      Manitoba/North-West.'
+    primary_source: Journals and Letters of La Verendrye (Champlain Society ed.)
+    corroborating_sources:
+    - LAC New France Despatches
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: Journals and Letters of Pierre Gaultier de Varennes de La Verendrye (Champlain Soc'y 1927) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0015
+    - MET-VEC-0017
+    - MET-VEC-0019
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 16f437a45c7f4cd2e553993419984065aef9470ab7ffc5ba84a3912828bf989f
+  - vector_id: MET-VEC-0017
+    vector_name: 1731-1763 Emergence of 'Bois-Brule' and 'Gens Libres' Identity Terminology
+    historical_date: 1731-1763
+    year_start: 1731
+    year_end: 1763
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Metis Governance, Resistance & Treaties
+    description: During the mid-18th century inland trade era, contemporary fur-trade records increasingly recognized a self-reproducing
+      population of French-Indigenous and Scottish-Indigenous descent distinct from both European settlers and First Nations
+      bands, termed bois-brules ('burnt wood'), gens libres ('free people'), and chicot / Metis. This linguistic evolution
+      evidences early collective ethnogenesis.
+    actors_implicated:
+    - Bois-brule / Metis Communities
+    - French Voyageurs
+    - Cree Nation
+    - Ojibwe Nation
+    - HBC & Montreal Clerks
+    follow_the_money: Independent free-trader subsistence and provisioning economy operating outside formal company wage rolls.
+    motive_and_quid_pro_quo: Second- and third-generation mixed-ancestry families formed endogamous kinship bands bridging
+      riverine fur trade and plains bison hunting.
+    beneficiaries_and_dispossessed: Foundation for distinct political identity asserting collective rights in the 19th-21st
+      centuries.
+    primary_source: Fur-trade journals, parish registers (Michilimackinac / St. Boniface later copies)
+    corroborating_sources:
+    - Gabriel Dumont Institute Virtual Museum
+    source_families:
+    - corporate_financial
+    - church_institutional
+    - metis_governance
+    bluebook_mcgill_citation: Michilimackinac Parish Registers & 18th-c. Fur-Trade Journals [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0012
+    - MET-VEC-0016
+    - MET-VEC-0018
+    - MET-VEC-0023
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8cf150b3e17a44a7ee25c1dc79f59c084762d47665e498ac6c72c9c9ab1a89c8
+  - vector_id: MET-VEC-0018
+    vector_name: 1749-1756 Imperial Inquiry into HBC Charter Validity (House of Commons Committee)
+    historical_date: '1749'
+    year_start: 1749
+    year_end: 1749
+    era: 'Era 2: HBC Royal Charter & Imperial Partition (1670-1737)'
+    category: Legislation & Omnibus Statutes
+    description: English rival merchants led by Arthur Dobbs petitioned the British Parliament alleging HBC abused its 1670
+      monopoly by failing to explore the interior or find the Northwest Passage. The 1749 House of Commons Committee upheld
+      HBC's charter privilege, entrenching private corporate sovereignty over Rupert's Land for another 120 years without
+      consulting Indigenous inhabitants.
+    actors_implicated:
+    - British House of Commons
+    - Arthur Dobbs
+    - Hudson's Bay Company
+    - English Merchant Challengers
+    follow_the_money: Protected HBC share value and monopoly trading margins across Rupert's Land.
+    motive_and_quid_pro_quo: Rival British merchants wanted access to interior fur profits; Parliament prioritized strategic
+      Crown control and charter stability.
+    beneficiaries_and_dispossessed: 'Winners: HBC directors and shareholders. Losers: rival traders and Indigenous/Metis populations
+      subject to unchallenged corporate rule.'
+    primary_source: Report from the Committee Appointed to Inquire into the State and Condition of the Countries Adjoining
+      to Hudson's Bay (1749)
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    source_families:
+    - parliamentary_legislation
+    - corporate_financial
+    bluebook_mcgill_citation: H.C. Report on Hudson's Bay (1749) (Gr. Brit.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0017
+    - MET-VEC-0019
+    source_artifact_id: MET-TXT-021
+    traceability_tier: 1
+    source_artifact_hash: 1e2f67dbc60dc803a8d0df93395377092ee97c758a7de8068939ce1040bf9b44
+    source_artifact_file: MET-TXT-021_P000262_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0fbcab24792f58a218dc9311bd14cc3400d299f8a24388a03c767a93b02dc72b
+  - vector_id: MET-VEC-0019
+    vector_name: 1738-1748 Early French Forts in Saskatchewan Basin (Fort La Reine & Fort Bourbon)
+    historical_date: 1738-1748
+    year_start: 1738
+    year_end: 1748
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Royal Charters & Territorial Transfers
+    description: Following La Verendrye's 1738 arrival at the forks of the Red and Assiniboine rivers, French posts expanded
+      west along the Assiniboine and Saskatchewan rivers (Fort La Reine 1738, Fort Dauphin 1741, Fort Bourbon 1741, Fort Paskoyac
+      ~1750, Fort a la Corne 1753), establishing the exact riverine corridor that later anchored Red River, Batoche, and Prince
+      Albert Metis settlements.
+    actors_implicated:
+    - La Verendrye Family
+    - Chevalier de La Corne
+    - French Voyageurs
+    - Cree Nation
+    - Assiniboine Nation
+    follow_the_money: Trade diversion cut HBC pelts arriving at York Factory, forcing inland HBC reconnaissance (Anthony Henday
+      1754).
+    motive_and_quid_pro_quo: French merchant syndicates sought furs directly at source; Cree and Assiniboine communities leveraged
+      competition for higher trade goods exchange rates.
+    beneficiaries_and_dispossessed: Created the permanent geographic spine of the historic Prairie Metis Homeland.
+    primary_source: La Verendrye Journals; Anthony Henday Journal (1754-55, HBC Archives)
+    corroborating_sources:
+    - Archives of Manitoba
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - provincial_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Anthony Henday, Journal (1754-1755), HBCA [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0014
+    - MET-VEC-0016
+    - MET-VEC-0018
+    - MET-VEC-0020
+    - MET-VEC-0022
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0de6aef91458d0f895b3dfe6fb815a40d4f25cdbffcf838aac577e758996b781
+  - vector_id: MET-VEC-0020
+    vector_name: 1738 La Verendrye Arrival at the Forks — Birthplace of Red River Metis Core
+    historical_date: '1738-09-24'
+    year_start: 1738
+    year_end: 1738
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Metis Governance, Resistance & Treaties
+    description: On September 24, 1738, La Verendrye reached the confluence of the Red and Assiniboine rivers (modern Winnipeg)
+      and constructed Fort Rouge as a provisioning and trade hub. The Forks evolved into the central geopolitical, economic,
+      and cultural capital of the historic Red River Metis Nation.
+    actors_implicated:
+    - Pierre Gaultier de Varennes de La Verendrye
+    - Cree Nation
+    - Assiniboine Nation
+    - French Voyageurs
+    follow_the_money: Strategic river-junction hub connecting Great Lakes, Hudson Bay, and Plains bison supply chains.
+    motive_and_quid_pro_quo: French Crown pursued interior expansion and alliance with Assiniboine/Cree nations; later became
+      nexus of HBC/NWC conflict.
+    beneficiaries_and_dispossessed: Established Red River as the durable demographic homeland central to 1816, 1849, 1869-70,
+      2013 SCC 14, and the 2024 Red River Metis Treaty.
+    primary_source: La Verendrye Journal (Sept 1738); Manitoba Historical Society / Parks Canada
+    corroborating_sources:
+    - Archives of Manitoba (MET-SRC-027)
+    source_families:
+    - provincial_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: La Verendrye Journal, Sept. 24, 1738 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0019
+    - MET-VEC-0021
+    - MET-VEC-0029
+    - MET-VEC-0032
+    - MET-VEC-0222
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: fc44d014af84d07192b47a0dcd32de5df456910b312411d9da6d928d58382adf
+  - vector_id: MET-VEC-0021
+    vector_name: 1763 Treaty of Paris and Royal Proclamation of 1763
+    historical_date: '1763-10-07'
+    year_start: 1763
+    year_end: 1763
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Royal Charters & Territorial Transfers
+    description: Following the Treaty of Paris (Feb 10, 1763) ceding New France to Britain, King George III issued the Royal
+      Proclamation of October 7, 1763, reserving western 'Indian territories' to Indigenous nations and barring private purchases
+      except via the Crown. Importantly, the Proclamation expressly excluded territories 'granted to the Hudson's Bay Company',
+      leaving Rupert's Land governed by private charter fiction rather than treaty-cession rules.
+    actors_implicated:
+    - King George III
+    - British Crown
+    - Hudson's Bay Company
+    - Indigenous Nations of North America
+    follow_the_money: Imperial reorganization preserving HBC's fur-trade rents while shifting colonial land-cession monopoly
+      exclusively to the British Crown.
+    motive_and_quid_pro_quo: Prevent frontier wars after Pontiac's War and centralize imperial land-allocation revenue.
+    beneficiaries_and_dispossessed: 'Winners: British Crown (pre-emption monopoly) and HBC (charter exemption). Ambiguity
+      left Metis in Rupert''s Land outside explicit Proclamation protections until s. 35 (1982).'
+    primary_source: Royal Proclamation, 1763 (R.S.C. 1985, App. II, No. 1)
+    corroborating_sources:
+    - Treaty of Paris, Feb. 10, 1763
+    - Calder v. BC (1973); MMF v. Canada (2013)
+    source_families:
+    - statutory_text
+    - international_law
+    - judicial_docket
+    bluebook_mcgill_citation: Royal Proclamation, 1763 (U.K.), R.S.C. 1985, App. II, No. 1 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0020
+    - MET-VEC-0022
+    - MET-VEC-0044
+    - MET-VEC-0162
+    source_artifact_id: MET-GAP-021
+    traceability_tier: 1
+    source_artifact_hash: 2e317d22c199c4e7f5a376acd42d1f6f3515ca1d46b032e0cf52691153945edc
+    source_artifact_file: MET-GAP-021_open.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-017
+    - MET-GAP-009
+    supporting_artifact_hashes:
+      MET-ALT-017: eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945
+      MET-GAP-009: 41e3e56a9dcde778763af80133a7f927f03cc94f2014be129f8190e74fcaa27e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 38f323883f0ccc02e3f99d0284285706313002ae3e4f0beb02e3150e1eab80a4
+  - vector_id: MET-VEC-0022
+    vector_name: 1774 HBC Cumberland House — Inland Shift into Metis Territories
+    historical_date: '1774'
+    year_start: 1774
+    year_end: 1774
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Corporate, Banking & Railway Extraction
+    description: Confronted by aggressive Montreal-based pedlars capturing interior furs, HBC abandoned its Bay-only model
+      and sent Samuel Hearne to build Cumberland House (Saskatchewan, 1774) — its first permanent inland post. This marked
+      direct corporate competition over Metis and Cree homeland corridors.
+    actors_implicated:
+    - Samuel Hearne
+    - Hudson's Bay Company
+    - Montreal Independent Traders
+    - Cree Nation
+    - Inland Metis Families
+    follow_the_money: Capital expansion into inland logistics funded from accumulated HBC trading reserves.
+    motive_and_quid_pro_quo: Defend market share against post-Conquest Scottish/French Montreal syndicates (forerunners of
+      NWC).
+    beneficiaries_and_dispossessed: Escalated commercial rivalry across the Saskatchewan River, transforming Indigenous families
+      into indispensable provisions suppliers and eventually sparking armed conflict (1816).
+    primary_source: HBC Archives Cumberland House Post Journals (MET-SRC-027)
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: HBC Archives, B.49 Cumberland House Journals (1774-1775) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0019
+    - MET-VEC-0021
+    - MET-VEC-0023
+    - MET-VEC-0024
+    - MET-VEC-0025
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: deda750505a61a824490a0877a3627ba83161393357c133bfc179a160a8bee4e
+  - vector_id: MET-VEC-0023
+    vector_name: 1779-1784 Formation of the North West Company (Montreal Partnership Syndicate)
+    historical_date: 1779-1784
+    year_start: 1779
+    year_end: 1784
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Corporate, Banking & Railway Extraction
+    description: Scottish-Montreal merchants (Simon McTavish, Benjamin and Joseph Frobisher, McGillivray associates) pooled
+      competing partnerships into the North West Company (NWC, 1779; formalized 1783-84). NWC explicitly integrated French-Canadian
+      voyageurs, wintering partners, and country wives/Metis sons as the operational backbone of its transcontinental fur
+      empire.
+    actors_implicated:
+    - Simon McTavish
+    - Joseph Frobisher
+    - Benjamin Frobisher
+    - William McGillivray
+    - North West Company
+    - Metis Voyageurs & Clerks
+    follow_the_money: 16-share (later expanded) partnership pool linking Montreal credit houses to London fur brokers (e.g.,
+      McTavish, Fraser & Co.); annual returns UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Consolidate capital to counter HBC's Royal Charter monopoly and push trade lines to the Athabasca
+      and Mackenzie basins.
+    beneficiaries_and_dispossessed: 'Winners: Montreal bourgeois/Scottish partners (early Canadian capitalist elite). Metis
+      supplied essential labour, pemmican logistics, and kin access but remained largely blocked from top equity tiers.'
+    primary_source: NWC Partnership Agreements (LAC / McGill University Archives)
+    corroborating_sources:
+    - HBC Archives NWC Records (MET-SRC-027)
+    source_families:
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: North West Company Partnership Agreement (1783-1784) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0011
+    - MET-VEC-0017
+    - MET-VEC-0022
+    - MET-VEC-0024
+    - MET-VEC-0027
+    source_artifact_id: MET-SRC-027
+    traceability_tier: 1
+    source_artifact_hash: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    source_artifact_file: MET-SRC-027_hbc_archives_portal_royal_charter_1670_fur_trade.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f47bc4178a1e5110dfbc84b4df98501287d830d947515f4c88011b29b29e4c46
+  - vector_id: MET-VEC-0024
+    vector_name: 1780-1821 The Prairie Pemmican Economy and Bison-Hunt Governance
+    historical_date: 1780-1821
+    year_start: 1780
+    year_end: 1821
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Metis buffalo hunters organized large-scale semi-annual plains hunts (using Red River carts and strict collective
+      governance codes — Laws of the Prairie) to produce pemmican, the high-calorie fuel that sustained NWC and HBC brigades
+      stretching from Montreal to the Pacific. Without Metis pemmican logistics, neither corporate empire could have operated
+      inland.
+    actors_implicated:
+    - Red River Metis Buffalo Hunters
+    - Metis Women Producers
+    - North West Company
+    - Hudson's Bay Company
+    - Cree/Assiniboine Nations
+    follow_the_money: Pemmican sold in 90-lb taureaux (buffalo-hide bags) as primary fur-trade provisioning commodity; exact
+      HBC/NWC total expenditure UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Industrial fur-trade brigades required portable energy-dense food reserves; Metis asserted collective
+      economic control and negotiated prices.
+    beneficiaries_and_dispossessed: 'Winners: NWC and HBC continental expansion. Metis built an autonomous plains political
+      economy — later targeted directly by Miles Macdonell''s 1814 Pemmican Proclamation.'
+    primary_source: Alexander Henry the Younger Journals; HBC/NWC Fort Provisioning Accounts
+    corroborating_sources:
+    - Gabriel Dumont Institute
+    - Archives of Manitoba
+    source_families:
+    - corporate_financial
+    - metis_governance
+    - provincial_archive
+    bluebook_mcgill_citation: 'New Light on the Early History of the Greater Northwest: Alexander Henry Journals [PENDING_PRIMARY_SOURCE]'
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0022
+    - MET-VEC-0023
+    - MET-VEC-0025
+    - MET-VEC-0027
+    - MET-VEC-0030
+    - MET-VEC-0031
+    - MET-VEC-0067
+    - MET-VEC-0070
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8e862cc8126ddccd90c10afb32e89069b6edb69b8e8b28fec5293c0adbfa0f6e
+  - vector_id: MET-VEC-0025
+    vector_name: 1781-1782 Smallpox Epidemic Across the Plains and Fur-Trade Corridors
+    historical_date: 1781-1782
+    year_start: 1781
+    year_end: 1782
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Language, Cultural Assimilation & Road Allowance
+    description: A catastrophic smallpox epidemic transmitted along trade routes swept across Assiniboine, Cree, Blackfoot,
+      and mixed-ancestry communities around Cumberland House, York Factory, and the Saskatchewan basin, causing severe demographic
+      collapse and undermining Indigenous diplomatic bargaining capacity vis-a-vis expanding trade companies.
+    actors_implicated:
+    - Cree Nation
+    - Assiniboine Nation
+    - Blackfoot Confederacy
+    - Hudson's Bay Company
+    - North West Company
+    follow_the_money: Sharp contraction in fur supply temporarily depressed post returns while weakening Indigenous territorial
+      resistance.
+    motive_and_quid_pro_quo: Unintended biological consequence of globalized fur-trade mobility, unmitigated by colonial medical
+      infrastructure.
+    beneficiaries_and_dispossessed: Catastrophic Indigenous demographic loss; opened inland corridors to intensified HBC/NWC
+      post expansion.
+    primary_source: HBC Archives Cumberland House & York Factory Journals (1781-82)
+    corroborating_sources:
+    - Samuel Hearne & William Tomison reports
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: HBCA, B.49/a/11 Cumberland House Journal (1781-1782) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0022
+    - MET-VEC-0024
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: e38771804fb29a6a16c1ce634edae239175b802e521f3de7925869788cacba5c
+  - vector_id: MET-VEC-0026
+    vector_name: 1783 Treaty of Paris (US-UK) — International Border Bisecting Metis Homeland
+    historical_date: '1783-09-03'
+    year_start: 1783
+    year_end: 1783
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Royal Charters & Territorial Transfers
+    description: The Treaty of Paris recognizing United States independence drew an arbitrary Great Lakes–to–Mississippi boundary
+      later refined in 1818 (49th parallel), slicing traditional Great Lakes and Plains Metis kinship, trade, and bison-hunting
+      territories between British and American jurisdictions without Indigenous consent.
+    actors_implicated:
+    - Kingdom of Great Britain
+    - United States of America
+    - Great Lakes & Plains Metis Communities
+    follow_the_money: Re-routed fur-trade customs, tariffs, and licensing costs; fragmented cross-border commerce.
+    motive_and_quid_pro_quo: Anglo-American diplomatic settlement ignoring Indigenous territorial sovereignty.
+    beneficiaries_and_dispossessed: 'Winners: UK and US state treasuries. Losers: cross-border Metis families (Pembina, Turtle
+      Mountain, Red River, Sault Ste. Marie).'
+    primary_source: Treaty of Paris, Sept. 3, 1783, 8 Stat. 80
+    corroborating_sources:
+    - Convention of 1818 (49th Parallel)
+    source_families:
+    - international_law
+    - statutory_text
+    bluebook_mcgill_citation: Definitive Treaty of Peace, U.S.-Gr. Brit., Sept. 3, 1783, 8 Stat. 80 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0014
+    - MET-VEC-0035
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: e4bfa6f9a8374a91f8710f534d23011954a32f62d9639d99d4738cc296ceae87
+  - vector_id: MET-VEC-0027
+    vector_name: 1798-1804 XY Company Split & Intensified Alcohol/Debt Coercion
+    historical_date: 1798-1804
+    year_start: 1798
+    year_end: 1804
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Corporate, Banking & Railway Extraction
+    description: Dissident Montreal merchants (later joined by Alexander Mackenzie) broke from the NWC to form the XY Company
+      (1798-1804), triggering cutthroat competition across the Athabasca and Red River valleys characterized by liquor trading,
+      debt-peonage credit advances, and over-trapping of beaver populations before re-merging into NWC in 1804.
+    actors_implicated:
+    - Sir Alexander Mackenzie
+    - William McGillivray
+    - XY Company
+    - North West Company
+    - Hudson's Bay Company
+    - Cree/Dene/Metis Trappers
+    follow_the_money: Escalated competitive trade-goods and spirits advances depleted Indigenous ecological assets while eroding
+      fur returns.
+    motive_and_quid_pro_quo: Intra-elite Montreal capitalist competition over monopoly control of western fur exports.
+    beneficiaries_and_dispossessed: 'Winners: merged NWC bourgeois (post-1804). Losers: Indigenous/Metis trappers exposed
+      to resource depletion and social harm.'
+    primary_source: LAC NWC/XY Agreements; Alexander Henry Journals
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    source_families:
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: NWC–XY Coalition Agreement (Nov. 5, 1804) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0023
+    - MET-VEC-0024
+    - MET-VEC-0028
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 23568ba938138722f32d09b4de3c6918aa1e4f858cbe28cd8d0cff91fdf43d30
+  - vector_id: MET-VEC-0028
+    vector_name: 1803 Canada Jurisdiction Act (U.K., 43 Geo. 3, c. 138)
+    historical_date: '1803-08-11'
+    year_start: 1803
+    year_end: 1803
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Criminal Code, Limitations & Statutory Shields
+    description: The British Parliament enacted the Canada Jurisdiction Act, extending Upper and Lower Canadian criminal-court
+      jurisdiction over 'Indian Territories' outside Rupert's Land (without Indigenous consent) to prosecute NWC/HBC violence.
+      This extraterritorial extension of settler criminal law over unceded western lands established the jurisdictional template
+      later invoked against Metis leaders.
+    actors_implicated:
+    - British Parliament
+    - Lower Canada Courts
+    - North West Company
+    - Hudson's Bay Company
+    follow_the_money: Shifted enforcement costs onto colonial courts while leaving corporate trade profits untaxed locally.
+    motive_and_quid_pro_quo: Imperial response to fur-trade homicides and jurisdictional vacuum between competing British
+      subjects.
+    beneficiaries_and_dispossessed: 'Winners: imperial/Canadian judicial reach. Losers: Indigenous and Metis legal autonomy.'
+    primary_source: Canada Jurisdiction Act, 1803, 43 Geo. 3, c. 138 (U.K.)
+    corroborating_sources:
+    - 1821 Regulation of the Fur Trade Act (1 & 2 Geo. 4, c. 66)
+    source_families:
+    - statutory_text
+    - judicial_docket
+    bluebook_mcgill_citation: Canada Jurisdiction Act, 1803, 43 Geo. 3, c. 138 (U.K.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0027
+    - MET-VEC-0033
+    - MET-VEC-0034
+    source_artifact_id: MET-ALT-014
+    traceability_tier: 1
+    source_artifact_hash: bcef6bc2dfc3759f6c2cdfa2778c092c4914dc279d91df3d3389ff8027efb65e
+    source_artifact_file: MET-ALT-014_canada_jurisdiction_act_1803_43_geo_3_c_138.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ed38919690e6b678f679b8ca564eaa026c1f2f6c7e1a20ccd4e3aa4d864ec905
+  - vector_id: MET-VEC-0029
+    vector_name: 1806-1810 Early Red River Settlement Nuclei & Arrival of Lagimodiere-Gaboury
+    historical_date: 1806-1810
+    year_start: 1806
+    year_end: 1810
+    era: 'Era 3: Inland Expansion, NWC & Pemmican Economy (1738-1810)'
+    category: Metis Governance, Resistance & Treaties
+    description: Growing clusters of freemen (gens libres) and Metis families lived year-round along the Red and Assiniboine
+      rivers prior to Lord Selkirk's colony. In 1806-07 Marie-Anne Gaboury accompanied Jean-Baptiste Lagimodiere (maternal
+      grandparents of Louis Riel) to Red River, symbolizing the transition from mobile trading posts to permanent family-based
+      river-lot society.
+    actors_implicated:
+    - Jean-Baptiste Lagimodiere
+    - Marie-Anne Gaboury
+    - Freemen / Metis Families
+    - North West Company
+    follow_the_money: Subsistence agriculture, river-lot occupancy, and bison-hunt supply prior to European colonization grants.
+    motive_and_quid_pro_quo: Freemen retiring from voyageur contracts chose permanent settlement among Indigenous kin rather
+      than returning to Quebec.
+    beneficiaries_and_dispossessed: Demonstrates continuous Metis community occupancy BEFORE the 1811 Selkirk grant and long
+      before Canadian sovereignty (1870).
+    primary_source: St. Boniface Historical Society / Dictionary of Canadian Biography
+    corroborating_sources:
+    - Manitoba Historical Society
+    source_families:
+    - secondary_historiography
+    - metis_governance
+    bluebook_mcgill_citation: Dictionary of Canadian Biography, s.v. 'Lagimodiere, Jean-Baptiste' [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0020
+    - MET-VEC-0030
+    - MET-VEC-0050
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5236202891e8518a00851101e9cbf3fa7a64995fe82e661110f24f104b5d88d2
+  - vector_id: MET-VEC-0030
+    vector_name: 1811 Selkirk Grant — 116,000 Square Miles Conveyed by HBC Without Consent
+    historical_date: '1811-06-12'
+    year_start: 1811
+    year_end: 1811
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Royal Charters & Territorial Transfers
+    description: After buying a controlling block of depressed HBC stock, Thomas Douglas, 5th Earl of Selkirk, obtained from
+      HBC a purported fee-simple grant of approximately 116,000 square miles ('Assiniboia') spanning southern Manitoba, eastern
+      Saskatchewan, and parts of North Dakota/Minnesota — home to established Cree, Anishinaabe, and Metis communities — for
+      10 shillings and a pledge of agricultural colonization and retired-servant recruitment.
+    actors_implicated:
+    - Thomas Douglas, 5th Earl of Selkirk
+    - Hudson's Bay Company
+    - Andrew Wedderburn (Colvile)
+    - Cree/Anishinaabe/Metis Residents
+    follow_the_money: Nominal consideration of 10 shillings plus stock-control purchase (~£40,000 HBC equity context — verify
+      exact ledger figure; marked PENDING_PRIMARY_SOURCE).
+    motive_and_quid_pro_quo: Selkirk sought philanthropic/commercial settlement for displaced Highland Scots; HBC leveraged
+      agricultural colonization to cut food-import costs and choke NWC pemmican supply routes.
+    beneficiaries_and_dispossessed: 'Winners: HBC strategic block against NWC; Lord Selkirk''s estate. Dispossessed: resident
+      Metis and First Nations whose unceded territory was conveyed as private corporate real estate.'
+    primary_source: HBC–Selkirk Deed of Grant, June 12, 1811 (HBC Archives / Archives of Manitoba, MET-SRC-027)
+    corroborating_sources:
+    - Selkirk Papers, LAC MG 19 E1
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    - government_archive
+    bluebook_mcgill_citation: Deed of Grant, Hudson's Bay Co. to Earl of Selkirk (June 12, 1811) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0024
+    - MET-VEC-0029
+    - MET-VEC-0031
+    - MET-VEC-0032
+    - MET-VEC-0035
+    source_artifact_id: MET-TXT-012
+    traceability_tier: 1
+    source_artifact_hash: 02464421a0a1e6e7d4ab672f71f1ec44b24c6680aa5d45b828776ba2a58e0d5d
+    source_artifact_file: MET-TXT-012_lordselkirkswork00martrich_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    - MET-TXT-008
+    - MET-TXT-020
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+      MET-TXT-008: 1ebd746715bf214c8f4f5ad13fa6fe7eaba9863134f79f346150232a54ed5375
+      MET-TXT-020: 3c531ef149118afb08bb656c24bce28540d70a9b577fce7f612666d0d94c32c5
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c1d41dfb5bca00b35b3f0c3a97696f57563e2ce09a155fb52fa8b84bab051992
+  - vector_id: MET-VEC-0031
+    vector_name: 1814 Pemmican Proclamation — Colonial Export Ban Targeting Metis Livelihood
+    historical_date: '1814-01-08'
+    year_start: 1814
+    year_end: 1814
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Governor Miles Macdonell of Assiniboia issued the Pemmican Proclamation (Jan 8, 1814) prohibiting the export
+      of pemmican, dried meat, and provisions from Assiniboia for 12 months without a colony licence, and banning 'running
+      buffalo' near the settlement. The decree directly attacked Metis economic sovereignty and provoked confrontation between
+      the colony and NWC-aligned Metis brigades.
+    actors_implicated:
+    - Miles Macdonell
+    - Earl of Selkirk
+    - Hudson's Bay Company
+    - North West Company
+    - Metis Buffalo Hunters
+    - Cuthbert Grant
+    follow_the_money: Forced seizure of NWC/Metis pemmican stores (e.g., Fort La Souris) threatened commercial ruin of rival
+      supply lines.
+    motive_and_quid_pro_quo: Secure cheap provisions for starving Selkirk settlers while disrupting NWC's Athabasca brigade
+      logistics.
+    beneficiaries_and_dispossessed: 'Winners: Assiniboia Colony short-term supply. Losers: Metis hunters stripped of market
+      autonomy and NWC freight operations.'
+    primary_source: Pemmican Proclamation, Jan. 8, 1814 (Archives of Manitoba / LAC MG 19 E1)
+    corroborating_sources:
+    - NWC Memorials
+    source_families:
+    - provincial_archive
+    - statutory_text
+    - corporate_financial
+    bluebook_mcgill_citation: Proclamation of Miles Macdonell, Governor of Assiniboia, Jan. 8, 1814 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0024
+    - MET-VEC-0030
+    - MET-VEC-0032
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 51319a0006d998448b3843ad14b7576a9443cf9829bffa85cfaba1b87ecd9e8b
+  - vector_id: MET-VEC-0032
+    vector_name: 1816 Battle of Seven Oaks (La Grenouillere) & Assertion of 'New Nation'
+    historical_date: '1816-06-19'
+    year_start: 1816
+    year_end: 1816
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Metis Governance, Resistance & Treaties
+    description: On June 19, 1816, a confrontation near Frog Plain (Seven Oaks) between Governor Robert Semple's armed HBC/Selkirk
+      party (28 men) and Cuthbert Grant's Metis provisioning brigade resulted in the deaths of Semple, 20 HBC/settler personnel,
+      and one Metis man (Joseph Trottier / Francois-Firmin Boucher contexts — verify exact casualty roll from Coltman Report).
+      Celebrated in Pierre Falcon's ballad, Seven Oaks marks the watershed assertion of a distinct Metis 'New Nation' defending
+      territorial free passage.
+    actors_implicated:
+    - Cuthbert Grant
+    - Robert Semple
+    - Earl of Selkirk
+    - North West Company
+    - Hudson's Bay Company
+    - Pierre Falcon
+    follow_the_money: Catalyzed Selkirk's military occupation of Fort William and massive mutual litigation costs threatening
+      NWC solvency.
+    motive_and_quid_pro_quo: Metis resisted armed confiscation of pemmican and coercive enforcement of an illegitimate HBC/Selkirk
+      blockade; HBC sought to enforce Charter sovereignty.
+    beneficiaries_and_dispossessed: Catalyzed Metis political consciousness as an autonomous nation; also prompted heavy British
+      military/judicial intervention (Coltman Commission).
+    primary_source: Report of William Bacheler Coltman (1818), Commissioner of Special Inquiry
+    corroborating_sources:
+    - Archives of Manitoba
+    - Selkirk Trials Transcripts (1818)
+    source_families:
+    - government_archive
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: Coltman Report on Offences in the Indian Territories (1818) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0020
+    - MET-VEC-0030
+    - MET-VEC-0031
+    - MET-VEC-0033
+    - MET-VEC-0034
+    source_artifact_id: MET-TXT-004
+    traceability_tier: 1
+    source_artifact_hash: d8d68617002f4a3749200d6f1ffdf6ef050377f49f451413a74463b7f7424a76
+    source_artifact_file: MET-TXT-004_cihm_18595_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-012
+    supporting_artifact_hashes:
+      MET-TXT-012: 02464421a0a1e6e7d4ab672f71f1ec44b24c6680aa5d45b828776ba2a58e0d5d
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2d6a80e84aaecbdc26895a7a0d575c8cfee258a201223c9f04e2b3616c30194b
+  - vector_id: MET-VEC-0033
+    vector_name: 1817-1818 Selkirk-Peguis Treaty, Coltman Inquiry & Asymmetric Prosecutions
+    historical_date: 1817-1818
+    year_start: 1817
+    year_end: 1818
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Judicial Precedents & Treason Trials
+    description: Following Seven Oaks, Lord Selkirk employed disbanded Swiss/German de Meuron mercenaries to seize NWC's Fort
+      William, then concluded the 1817 Selkirk Treaty with Saulteaux/Cree chiefs (including Chief Peguis) granting limited
+      river-front corridors for annual tobacco. British Special Commissioner W.B. Coltman investigated both companies; subsequent
+      trials in York/Montreal acquitted Metis defendants (e.g., Paul Brown, Francois-Firmin Boucher) and fined Selkirk £2,000
+      for false arrest/seizure, highlighting dubious HBC authority.
+    actors_implicated:
+    - Earl of Selkirk
+    - Chief Peguis
+    - W.B. Coltman
+    - de Meuron Mercenaries
+    - Paul Brown
+    - Francois-Firmin Boucher
+    follow_the_money: 'Annual rent under Selkirk Treaty: 100 pounds of tobacco each for Cree and Saulteaux signatories; £2,000
+      damages against Selkirk.'
+    motive_and_quid_pro_quo: Selkirk attempted to legitimize HBC land title ex post facto; British Colonial Office sought
+      end to destabilizing fur-trade warfare.
+    beneficiaries_and_dispossessed: Showed judicial vulnerability of HBC's claimed territorial sovereignty — motivating the
+      1821 Crown-brokered merger.
+    primary_source: Selkirk Treaty (July 18, 1817); Report of the Proceedings Connected with the Disputes (1819)
+    corroborating_sources:
+    - Archives of Manitoba
+    - LAC MG 19
+    source_families:
+    - judicial_docket
+    - provincial_archive
+    - statutory_text
+    bluebook_mcgill_citation: Selkirk Treaty, July 18, 1817 (Man. Archives); Trials of Paul Brown & F.-F. Boucher (1818) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0028
+    - MET-VEC-0032
+    - MET-VEC-0034
+    source_artifact_id: MET-TXT-004
+    traceability_tier: 1
+    source_artifact_hash: d8d68617002f4a3749200d6f1ffdf6ef050377f49f451413a74463b7f7424a76
+    source_artifact_file: MET-TXT-004_cihm_18595_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-012
+    supporting_artifact_hashes:
+      MET-TXT-012: 02464421a0a1e6e7d4ab672f71f1ec44b24c6680aa5d45b828776ba2a58e0d5d
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d319a3720ea1f6360aee46d626ebddeaa8b0213886719ca00a2441c7a6be9c1f
+  - vector_id: MET-VEC-0034
+    vector_name: 1821 Forced HBC–NWC Merger & Imperial Fur-Trade Monopoly Act
+    historical_date: '1821-03-26'
+    year_start: 1821
+    year_end: 1821
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Corporate, Banking & Railway Extraction
+    description: Exhausted by litigation and warfare, the NWC and HBC merged on March 26, 1821 under the HBC name (Edward
+      'Bear' Ellice brokering), reinforced by the British Parliament's Regulation of the Fur Trade Act, 1821 (1 & 2 Geo. 4,
+      c. 66), granting a 21-year exclusive licence beyond Rupert's Land (renewed 1838). Hundreds of redundant voyageurs and
+      Metis families were discharged, concentrating population at Red River under tight HBC monopsony.
+    actors_implicated:
+    - Edward Ellice
+    - Hudson's Bay Company
+    - North West Company
+    - George Simpson
+    - British Parliament
+    follow_the_money: 'Consolidated HBC-NWC shares into single London dividend monopoly (100-share deed poll structure: 60%
+      London proprietors / 40% wintering officers — verify exact split).'
+    motive_and_quid_pro_quo: Eliminate competitive pricing paid to Indigenous trappers and Metis voyageurs; restore high London
+      shareholder dividends.
+    beneficiaries_and_dispossessed: 'Winners: HBC shareholders and senior officers (e.g., Governor George Simpson). Losers:
+      discharged Metis voyageurs, trappers facing single-buyer prices, and Indigenous autonomy.'
+    primary_source: Deed Poll of 1821; Regulation of the Fur Trade Act, 1821, 1 & 2 Geo. 4, c. 66 (U.K.)
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    source_families:
+    - corporate_financial
+    - statutory_text
+    - provincial_archive
+    bluebook_mcgill_citation: An Act for Regulating the Fur Trade, 1821, 1 & 2 Geo. 4, c. 66 (U.K.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0028
+    - MET-VEC-0032
+    - MET-VEC-0033
+    - MET-VEC-0035
+    - MET-VEC-0036
+    - MET-VEC-0037
+    source_artifact_id: MET-ALT-015
+    traceability_tier: 1
+    source_artifact_hash: 63030de99883500d10e9b1fc6a03c94d9cabd98e25c9bf7b83088e50d6dd9d04
+    source_artifact_file: MET-ALT-015_regulation_of_the_fur_trade_act_1821_1_2_geo.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    - MET-TXT-009
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+      MET-TXT-009: 054d2b950f6ef289909bbefccc84fb990cc8706b84ccff5d045b15421212eedc
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 6aa31a9563a17b3d64b06955b3d8c041bfa354b1b32be38ebcd80aa10c23d824
+  - vector_id: MET-VEC-0035
+    vector_name: 1818 Roman Catholic Mission at St. Boniface & Church Expansion into Red River
+    historical_date: '1818'
+    year_start: 1818
+    year_end: 1844
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Church & Missionary Institutions
+    description: Frs. Joseph-Norbert Provencher and Severe Dumoulin arrived at Red River in 1818 at Selkirk/HBC request, establishing
+      St. Boniface mission and parish registers. Early clergy provided education and diplomatic mediation while aligning with
+      sedentary agrarian policy designed to curtail mobile Metis bison-hunt independence; arrival of Grey Nuns (1844) and
+      Oblates (1845) expanded church institutional reach.
+    actors_implicated:
+    - Bishop Joseph-Norbert Provencher
+    - Fr. Severe Dumoulin
+    - Grey Nuns (Sisters of Charity)
+    - Oblates of Mary Immaculate
+    - Lord Selkirk
+    - Hudson's Bay Company
+    follow_the_money: Funded by Quebec diocesan grants, European missionary societies (Propagation of the Faith), and HBC
+      land/logistics support; figures UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: HBC/Selkirk sought social order and moral restraint among voyageurs and Metis; Church sought
+      Catholic conversion and institutional permanence in the North-West.
+    beneficiaries_and_dispossessed: 'Dual-edged role: preserved French/Metis parish records and early schooling while laying
+      the institutional network later operating state-funded boarding/residential schools (e.g., Ile-a-la-Crosse 1860).'
+    primary_source: Archdiocese of St. Boniface Archives; Provencher Correspondence
+    corroborating_sources:
+    - Societe historique de Saint-Boniface
+    source_families:
+    - church_institutional
+    - provincial_archive
+    bluebook_mcgill_citation: Correspondence of Bishop Joseph-Norbert Provencher (1818-1853) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0026
+    - MET-VEC-0030
+    - MET-VEC-0034
+    - MET-VEC-0041
+    - MET-VEC-0155
+    source_artifact_id: MET-TXT-023
+    traceability_tier: 1
+    source_artifact_hash: 32a6dadbd034c535efc9d44c61c9be5aa0283724d3bfe5286ab1b68ed30f25a0
+    source_artifact_file: MET-TXT-023_P007756_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-022
+    supporting_artifact_hashes:
+      MET-TXT-022: 109279570772d50e0a6674ec47330a59f76be72aab7adacd14f71614622d13d1
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 01328502a057da6b390c74f920a5b6070798fe7edacefe7d65a8549de7bed59e
+  - vector_id: MET-VEC-0036
+    vector_name: 1826 Red River Flood, Settlement Retrenchment & River-Lot Tenure Codification
+    historical_date: '1826'
+    year_start: 1826
+    year_end: 1835
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: After the severe 1826 Red River flood displaced settlers (including many Swiss/de Meuron migrants south to
+      the US), Metis families consolidated long narrow river-lot farms (typically 2 miles deep from river frontage with adjacent
+      hay-privilege strips). When HBC repurchased Assiniboia from Selkirk's heirs (1835-36), it formally acknowledged river-lot
+      surveys — later erased by Canada's square township survey.
+    actors_implicated:
+    - Hudson's Bay Company
+    - Selkirk Estate
+    - Red River Metis River-Lot Holders
+    - Council of Assiniboia
+    follow_the_money: HBC repurchased Assiniboia rights from Selkirk heirs for £84,111 (historical standard figure — verify
+      primary deed; marked PENDING_PRIMARY_SOURCE).
+    motive_and_quid_pro_quo: HBC sought full administrative centralization to enforce its fur monopoly and court system.
+    beneficiaries_and_dispossessed: 'Winners: HBC consolidated governance; Metis river-lot system entrenched customary tenure
+      later infringed by Canada''s 1869 survey parties.'
+    primary_source: HBC-Selkirk Reconveyance (1835-36); Council of Assiniboia Land Registers
+    corroborating_sources:
+    - Archives of Manitoba (MET-SRC-027)
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: HBCA, E.16 Council of Assiniboia Land Register [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0034
+    - MET-VEC-0037
+    - MET-VEC-0048
+    source_artifact_id: MET-TXT-006
+    traceability_tier: 1
+    source_artifact_hash: b911fdb4aeebb0d7e87e175ce1b82dc25956ec8dcac02ba3351149b39807c383
+    source_artifact_file: MET-TXT-006_hudsonsbaycompan00mart_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1fe4b188678ec1a29b9fc0df37eea6d04fcd082c9beff48ac4a6214d56f1815f
+  - vector_id: MET-VEC-0037
+    vector_name: 1835-1848 Council of Assiniboia Monopoly Enforcement & Mail/Trade Censorship
+    historical_date: 1835-1848
+    year_start: 1835
+    year_end: 1848
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Criminal Code, Limitations & Statutory Shields
+    description: Reconstituted under HBC control in 1835, the unelected Council of Assiniboia enacted customs tariffs, licensing
+      rules, private-letter inspection orders, and anti-smuggling penalties aimed at stopping Metis independent fur traders
+      from trading with Norman Kittson's American post at Pembina (est. 1843). HBC appointed Cuthbert Grant as 'Warden of
+      the Plains' in a co-optation strategy.
+    actors_implicated:
+    - Sir George Simpson
+    - Council of Assiniboia
+    - Cuthbert Grant
+    - Norman Kittson
+    - Red River Metis Free Traders
+    follow_the_money: 4%–7.5% customs duties and seizure of private furs diverted profit margins toward HBC London accounts;
+      verify exact tariff orders PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Preserve HBC's monopsony pricing over prairie furs against cheaper U.S. markets along the Red
+      River cart trail to St. Paul, Minnesota.
+    beneficiaries_and_dispossessed: 'Winners: HBC shareholders. Losers: Metis traders criminalized for selling furs in open
+      regional markets — sparking the 1849 Sayer Trial.'
+    primary_source: Minutes of the Council of Assiniboia (1835-1849), Archives of Manitoba
+    corroborating_sources:
+    - LAC Oliver Canadian North-West collection
+    source_families:
+    - provincial_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Minutes of the Council of Assiniboia (E.16, Archives of Manitoba) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0008
+    - MET-VEC-0034
+    - MET-VEC-0036
+    - MET-VEC-0038
+    source_artifact_id: MET-TXT-007
+    traceability_tier: 1
+    source_artifact_hash: cbae62cf00dfbac6c5b1347161c6b32b7c18ed9766aa4171ea76857f6087b8a6
+    source_artifact_file: MET-TXT-007_canadiannorthwes01olivuoft_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: d41cc51a4ba8f6835f28a2b002b135c4b91648991e9cd3a3da6578b88a1098d1
+  - vector_id: MET-VEC-0038
+    vector_name: 1849 Guillaume Sayer Trial — 'La Commerce est Libre!' & End of HBC Monopoly
+    historical_date: '1849-05-17'
+    year_start: 1849
+    year_end: 1849
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Judicial Precedents & Treason Trials
+    description: On May 17, 1849, HBC prosecuted Metis trader Guillaume Sayer and three associates before the General Quarterly
+      Court of Assiniboia (Recorder Adam Thom) for illicit fur trading. Hundreds of armed Metis assembled outside under Louis
+      Riel Sr. While the jury technically found Sayer guilty of trading, it recommended mercy due to his belief in free trade;
+      HBC dropped charges and forfeited no goods. Outside, Riel Sr. proclaimed 'Le commerce est libre!' — breaking HBC's de
+      facto commercial monopoly 20 years before Confederation.
+    actors_implicated:
+    - Guillaume Sayer
+    - Louis Riel Sr.
+    - Recorder Adam Thom
+    - Hudson's Bay Company
+    - General Quarterly Court of Assiniboia
+    - Jean-Louis Riel / Armed Metis Contingent
+    follow_the_money: Ended HBC's enforceable monopsony pricing in Assiniboia; opened rapid expansion of independent Metis
+      Red River cart commerce to St. Paul, MN.
+    motive_and_quid_pro_quo: HBC sought a deterrent conviction affirming its 1670 Charter monopoly; Metis mobilized collectively
+      to assert inherent commercial liberty.
+    beneficiaries_and_dispossessed: 'Winners: Red River Metis traders and regional plains economy. Losers: HBC London fur-monopoly
+      enforcement (hastening its pivot to land-sale exit strategies).'
+    primary_source: General Quarterly Court of Assiniboia Records (May 1849); Archives of Manitoba
+    corroborating_sources:
+    - Alexander Ross, Red River Settlement (1856)
+    source_families:
+    - judicial_docket
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: HBC v. Sayer, General Quarterly Court of Assiniboia (May 17, 1849) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0037
+    - MET-VEC-0039
+    - MET-VEC-0040
+    source_artifact_id: MET-TXT-005
+    traceability_tier: 1
+    source_artifact_hash: 3d175d6c0d969405ed925ef49755705abcf3940e105b2c7f58f0b3e8bd1856e6
+    source_artifact_file: MET-TXT-005_redriversettlem00rossgoog_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-006
+    supporting_artifact_hashes:
+      MET-TXT-006: b911fdb4aeebb0d7e87e175ce1b82dc25956ec8dcac02ba3351149b39807c383
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: baedab1bfbc340692c31a688632af10072ab75281d3ae1f91364847ead446828
+  - vector_id: MET-VEC-0039
+    vector_name: 1857 British House of Commons Select Committee on the Hudson's Bay Company
+    historical_date: '1857'
+    year_start: 1857
+    year_end: 1857
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Legislation & Omnibus Statutes
+    description: Responding to Canadian expansionist lobbying (George Brown, Globe newspaper) and Red River petitions (Alexander
+      Isbister, Metis delegates), Britain convened the 1857 Select Committee to examine renewing HBC's 1838 licence. The Committee
+      heard conflicting testimony (including Simpson, Isbister, and Canadian emissaries) and signalled that agricultural districts
+      like Red River should eventually transfer to Canada — laying the diplomatic foundation for the 1868-70 transfer without
+      Metis consent.
+    actors_implicated:
+    - British House of Commons Select Committee
+    - Sir George Simpson
+    - Alexander Kennedy Isbister
+    - George Brown
+    - Province of Canada
+    follow_the_money: Framed future valuation debates leading to the £300,000 HBC payout in 1869-70.
+    motive_and_quid_pro_quo: Canada sought western hinterland for tariff markets and railways; Britain sought orderly imperial
+      transition while protecting HBC shareholder compensation.
+    beneficiaries_and_dispossessed: 'Winners: Canadian expansionists and HBC exiting shareholders. Ignored: Indigenous/Metis
+      consent to sovereignty transfer.'
+    primary_source: Report from the Select Committee on the Hudson's Bay Company (U.K., 1857)
+    corroborating_sources:
+    - Isbister Petition (1847)
+    source_families:
+    - parliamentary_legislation
+    - corporate_financial
+    - metis_governance
+    bluebook_mcgill_citation: U.K. Parliament, Report from the Select Committee on the Hudson's Bay Company (1857) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0038
+    - MET-VEC-0040
+    - MET-VEC-0043
+    - MET-VEC-0044
+    source_artifact_id: MET-TXT-020
+    traceability_tier: 1
+    source_artifact_hash: 3c531ef149118afb08bb656c24bce28540d70a9b577fce7f612666d0d94c32c5
+    source_artifact_file: MET-TXT-020_cihm_48795_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-021
+    supporting_artifact_hashes:
+      MET-TXT-021: 1e2f67dbc60dc803a8d0df93395377092ee97c758a7de8068939ce1040bf9b44
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 9e8855ba73cc3720dcefe56f027556e2c133d79af98cd4967db38434a8f276ee
+  - vector_id: MET-VEC-0040
+    vector_name: 1857-1860 Palliser & Hind Expeditions — Framing the 'Fertile Belt' for Colonization
+    historical_date: 1857-1860
+    year_start: 1857
+    year_end: 1860
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: The British Palliser Expedition (1857-60) and Canadian Hind/Dawson Expedition (1857-58) mapped the Prairie
+      'Fertile Belt' (Saskatchewan River to Red River) as prime agricultural and transcontinental rail land, while portraying
+      existing Indigenous and Metis presence as transitional rather than sovereign.
+    actors_implicated:
+    - Capt. John Palliser
+    - Henry Youle Hind
+    - Simon J. Dawson
+    - British Colonial Office
+    - Province of Canada
+    follow_the_money: State-funded scientific reconnaissance that directly inflated prospective real-estate valuations for
+      HBC and eastern rail promoters.
+    motive_and_quid_pro_quo: Assess agricultural capacity and rail routes to justify annexing Rupert's Land and competing
+      with U.S. northern railroads.
+    beneficiaries_and_dispossessed: Created the cartographic blueprint for the 'Fertile Belt' 1/20th HBC retention formula
+      in the 1869 Deed of Surrender.
+    primary_source: Palliser Expedition Reports (1859-1863); Hind Narrative (1860)
+    corroborating_sources:
+    - LAC RG 15 Maps
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: Papers Relative to the Exploration by Captain Palliser (U.K., 1859-1863) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0038
+    - MET-VEC-0039
+    - MET-VEC-0042
+    - MET-VEC-0045
+    - MET-VEC-0047
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 85ae49baed5c452e78438b32b32a34a69eca4f460c4591dc5a5cf2b67fc85e2b
+  - vector_id: MET-VEC-0041
+    vector_name: 1860 Founding of Ile-a-la-Crosse Boarding School (Sainte-Famille Mission)
+    historical_date: '1860'
+    year_start: 1860
+    year_end: 1976
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Residential, Boarding, Day Schools & Child Welfare
+    description: Oblates of Mary Immaculate and Grey Nuns established the Sainte-Famille Mission boarding school at Ile-a-la-Crosse
+      (northern Saskatchewan) around 1860, operating until 1975-76 and predominantly housing Metis and First Nations children.
+      Because it predated the federal Indian Residential Schools framework, Canada excluded it from the 2006 Indian Residential
+      Schools Settlement Agreement — forcing survivors to litigate until the April 29, 2026 court-approved $92.14M settlement.
+    actors_implicated:
+    - Oblates of Mary Immaculate
+    - Grey Nuns
+    - Roman Catholic Diocese
+    - Government of Canada
+    - Government of Saskatchewan
+    - Metis & First Nations Survivors
+    follow_the_money: Operated with provincial/federal church-school funding for over a century; culminated in 2026 $92.14M
+      court-approved class settlement (SK $40.2M AIP + Canada Jan 2026 agreement) — see MET-SRC-034 & MET-VEC-0225.
+    motive_and_quid_pro_quo: Religious assimilation and state-backed schooling in remote northern resource districts; later
+      exclusion saved Ottawa settlement funds for 20 years.
+    beneficiaries_and_dispossessed: 'Winners (historic deferral): federal/provincial treasuries avoiding liability from 2006-2025.
+      Harmed: generations of Metis and First Nations children experiencing abuse and language/culture loss.'
+    primary_source: Official Ile-a-la-Crosse School Settlement Portal (MET-SRC-034)
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    - Saskatchewan Court of King's Bench approval Apr 29, 2026
+    source_families:
+    - church_institutional
+    - litigation_settlement
+    - provincial_archive
+    bluebook_mcgill_citation: Ile-a-la-Crosse Boarding School Class Action Settlement (SKQB, Apr. 29, 2026) [PUBLIC_CAPTURE_UNAUTHENTICATED
+      portal]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0035
+    - MET-VEC-0118
+    - MET-VEC-0155
+    - MET-VEC-0203
+    - MET-VEC-0223
+    - MET-VEC-0225
+    - MET-VEC-0226
+    source_artifact_id: MET-GAP-041
+    traceability_tier: 1
+    source_artifact_hash: 8b882dac38e34fb07adfab7affc2addc2c903fddd06ac219a37e491f8215bd45
+    source_artifact_file: MET-GAP-041_ILEX_Expert_Report_School_History.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-068
+    - MET-SRC-034
+    supporting_artifact_hashes:
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+      MET-SRC-034: 780f836827ebd6c766cbbb241c2160b2e0a120dabc90e04d4753689a5880b1a0
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 75ebff6998e9a4cfe68d5f2e17bda8d67ece2fd6736a2e14301784233406da12
+  - vector_id: MET-VEC-0042
+    vector_name: 1863 International Financial Society Buyout of HBC — Capitalization Pivot
+    historical_date: '1863'
+    year_start: 1863
+    year_end: 1863
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: In 1863 the London-based International Financial Society (backed by European banking interests including
+      Barings/Credit Mobilier circles) acquired control of the Hudson's Bay Company for £1,500,000, recapitalizing it specifically
+      to monetize land sales, telegraphs, and a negotiated sovereignty sale to Canada/Britain rather than mere fur trading.
+      This financial takeover directly drove the hard-bargain 1869 Deed of Surrender.
+    actors_implicated:
+    - International Financial Society
+    - Hudson's Bay Company
+    - Sir Edmund Head
+    - London Merchant Bankers
+    follow_the_money: Acquisition price £1,500,000 (widely documented historical figure; verify primary prospectus PDF — PENDING_PRIMARY_SOURCE);
+      restructured HBC into land-realization vehicle.
+    motive_and_quid_pro_quo: Investors purchased undervalued Rupert's Land proprietary claim intending to flip territory to
+      the British/Canadian state while retaining prime agricultural land.
+    beneficiaries_and_dispossessed: 'Winners: IFS/new HBC shareholders who extracted £300,000 cash + 1/20th of the Fertile
+      Belt (~7M acres over time). Excluded: Metis and First Nations residents whose lands were securitized.'
+    primary_source: HBC Reorganization Prospectus (1863); HBC Archives (MET-SRC-027)
+    corroborating_sources:
+    - E.E. Rich, History of the HBC (secondary historiography)
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: HBC Reorganization Records (1863), HBCA [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0040
+    - MET-VEC-0043
+    - MET-VEC-0044
+    - MET-VEC-0045
+    source_artifact_id: MET-TXT-019
+    traceability_tier: 1
+    source_artifact_hash: aa32985c20badc519de2ccc56e1f113df9ca398e4f43f802cc78bc9c1dd41a0a
+    source_artifact_file: MET-TXT-019_cihm_23097_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 46102af09187ec93b10227bd9982a2ed14b10638d87b8ff4df8c4ffb4be968a9
+  - vector_id: MET-VEC-0043
+    vector_name: 1867 British North America Act (Constitution Act, 1867) ss. 91(24) & 146
+    historical_date: '1867-03-29'
+    year_start: 1867
+    year_end: 1867
+    era: 'Era 4: Selkirk Grant, Monopoly Conflict & Sayer Trial (1811-1867)'
+    category: Legislation & Omnibus Statutes
+    description: Confederation enacted s. 91(24) (federal jurisdiction over 'Indians, and Lands reserved for the Indians')
+      and s. 146 (mechanism to admit Rupert's Land and the North-Western Territory by Imperial Order-in-Council on address
+      of Canadian Parliament) — without Metis or First Nations representation. It took 149 years until Daniels v. Canada,
+      2016 SCC 12 for the SCC to confirm Metis fall within s. 91(24).
+    actors_implicated:
+    - British Parliament
+    - Sir John A. Macdonald
+    - Sir George-Etienne Cartier
+    - Fathers of Confederation
+    - Metis & First Nations Peoples
+    follow_the_money: Enabled sovereign debt financing backed by future western land revenues and transcontinental railway
+      guarantees.
+    motive_and_quid_pro_quo: Unify British North American colonies and pre-empt U.S. annexation of the Prairies after the
+      U.S. Civil War and 1867 Alaska Purchase.
+    beneficiaries_and_dispossessed: 'Winners: Dominion central government and Montreal/Toronto financial elites. Losers: excluded
+      Indigenous polities subjected to century-long federal-provincial jurisdictional buck-passing.'
+    primary_source: Constitution Act, 1867 (U.K.), 30 & 31 Vict., c. 3, ss. 91(24), 146
+    corroborating_sources:
+    - Daniels v. Canada, 2016 SCC 12
+    source_families:
+    - statutory_text
+    - judicial_docket
+    bluebook_mcgill_citation: Constitution Act, 1867, 30 & 31 Vict., c. 3, ss. 91(24), 146 (U.K.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0039
+    - MET-VEC-0042
+    - MET-VEC-0044
+    - MET-VEC-0167
+    - MET-VEC-0187
+    source_artifact_id: MET-ALT-009
+    traceability_tier: 1
+    source_artifact_hash: 8f3ae0bcfab8725f050952b8b559bf37840ffe8b1b26bc1f3ac77c100a60a411
+    source_artifact_file: MET-ALT-009_british_north_america_act_1867_constitution.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 46506739ae27716fff09584e41dccd420414f3616b6381470d9eb3d402b4d454
+  - vector_id: MET-VEC-0044
+    vector_name: 1868 Rupert's Land Act (U.K., 31 & 32 Vict., c. 105)
+    historical_date: '1868-07-31'
+    year_start: 1868
+    year_end: 1868
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Royal Charters & Territorial Transfers
+    description: Parliament at Westminster enacted the Rupert's Land Act, 1868 authorizing the Crown to accept HBC's surrender
+      of its purported charter rights and transfer Rupert's Land to the Dominion of Canada — containing zero consultation
+      requirement with the ~12,000 residents of Red River or First Nations across the watershed.
+    actors_implicated:
+    - British Parliament
+    - Dominion of Canada
+    - Hudson's Bay Company
+    - Colonial Office (Earl Granville)
+    follow_the_money: Statutory enabling framework for Canada's £300,000 buyout financed by British-guaranteed loan.
+    motive_and_quid_pro_quo: Execute peaceful continental annexation while insulating HBC shareholder property interests.
+    beneficiaries_and_dispossessed: 'Winners: HBC investors and Dominion expansionists. Dispossessed: sovereign Indigenous
+      and Metis inhabitants treated as non-parties.'
+    primary_source: Rupert's Land Act, 1868, 31 & 32 Vict., c. 105 (U.K.)
+    corroborating_sources:
+    - Manitoba Museum / MHS archive context
+    source_families:
+    - statutory_text
+    - international_law
+    bluebook_mcgill_citation: Rupert's Land Act, 1868, 31 & 32 Vict., c. 105 (U.K.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0010
+    - MET-VEC-0021
+    - MET-VEC-0039
+    - MET-VEC-0042
+    - MET-VEC-0043
+    - MET-VEC-0045
+    source_artifact_id: MET-ALT-010
+    traceability_tier: 1
+    source_artifact_hash: 4e372d5458c3723adb302b2b1135fcd04f8755c154e4e4bdc47f56b06f1e9337
+    source_artifact_file: MET-ALT-010_rupert_s_land_act_1868_31_32_vict_c_105_offi.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-006
+    supporting_artifact_hashes:
+      MET-GAP-006: 0d851e62d505b884198ae50344c33740e248e3924f1cb5e62701a6f3ceebe87f
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2ca59313603278e62016f01905c3ffed748c85a2c62152dd278f88750fcfe462
+  - vector_id: MET-VEC-0045
+    vector_name: 1869 HBC Deed of Surrender — £300,000, 1/20th Fertile Belt & Post Reserves
+    historical_date: '1869-11-19'
+    year_start: 1869
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: 'Executed November 19, 1869 (operative July 15, 1870 via Imperial Order-in-Council), the Deed of Surrender
+      transferred Rupert''s Land from HBC to the Crown/Canada in return for: (1) £300,000 sterling cash paid by Canada; (2)
+      retention of 1/20th of all surveyed land in the ''Fertile Belt'' (~7 million acres over subsequent decades — verify
+      exact patent total); and (3) approximately 45,000-50,000 acres reserved around HBC trading posts (verify schedule).
+      Term 14 pledged Canada to settle ''claims of Indians to compensation'' — omitting Metis explicitly.'
+    actors_implicated:
+    - Hudson's Bay Company
+    - Dominion of Canada
+    - British Crown
+    - Sir George-Etienne Cartier
+    - William McDougall
+    - Donald A. Smith (HBC Insider)
+    follow_the_money: '£300,000 cash + 1/20th of Fertile Belt surveyed townships (Secs. 8 and 26 in most townships) + post
+      reserves. Aggregate post-1870 HBC land-sale revenue: UNQUANTIFIED — PENDING_PRIMARY_SOURCE.'
+    motive_and_quid_pro_quo: HBC monetized questionable 1670 charter rights into prime real-estate equity appreciating with
+      Canadian taxpayer-funded immigration and railways; Canada secured territory at bargain cost.
+    beneficiaries_and_dispossessed: 'Winners: HBC shareholders (massive multi-decade real-estate windfall), Canadian financial
+      syndicate. Dispossessed: Metis and First Nations omitted from negotiation.'
+    primary_source: Deed of Surrender, Nov. 19, 1869; Rupert's Land and North-Western Territory Order, June 23, 1870
+    corroborating_sources:
+    - HBC Archives (MET-SRC-027)
+    - Library and Archives Canada
+    source_families:
+    - statutory_text
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: Rupert's Land and North-Western Territory Order, June 23, 1870 (U.K.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0040
+    - MET-VEC-0042
+    - MET-VEC-0044
+    - MET-VEC-0046
+    - MET-VEC-0051
+    - MET-VEC-0061
+    - MET-VEC-0062
+    - MET-VEC-0083
+    source_artifact_id: MET-GAP-057
+    traceability_tier: 1
+    source_artifact_hash: e1e0c94db995fe635298004276822b72bbacf686d2e06380c264c161509d0502
+    source_artifact_file: MET-GAP-057_Deed_of_Surrender_1869_ScheduleC_Justice.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-010
+    - MET-GAP-006
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-ALT-010: 4e372d5458c3723adb302b2b1135fcd04f8755c154e4e4bdc47f56b06f1e9337
+      MET-GAP-006: 0d851e62d505b884198ae50344c33740e248e3924f1cb5e62701a6f3ceebe87f
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b076e3da1a8c4d009159f0a8dbae768c5cc297db691fc169b4ff01a048f56ddf
+  - vector_id: MET-VEC-0046
+    vector_name: 1869 Appointment of William McDougall & Canadian Party Agitation
+    historical_date: 1869-09 to 1869-11
+    year_start: 1869
+    year_end: 1869
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Ottawa unilaterally appointed Ontario expansionist William McDougall as Lieutenant-Governor of the North-West
+      Territories before the transfer took effect. Allied with John Christian Schultz and the 'Canadian Party' (linked to
+      Ontario's Canada First movement and Orange Order), settlers began staking speculative land claims inside existing Metis
+      river-lot parishes.
+    actors_implicated:
+    - William McDougall
+    - John Christian Schultz
+    - Charles Mair
+    - Canada First Movement
+    - Orange Order
+    - Sir John A. Macdonald
+    follow_the_money: Pre-transfer land speculation targeting prime Red River frontage ahead of Dominion survey.
+    motive_and_quid_pro_quo: Impose rapid Ontario-Protestant political and real-estate dominance over French-Catholic and
+      Indigenous Red River majority.
+    beneficiaries_and_dispossessed: Catalyzed unified Red River Metis resistance under Louis Riel (blocking McDougall at Pembina
+      on Nov 2, 1869).
+    primary_source: LAC MG 26 A (Macdonald Papers); Canadian Party Correspondence
+    corroborating_sources:
+    - Archives of Manitoba
+    source_families:
+    - government_archive
+    - provincial_archive
+    bluebook_mcgill_citation: LAC, Sir John A. Macdonald Fonds, MG 26 A (Red River Files 1869) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0045
+    - MET-VEC-0047
+    - MET-VEC-0048
+    - MET-VEC-0052
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: dd9177e44ed1c8a719e12fc87df170a1b312d3a57118fdff59d841dce802f882
+  - vector_id: MET-VEC-0047
+    vector_name: 1868-1869 Dawson Road Construction & Patronage Land-Grab Prelude
+    historical_date: 1868-1869
+    year_start: 1868
+    year_end: 1869
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Railways, CPR/CN & Corridor Dispossession
+    description: Even before acquiring Rupert's Land, Ottawa financed the Dawson Road (Thunder Bay to Red River) under Simon
+      J. Dawson and John A. Snow, employing Ontario labourers who staked claims around Pointe-du-Chene (Ste. Anne) while bypassing
+      local Metis hiring and ignoring river-lot boundaries.
+    actors_implicated:
+    - Simon J. Dawson
+    - John A. Snow
+    - Department of Public Works
+    - Ontario Labourers
+    - Ste. Anne Metis
+    follow_the_money: Early federal infrastructure spending deployed to speed annexation; exact contract cost UNQUANTIFIED
+      — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Create an all-Canadian military and immigration corridor independent of U.S. routes through Minnesota.
+    beneficiaries_and_dispossessed: Prefigured the 1870 Wolseley Expedition route and subsequent corridor-driven dispossession.
+    primary_source: Department of Public Works Annual Reports (1869-1870); Sessional Papers
+    corroborating_sources:
+    - Societe historique de Saint-Boniface
+    source_families:
+    - government_archive
+    - provincial_archive
+    bluebook_mcgill_citation: Canada, Dept. of Public Works, Annual Report 1869-1870 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0040
+    - MET-VEC-0046
+    - MET-VEC-0054
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5c6307b4f4f9e7356f323304b2ee6d48a502a3d7160fa7ecee830305950a590a
+  - vector_id: MET-VEC-0048
+    vector_name: 1869-10-11 Stopping of Col. John Stoughton Dennis Survey Party (Nolin Lot)
+    historical_date: '1869-10-11'
+    year_start: 1869
+    year_end: 1869
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: Canadian surveyors led by Col. John Stoughton Dennis entered Red River without permission and began imposing
+      American-style square township chains directly across Andre Nolin's hay lot in St. Vital. Louis Riel and 17 unarmed
+      Metis stepped on the surveyor's chain and ordered a halt ('You go no farther'), defending existing river-lot tenure.
+    actors_implicated:
+    - Col. John Stoughton Dennis
+    - Andre Nolin
+    - Louis Riel
+    - St. Vital Metis
+    - Department of Public Works
+    follow_the_money: Survey threatened immediate invalidation of Metis customary river-lot deeds and hay-privilege parcels.
+    motive_and_quid_pro_quo: Ottawa sought pre-transfer survey certainty for incoming homestead speculators; Metis defended
+      existing lawful occupancy.
+    beneficiaries_and_dispossessed: Direct spark of the 1869-70 Red River Resistance.
+    primary_source: Begg, Creation of Manitoba (1871); LAC Dennis Survey Field Notes
+    corroborating_sources:
+    - Archives of Manitoba
+    source_families:
+    - government_archive
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Surveyor J.S. Dennis Reports to Minister McDougall (Oct. 1869) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0036
+    - MET-VEC-0046
+    - MET-VEC-0049
+    - MET-VEC-0063
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ea15f1c032831b0f0f333dbde4fcee014fa3ce7359ec9a78127eb0d74c8e3abc
+  - vector_id: MET-VEC-0049
+    vector_name: 1869-11-02 Seizure of Upper Fort Garry & Formation of National Committee
+    historical_date: '1869-11-02'
+    year_start: 1869
+    year_end: 1869
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Metis Governance, Resistance & Treaties
+    description: With HBC's authority evaporating and McDougall attempting to proclaim transfer prematurely, the Comite National
+      des Metis (John Bruce president, Louis Riel secretary) peacefully occupied Upper Fort Garry on November 2, 1869 to safeguard
+      local governance and compel treaty-like negotiations with Canada.
+    actors_implicated:
+    - Louis Riel
+    - John Bruce
+    - Ambroise-Didyme Lepine
+    - Comite National des Metis
+    - William Mactavish (HBC)
+    follow_the_money: HBC fort inventories and stores later accounted for in Provisional Government governance claims.
+    motive_and_quid_pro_quo: Prevent unilateral Canadian takeover without constitutional rights guarantees.
+    beneficiaries_and_dispossessed: Forced Ottawa to delay the Dec 1, 1869 transfer date and dispatch special commissioners
+      (Donald A. Smith, Thibault, de Salaberry).
+    primary_source: Upper Fort Garry Provisional Records; Archives of Manitoba
+    corroborating_sources:
+    - LAC MG 26 A
+    source_families:
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Declaration of the People of Rupert's Land and the North-West (Dec. 8, 1869) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0048
+    - MET-VEC-0050
+    - MET-VEC-0051
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: f452e58cfa85dfc5467bf55dc34fe40c156d73c4dce730b8b54e0d31225c1b7a
+  - vector_id: MET-VEC-0050
+    vector_name: 1869-12 to 1870-03 Provisional Government of Assiniboia & List of Rights
+    historical_date: 1869-12 to 1870-03
+    year_start: 1869
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Metis Governance, Resistance & Treaties
+    description: Following the Convention of Forty (equal French and English parish representation, Jan-Feb 1870), the Provisional
+      Government of Assiniboia adopted Bills/Lists of Rights demanding provincial status, responsible government, bilingual
+      legislature/courts, denominational schools, control of public lands, amnesty, and recognition of existing land/treaty
+      rights — dispatching delegates Rev. Noel-Joseph Ritchot, Judge John Black, and Alfred H. Scott to Ottawa.
+    actors_implicated:
+    - Louis Riel
+    - Rev. Noel-Joseph Ritchot
+    - Judge John Black
+    - Alfred H. Scott
+    - Thomas Bunn
+    - Convention of Forty
+    follow_the_money: Proposed local control of public lands (rejected by Ottawa in favour of federal retention for CPR/homesteading).
+    motive_and_quid_pro_quo: Negotiate Confederation entry on equal constitutional terms matching original provinces.
+    beneficiaries_and_dispossessed: Partially realized in Manitoba Act, 1870 — except Ottawa retained public lands (unlike
+      original provinces) and withheld formal amnesty.
+    primary_source: Convention of Forty Minutes; List of Rights (4 versions, 1869-70)
+    corroborating_sources:
+    - LAC / Manitoba Historical Society
+    source_families:
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: Provisional Government of Assiniboia, List of Rights (Mar. 1870) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0029
+    - MET-VEC-0049
+    - MET-VEC-0051
+    - MET-VEC-0052
+    - MET-VEC-0053
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0eda1460e16fab9a2370fe1b7f651b33ed7de315363de1234fcc19acef786d60

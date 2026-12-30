@@ -1,0 +1,5 @@
+id: skill-manifest-parity-check
+campaign: turtle-island-ca-prairies-metis-master-litigation
+status: ACTIVE_SCAFFOLD
+description: Verify VERIFICATION_KEYS/sha256_manifest.txt with strict LF and zero drift.
+generated_at: '2026-12-30T05:49:17Z'

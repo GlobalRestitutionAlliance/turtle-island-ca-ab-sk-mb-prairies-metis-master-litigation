@@ -1,0 +1,2574 @@
+vector_index:
+  campaign: turtle-island-ca-prairies-metis-master-litigation
+  file_range: 0051-0100
+  total_vectors: 50
+  last_updated: '2026-12-30T07:33:01Z'
+  status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
+  vectors:
+  - vector_id: MET-VEC-0051
+    vector_name: 1870-01 Donald A. Smith Mission — Dual Role of HBC Insider & Ottawa Agent
+    historical_date: '1870-01-19'
+    year_start: 1870
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: Sir John A. Macdonald dispatched Donald A. Smith — simultaneously Chief Factor of the Hudson's Bay Company
+      (holding massive vested financial stakes in the transfer) and Canada's special commissioner — to Red River with secret
+      cash funds to fracture Provisional Government unity and secure peaceful transition. Smith used this vantage point to
+      launch his post-1870 rise across HBC, Bank of Montreal, and the CPR syndicate.
+    actors_implicated:
+    - Donald A. Smith (later Lord Strathcona)
+    - Sir John A. Macdonald
+    - Hudson's Bay Company
+    - Louis Riel
+    - William Mactavish
+    follow_the_money: 'Smith drew on secret Canadian government contingency funds to buy loyalty/subvert resistance (exact
+      disbursement ledger: UNQUANTIFIED — PENDING_PRIMARY_SOURCE; verify LAC RG 2/Macdonald Papers).'
+    motive_and_quid_pro_quo: 'Conflict of interest: Smith represented both the Crown acquiring territory and the corporation
+      extracting £300,000 + 1/20th Fertile Belt.'
+    beneficiaries_and_dispossessed: 'Winners: Donald A. Smith (rose to Governor of HBC, President of Bank of Montreal, CPR
+      driving force, peerage) and Ottawa. Losers: unified Red River bargaining leverage.'
+    primary_source: LAC MG 26 A; Donald A. Smith Report (Apr. 12, 1870, Sessional Papers)
+    corroborating_sources:
+    - Dictionary of Canadian Biography (Lord Strathcona)
+    source_families:
+    - government_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Report of Donald A. Smith, Sessional Papers of Canada (1870) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0045
+    - MET-VEC-0049
+    - MET-VEC-0050
+    - MET-VEC-0058
+    - MET-VEC-0078
+    - MET-VEC-0081
+    - MET-VEC-0083
+    source_artifact_id: MET-ALT-033
+    traceability_tier: 1
+    source_artifact_hash: 66178580236043fa226556761b6491fdd4bbe429af9527620f75b1b971482c7e
+    source_artifact_file: MET-ALT-033_dcb_biography_donald_a_smith_lord_strathcona.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-025
+    - MET-TXT-026
+    supporting_artifact_hashes:
+      MET-TXT-025: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
+      MET-TXT-026: 7646bc8ba86c3bed8178de39d3147532359390afeb2684ce4634c22f83f9755e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 236d1d73b13d970a19744633469be70729dd974f10a1126b492af39009d7c140
+  - vector_id: MET-VEC-0052
+    vector_name: 1870-03-04 Execution of Thomas Scott & Weaponized Orange Order Backlash
+    historical_date: '1870-03-04'
+    year_start: 1870
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Judicial Precedents & Treason Trials
+    description: Following an armed insurrection attempt against the Provisional Government, a court-martial presided over
+      by Ambroise-Didyme Lepine sentenced Canadian Party militant and Orangeman Thomas Scott to death; Scott was executed
+      on March 4, 1870. Ontario politicians (Edward Blake, Mackenzie Bowell, Orange Order) mobilized sectarian outrage to
+      demand military intervention, block Riel's amnesty, and later prosecute Lepine (1874).
+    actors_implicated:
+    - Thomas Scott
+    - Ambroise-Didyme Lepine
+    - Louis Riel
+    - John Christian Schultz
+    - Orange Order
+    - Edward Blake
+    - Mackenzie Bowell
+    follow_the_money: 'Political leverage: Ontario government offered a $5,000 reward for arrest of Riel/Lepine (1872).'
+    motive_and_quid_pro_quo: Ontario sectarian/imperial politicians weaponized the execution to frame Metis self-government
+      as treasonous rebellion.
+    beneficiaries_and_dispossessed: 'Winners: Ontario expansionists securing military occupation and blocking amnesty. Losers:
+      French/Catholic Metis subjected to post-1870 reprisals.'
+    primary_source: R. v. Lepine (1874 Man. Q.B.); Ontario Legislative Assembly Reward Proclamation (1872)
+    corroborating_sources:
+    - LAC / Archives of Manitoba
+    source_families:
+    - judicial_docket
+    - parliamentary_legislation
+    bluebook_mcgill_citation: R. v. Lepine (1874) (Man. Q.B.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0046
+    - MET-VEC-0050
+    - MET-VEC-0054
+    - MET-VEC-0056
+    - MET-VEC-0057
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 2d74dee82aa4ad8a4768b7d1bfaf46f7dbc64cc7a453ea4b56a143b71538611d
+  - vector_id: MET-VEC-0053
+    vector_name: 1870-05-12 Manitoba Act (33 Vict., c. 3) — Constitutional Promise vs. Federal Land Retention
+    historical_date: '1870-05-12'
+    year_start: 1870
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: Passed May 12, 1870 (royal assent; effective July 15, 1870; entrenched via Constitution Act, 1871), the Manitoba
+      Act admitted Manitoba as a tiny 'postage-stamp' province (~11,000 sq mi). Unlike NB/NS/ON/QC, Canada retained all ungranted
+      public lands 'for the purposes of the Dominion' (s. 30). To settle Metis claims, s. 31 reserved 1,400,000 acres for
+      children of half-breed heads of families, and s. 32 protected peaceable occupancy; s. 23 guaranteed bilingualism; s.
+      22 protected denominational schools.
+    actors_implicated:
+    - Parliament of Canada
+    - Sir John A. Macdonald
+    - Sir George-Etienne Cartier
+    - Rev. Noel-Joseph Ritchot
+    - Red River Metis
+    follow_the_money: 1,400,000 acres allocated under s. 31; s. 30 redirected all remaining Manitoba public-land revenues
+      to federal Treasury and CPR subsidies.
+    motive_and_quid_pro_quo: Macdonald characterized s. 31 as a political compromise to extinguish title quickly while keeping
+      resource/land control centralized in Ottawa.
+    beneficiaries_and_dispossessed: 'Winners: Federal Dominion Treasury and future rail/homestead allocations. Disadvantaged:
+      Manitoba denied natural-resource parity until 1930; Metis deprived of s. 31/32 execution.'
+    primary_source: Manitoba Act, 1870, 33 Vict., c. 3 (Can.); Constitution Act, 1871, 34 & 35 Vict., c. 28 (U.K.)
+    corroborating_sources:
+    - Ritchot Diary (1870)
+    - MMF v. Canada, 2013 SCC 14
+    source_families:
+    - statutory_text
+    - judicial_docket
+    - government_archive
+    bluebook_mcgill_citation: Manitoba Act, 1870, 33 Vict., c. 3, ss. 22-23, 30-32 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0050
+    - MET-VEC-0055
+    - MET-VEC-0058
+    - MET-VEC-0060
+    - MET-VEC-0111
+    - MET-VEC-0117
+    - MET-VEC-0140
+    - MET-VEC-0171
+    source_artifact_id: MET-GAP-011
+    traceability_tier: 1
+    source_artifact_hash: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+    source_artifact_file: MET_GAP_011_manitoba_act_1870_primarydocumentsc.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-011
+    - MET-GAP-006
+    - MET-SCC-003
+    supporting_artifact_hashes:
+      MET-ALT-011: 7635208256a0197dce9bc0a90fcccb85fad92ccfdc910296b2df3d7cc9b8b093
+      MET-GAP-006: 0d851e62d505b884198ae50344c33740e248e3924f1cb5e62701a6f3ceebe87f
+      MET-SCC-003: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 3aa3dd380a4c350bc25e8cc127f12cfd570f2202d585db859fce0c8bdc1cf359
+  - vector_id: MET-VEC-0054
+    vector_name: 1870-08-24 Wolseley Expedition — Military Occupation of Red River
+    historical_date: '1870-08-24'
+    year_start: 1870
+    year_end: 1870
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Britain and Canada dispatched ~1,200 British regulars and Ontario/Quebec militia volunteers (including militant
+      Orangemen) under Col. Garnet Wolseley across the Dawson Road. Though officially framed as an 'errand of peace', Wolseley's
+      arrival on August 24, 1870 forced Riel to flee and left Ontario militia garrisons occupying Fort Garry, triggering months
+      of unchecked violence against Metis civilians.
+    actors_implicated:
+    - Col. Garnet Wolseley
+    - Sir John A. Macdonald
+    - British War Office
+    - Ontario Militia Volunteers
+    - Louis Riel
+    follow_the_money: 'Joint Anglo-Canadian military deployment expenditure: UNQUANTIFIED — PENDING_PRIMARY_SOURCE (verify
+      1871 Sessional Papers).'
+    motive_and_quid_pro_quo: Project imperial force, deter U.S. annexation, and pacify Ontario political outrage while refusing
+      formal pre-occupation amnesty.
+    beneficiaries_and_dispossessed: 'Winners: Ottawa and Ontario settler vanguard. Losers: Red River Metis civilians exposed
+      to paramilitary terror.'
+    primary_source: Col. G.J. Wolseley Official Despatches (1870-71); LAC RG 9
+    corroborating_sources:
+    - Archives of Manitoba
+    source_families:
+    - government_archive
+    - military_record
+    bluebook_mcgill_citation: Despatches of Col. Garnet Wolseley, Sessional Papers of Canada (1871) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0047
+    - MET-VEC-0052
+    - MET-VEC-0055
+    - MET-VEC-0056
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c6f338d449993f5c85e0e28d96fa6f1229fad7360b511030fa31a071e555ff83
+  - vector_id: MET-VEC-0055
+    vector_name: 1870-1872 'Reign of Terror' — Unpunished Beatings, Murders & Red River Exodus
+    historical_date: 1870-1872
+    year_start: 1870
+    year_end: 1872
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Following occupation, demobilized Ontario militia volunteers and Orange Order settlers subjected Red River
+      Metis to systematic assaults, arson, intimidation, and killings — including the death of Elzear Goulet (chased and stoned
+      while crossing the Red River, Sept 1870), James Tanner, and Tanner/Bouvette attacks — virtually without prosecution.
+      Faced with insecurity and land-title paralysis, thousands of Metis sold river lots cheaply and migrated west to Saskatchewan
+      (Batoche, St. Laurent, Duck Lake) and northern Alberta.
+    actors_implicated:
+    - Ontario Militia Volunteers
+    - Elzear Goulet
+    - Orange Order
+    - Lt.-Gov. Adams G. Archibald
+    - Red River Metis Diaspora
+    follow_the_money: Distressed fire-sale transfers of Red River parish lots to incoming speculators — aggregate discount
+      loss UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: 'Demographic displacement: replace French-Catholic/Metis majority with Protestant Ontario voters
+      to cement federal hegemony.'
+    beneficiaries_and_dispossessed: 'Winners: Ontario settlers and land speculators acquiring prime Winnipeg/Red River real
+      estate (dramatically collapsing Metis share of Manitoba population from ~85% in 1870 to minority status within a decade
+      — verify exact census percentages!). Losers: displaced Metis families.'
+    primary_source: Bishop Alexandre-Antonin Tache Correspondence (1870-72); Archives of Manitoba
+    corroborating_sources:
+    - RCAP (1996) Vol. 4, Ch. 5
+    - MMF v. Canada, 2013 SCC 14
+    source_families:
+    - church_institutional
+    - provincial_archive
+    - judicial_docket
+    bluebook_mcgill_citation: Tache Papers, Archdiocese of St. Boniface; RCAP Vol. 4 (1996) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0053
+    - MET-VEC-0054
+    - MET-VEC-0056
+    - MET-VEC-0061
+    - MET-VEC-0070
+    - MET-VEC-0174
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ba972fd34576ae3962550e5f63360882c3ed6b605cc9ae220eae636d6ed54947
+  - vector_id: MET-VEC-0056
+    vector_name: 1871 Fenian Raid Defense vs. Continuing Withholding of Amnesty
+    historical_date: 1871-10
+    year_start: 1871
+    year_end: 1871
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Criminal Code, Limitations & Statutory Shields
+    description: In October 1871, Louis Riel and Ambroise Lepine rallied armed Metis horsemen to help defend Manitoba from
+      William O'Donoghue's Fenian raid, publicly thanked by Lt.-Gov. Adams G. Archibald. Despite loyal military service, Ottawa
+      secretly paid Riel ($1,000 from Macdonald's secret-service fund via Archbishop Tache in 1872) to stay out of Canada
+      while denying general amnesty — later expelling him from Parliament (1874).
+    actors_implicated:
+    - Louis Riel
+    - Ambroise-Didyme Lepine
+    - Lt.-Gov. Adams G. Archibald
+    - Sir John A. Macdonald
+    - Archbishop Tache
+    - William O'Donoghue
+    follow_the_money: Secret-service funds paid to encourage Riel's exile (~$1,000 verified in 1874 Select Committee inquiry
+      context — verify exact receipt).
+    motive_and_quid_pro_quo: Macdonald bought short-term political quiet prior to the 1872 federal election without alienating
+      Ontario voters.
+    beneficiaries_and_dispossessed: 'Winners: Macdonald government''s 1872 election stability. Losers: Metis parliamentary
+      representation and constitutional amnesty promised verbally to Ritchot in 1870.'
+    primary_source: Report of the Select Committee on the Causes of the Difficulties in the North-West Territory (1874)
+    corroborating_sources:
+    - LAC Macdonald Papers
+    source_families:
+    - parliamentary_legislation
+    - government_archive
+    bluebook_mcgill_citation: Canada, H.C. Select Committee Report on the North-West (1874) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0052
+    - MET-VEC-0054
+    - MET-VEC-0055
+    - MET-VEC-0057
+    source_artifact_id: MET-TXT-024
+    traceability_tier: 1
+    source_artifact_hash: c7a5304b9828028e7fa6181a0f196bec21b3fbfe1976c57ebd333fce004f589d
+    source_artifact_file: MET-TXT-024_P000605_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: aeab649e382d9112c80b1732a1bbdb2846400276f99176ca59ffdd538750e7a4
+  - vector_id: MET-VEC-0057
+    vector_name: 1873-1875 Riel's Provencher Election, Expulsion & Lepine Commutation
+    historical_date: 1873-1875
+    year_start: 1873
+    year_end: 1875
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Judicial Precedents & Treason Trials
+    description: Louis Riel was thrice elected MP for Provencher, Manitoba (1873, Feb 1874, Sept 1874), yet expelled from
+      the House of Commons in April 1874 and declared an outlaw in 1875. Ambroise Lepine was convicted of murder (1874) for
+      the Thomas Scott execution and sentenced to hang before Governor-General Lord Dufferin commuted the sentence to two
+      years' imprisonment — conditional amnesty excluded Riel.
+    actors_implicated:
+    - Louis Riel
+    - Ambroise-Didyme Lepine
+    - Lord Dufferin
+    - Prime Minister Alexander Mackenzie
+    - House of Commons of Canada
+    follow_the_money: Deprived Provencher Metis constituents of effective parliamentary advocacy during the critical 1873-1876
+      s. 31 allotment design period.
+    motive_and_quid_pro_quo: Balance Quebec demands for leniency with Ontario demands for punishment while neutralizing Metis
+      electoral power.
+    beneficiaries_and_dispossessed: 'Winners: federal party stability and anti-Riel Ontario lobby. Losers: Metis democratic
+      representation exactly when land-allotment rules were being rewritten.'
+    primary_source: Journals of the House of Commons (1874); Order-in-Council on Conditional Amnesty (1875)
+    corroborating_sources:
+    - R. v. Lepine (1874)
+    source_families:
+    - parliamentary_legislation
+    - judicial_docket
+    bluebook_mcgill_citation: Journals of the House of Commons, vol. 8 (Apr. 16, 1874) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0052
+    - MET-VEC-0056
+    - MET-VEC-0058
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8626e73f7c8731c0a515b1eaefce49da6684dc3c64ef1071479c5fd8173b5d8c
+  - vector_id: MET-VEC-0058
+    vector_name: 1871-1885 Administrative Delay & Shifting Eligibility Rules under Manitoba Act s. 31
+    historical_date: 1871-1885
+    year_start: 1871
+    year_end: 1885
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: Over 14–15 years, federal Orders-in-Council repeatedly altered s. 31 eligibility, conducted flawed enumerations,
+      switched from collective parish allotments to randomized individual 240-acre lottery drawings (1876-1880), and failed
+      to protect minors from speculator assignments — findings ultimately condemned by the Supreme Court of Canada in MMF
+      v. Canada, 2013 SCC 14 as a failure to act diligently and with the honour of the Crown.
+    actors_implicated:
+    - Department of the Interior
+    - Sir John A. Macdonald
+    - Prime Minister Alexander Mackenzie
+    - Archibald McDonald / Commissioners
+    - Manitoba Metis Children
+    - Land Speculators
+    follow_the_money: '1,400,000 acres reserved; fluctuating acreage per child (190 to 240 acres across shifting OICs). Share
+      ending in non-Metis hands: verify primary dataset (scholarly estimates vary — PENDING_PRIMARY_SOURCE).'
+    motive_and_quid_pro_quo: Bureaucratic neglect compounded by rapid policy desire to settle Manitoba with European/Ontario
+      agriculturalists and eliminate blocks of collective Metis land.
+    beneficiaries_and_dispossessed: 'Winners: land speculators, Winnipeg/Montreal mortgage firms, municipal tax-sale buyers.
+      Dispossessed: thousands of Red River Metis children (next generation stripped of patrimony).'
+    primary_source: Manitoba Metis Federation Inc. v. Canada (AG), 2013 SCC 14, [2013] 1 S.C.R. 623
+    corroborating_sources:
+    - Orders-in-Council 1871-1885, LAC RG 15
+    source_families:
+    - judicial_docket
+    - government_archive
+    - statutory_text
+    bluebook_mcgill_citation: Manitoba Metis Federation Inc. v. Canada (AG), 2013 SCC 14 [PENDING_PRIMARY_SOURCE full judgment
+      PDF]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0001
+    - MET-VEC-0051
+    - MET-VEC-0053
+    - MET-VEC-0057
+    - MET-VEC-0059
+    - MET-VEC-0060
+    - MET-VEC-0126
+    - MET-VEC-0185
+    source_artifact_id: MET-GAP-011
+    traceability_tier: 1
+    source_artifact_hash: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+    source_artifact_file: MET_GAP_011_manitoba_act_1870_primarydocumentsc.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-049
+    - MET-SCC-003
+    supporting_artifact_hashes:
+      MET-ALT-049: 963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16
+      MET-SCC-003: 0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 1f93be83b00ca40adc469a095bd6075585bb3412ee7b1398bd93812155a307d4
+  - vector_id: MET-VEC-0059
+    vector_name: 1873-1878 Manitoba Half-Breed Heads of Families Scrip & Speculator Discounts
+    historical_date: 1873-1878
+    year_start: 1873
+    year_end: 1878
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: Outside s. 31 children's lands, federal statutes (1873, 1874, 37 Vict., c. 20) awarded $160 scrip (or 160
+      acres) to Manitoba half-breed heads of families, and later $240 scrip for those excluded from the 1,400,000-acre draw.
+      Because certificates were payable to bearer/assignable without cooling-off protections, Manitoba brokers systematically
+      bought scrip at steep cash discounts.
+    actors_implicated:
+    - Department of the Interior
+    - Machar Commission (1875)
+    - Winnipeg Land Brokers & Lawyers
+    - Metis Heads of Families
+    follow_the_money: '$160 / $240 denominations per eligible claimant; aggregate issued total and average discount percentage:
+      UNQUANTIFIED — PENDING_PRIMARY_SOURCE (verify against LAC RG 15 registers).'
+    motive_and_quid_pro_quo: Extinguish residual Manitoba Metis claims cheaply and satisfy federal desire for clean marketable
+      fee-simple titles.
+    beneficiaries_and_dispossessed: 'Winners: Winnipeg/Ontario real-estate syndicates, legal firms, and banks redeeming scrip
+      for prime Dominion lands. Losers: cash-poor Metis households.'
+    primary_source: 37 Vict., c. 20 (1874); LAC RG 15 Manitoba Scrip Registers
+    corroborating_sources:
+    - Orders-in-Council 1875-1876
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: An Act Respecting the Appropriation of Certain Dominion Lands in Manitoba, 1874, 37 Vict., c.
+      20 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0003
+    - MET-VEC-0058
+    - MET-VEC-0060
+    - MET-VEC-0065
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 23158a2bb56d18d059535b6cdea67d1317ed28c9e5dedef623acae67cc35905a
+  - vector_id: MET-VEC-0060
+    vector_name: 1875-1884 Failure of Manitoba Act s. 32 Existing-Occupancy Confirmations
+    historical_date: 1875-1884
+    year_start: 1875
+    year_end: 1884
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Manitoba Act 1870 & Section 31/32 Breaches
+    description: Section 32 promised conversion of pre-July 15, 1870 peaceable occupancy into Crown patents, including river-lot
+      hay privileges extending two miles beyond the rear of river lots. Federal officials burdened applicants with onerous
+      proof requirements, contested hay-privilege titles, and applied Manitoba's 1873-77 provincial legislation facilitating
+      quick transfers of minors' land (Infants' Estates Act provisions) — compounding dispossession.
+    actors_implicated:
+    - Dominion Lands Office
+    - Manitoba Legislature
+    - Metis River-Lot Claimants
+    - Incoming Settlers & Speculators
+    follow_the_money: Conversion failure forced abandonment or discounted sale of prime Red/Assiniboine river-front acreage;
+      aggregate loss UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Harmonize Manitoba tenure rapidly into Ontario-style fee-simple real-estate liquidity.
+    beneficiaries_and_dispossessed: 'Winners: speculative purchasers, mortgage companies, and incoming settlers. Losers: founding
+      Red River Metis river-lot holders.'
+    primary_source: Manitoba Act, 1870, s. 32; 1874-1884 s. 32 Patent Files, LAC RG 15
+    corroborating_sources:
+    - MMF v. Canada, 2013 SCC 14 record
+    source_families:
+    - statutory_text
+    - government_archive
+    - judicial_docket
+    bluebook_mcgill_citation: Manitoba Act, 1870, 33 Vict., c. 3, s. 32 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0053
+    - MET-VEC-0058
+    - MET-VEC-0059
+    - MET-VEC-0061
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 21f74adac344ab148e7b33bb2d591651ea89ab607aa524b79ca6b493141740e8
+  - vector_id: MET-VEC-0061
+    vector_name: 1871-1873 Treaty 1, Treaty 2 & Treaty 3 — Divergent Treatment of Metis Kinship
+    historical_date: 1871-1873
+    year_start: 1871
+    year_end: 1873
+    era: 'Era 5: Rupert''s Land Transfer, Red River & Manitoba Act (1868-1871)'
+    category: Metis Governance, Resistance & Treaties
+    description: 'As Canada negotiated Treaties 1 & 2 (1871) and Treaty 3 (1873, including Rainy River ''Half-Breed Adhesion''
+      of 1875), federal policy split Indigenous families into mutually exclusive categories: ''Treaty Indians'' (placed under
+      reserves and Indian Act wardship) vs. ''Half-Breeds'' (pushed toward individual scrip extinguishment). Only Treaty 3''s
+      1875 adhesion collectively recognized a small Metis group — proving federal exclusion elsewhere was a deliberate policy
+      choice, not legal impossibility.'
+    actors_implicated:
+    - Lt.-Gov. Adams G. Archibald
+    - Alexander Morris
+    - Anishinaabe & Cree Signatories
+    - Rainy River Half-Breed Adhesion Signatories
+    - Department of Indian Affairs
+    follow_the_money: Treaty annuities ($5/person standard post-1871 adjustments) vs. one-time extinguishment scrip; no collective
+      Metis reserve base created outside Treaty 3 adhesion.
+    motive_and_quid_pro_quo: Simplify federal fiscal exposure and avoid recognizing dual Indigenous/settler political bodies.
+    beneficiaries_and_dispossessed: 'Winners: Dominion Treasury minimizing ongoing fiduciary/reserve commitments. Losers:
+      divided families forced to choose between kinship/treaty status and scrip.'
+    primary_source: Treaties 1, 2, and 3 Texts & 1875 Rainy River Half-Breed Adhesion (CIRNAC / LAC RG 10)
+    corroborating_sources:
+    - Alexander Morris, Treaties of Canada (1880)
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: Treaty No. 3, Adhesion by Half-Breeds of Rainy River and Rainy Lake (Sept. 12, 1875) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0045
+    - MET-VEC-0055
+    - MET-VEC-0060
+    - MET-VEC-0068
+    - MET-VEC-0071
+    source_artifact_id: MET-TXT-002
+    traceability_tier: 1
+    source_artifact_hash: b8c63a980685357cc2648d14bae3cb4bb9de3cd3d4f8703ad42b82172cfeda44
+    source_artifact_file: MET-TXT-002_cihm_30387_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 6f831972f2f382c1d09ac73ca27b4f9b540abb7fbf94d98f4d86abcd3670e43d
+  - vector_id: MET-VEC-0062
+    vector_name: 1872 Dominion Lands Act (35 Vict., c. 23) — Statutory Blueprint of Prairie Dispossession
+    historical_date: '1872-04-14'
+    year_start: 1872
+    year_end: 1872
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: 'Enacted April 14, 1872, the Dominion Lands Act established the legal framework for surveying, subdividing,
+      granting, and selling Western Canada: 36-section square townships, 160-acre free homesteads ($10 entry fee + 3-year
+      cultivation duties) for European/eastern settlers, reserved HBC sections (8 and 26), school endowment sections (11 and
+      29), and railway reserves — while treating existing Metis river-lot settlements as anomalies without collective land-base
+      guarantees.'
+    actors_implicated:
+    - Parliament of Canada
+    - Sir John A. Macdonald
+    - Department of the Interior (est. 1873)
+    - Hudson's Bay Company
+    - Railway Promoters
+    - Prairie Metis
+    follow_the_money: Redirected hundreds of millions of acres of unceded Indigenous homeland into homestead/railway/HBC/school
+      allocations; exact revenue yield UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Accelerate mass agricultural settlement and freight traffic to finance transcontinental rail
+      debt and secure sovereignty against U.S. expansion.
+    beneficiaries_and_dispossessed: 'Winners: European/Ontario homesteaders, HBC (Secs. 8/26), CPR/railways (odd-numbered
+      sections), federal revenue accounts. Losers: Metis and First Nations displaced from traditional river-lot and bison-hunt
+      geographies.'
+    primary_source: Dominion Lands Act, 1872, 35 Vict., c. 23 (Can.)
+    corroborating_sources:
+    - Canadian Encyclopedia
+    - Bill C-39 Genealogy Compendium
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: Dominion Lands Act, 1872, 35 Vict., c. 23 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0045
+    - MET-VEC-0063
+    - MET-VEC-0064
+    - MET-VEC-0065
+    - MET-VEC-0075
+    - MET-VEC-0076
+    - MET-VEC-0080
+    - MET-VEC-0231
+    source_artifact_id: MET-TXT-027
+    traceability_tier: 1
+    source_artifact_hash: 8b5575c0fbc24d0d2e384b22d3c3b1f27712f9bcf18a164cc76c16fa622c74ac
+    source_artifact_file: MET-TXT-027_P000649_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-TXT-028
+    - MET-TXT-030
+    supporting_artifact_hashes:
+      MET-GAP-025: f355c1c647fbd89eb5031ca925c183f930bd4ee0848b2eb614580a9246efb0b4
+      MET-TXT-028: 732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9
+      MET-TXT-030: e5a5b8203b156aaf226ddaf6411da7a8fd91af9779a6f976ee6773582cd30486
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 84eb7d27b1d6e071c86f18fffcf822487218e1c3a88a670b02e6ec33785421ca
+  - vector_id: MET-VEC-0063
+    vector_name: 1872-1884 Imposition of Rectangular Township Grid Over Metis River Lots
+    historical_date: 1872-1884
+    year_start: 1872
+    year_end: 1884
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: Surveyors of the Dominion Lands Survey overlaid rigid square 160-acre quarter-sections directly across existing
+      long narrow Metis river lots along the South Saskatchewan (St. Laurent, Batoche, Fish Creek), North Saskatchewan (Prince
+      Albert, Fort Saskatchewan, St. Albert), and Qu'Appelle rivers, severing homes from hay lands, woodlots, and river water
+      access — generating the core grievance driving the 1885 Resistance.
+    actors_implicated:
+    - Department of the Interior
+    - Surveyor-General Lindsay Russell / Edouard Deville
+    - Batoche & St. Laurent Metis
+    - Prince Albert Colonization Company
+    follow_the_money: Displaced prior improvements without compensation; forced Metis occupants to re-file as ordinary homesteaders
+      or face eviction by incoming patentees.
+    motive_and_quid_pro_quo: Standardize land parcels for rapid remote resale, rail-grant allocation, and mortgage securitization
+      in eastern/London capital markets.
+    beneficiaries_and_dispossessed: 'Winners: colonization companies, distant land speculators, Dominion administration. Losers:
+      settled Metis river-lot communities.'
+    primary_source: LAC RG 15 Survey Field Notes & Petitions of St. Laurent/Batoche (1878-1884)
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - provincial_archive
+    bluebook_mcgill_citation: Petitions of the Metis of St. Laurent and Prince Albert to the Governor-General in Council (1878-1884)
+      [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0048
+    - MET-VEC-0062
+    - MET-VEC-0073
+    - MET-VEC-0077
+    - MET-VEC-0080
+    - MET-VEC-0086
+    - MET-VEC-0087
+    source_artifact_id: MET-TXT-028
+    traceability_tier: 1
+    source_artifact_hash: 732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9
+    source_artifact_file: MET-TXT-028_regulationsforsu00cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-028
+    - MET-TXT-030
+    supporting_artifact_hashes:
+      MET-SRC-028: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+      MET-TXT-030: e5a5b8203b156aaf226ddaf6411da7a8fd91af9779a6f976ee6773582cd30486
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: c54ba73843a2351662430ac266a4472f93fe5acb8abb56f4787a7e340550d775
+  - vector_id: MET-VEC-0064
+    vector_name: 1873 Creation of Department of the Interior & Centralized Land Bureaucracy
+    historical_date: '1873-07-01'
+    year_start: 1873
+    year_end: 1873
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Legislation & Omnibus Statutes
+    description: Ottawa consolidated Indian Affairs, Dominion Lands, Geological Survey, and North-West Territories governance
+      inside the single Department of the Interior (1873), concentrating unchecked administrative authority over Indigenous
+      reserves, Metis scrip, homestead patents, timber berths, and mining leases in one political ministry — routinely stacked
+      with partisan patronage appointees.
+    actors_implicated:
+    - Department of the Interior
+    - David Laird
+    - Sir John A. Macdonald (later Minister 1878-83)
+    - A.M. Burgess
+    - N.O. Cote
+    follow_the_money: Controlled allocation of vast federal public-domain land assets, timber limits, and grazing leases across
+      the Prairies.
+    motive_and_quid_pro_quo: Centralize colonial resource-disposal discretion inside Cabinet, insulating administration from
+      local territorial legislatures.
+    beneficiaries_and_dispossessed: 'Structural conflict: the same department obligated to protect Indigenous/Metis title
+      simultaneously sold/granted those lands to settlers, railways, and allies.'
+    primary_source: Department of the Interior Act, 1873, 36 Vict., c. 4 (Can.)
+    corroborating_sources:
+    - LAC RG 15 Administrative History
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: An Act to establish the Department of the Interior, 1873, 36 Vict., c. 4 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0062
+    - MET-VEC-0065
+    - MET-VEC-0066
+    - MET-VEC-0069
+    - MET-VEC-0071
+    - MET-VEC-0080
+    - MET-VEC-0109
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: e97be1c39cbe9e9dcd28bf53548396521b3338d23a0a665904468b5445142a70
+  - vector_id: MET-VEC-0065
+    vector_name: 1873-1879 Early Scrip Orders-in-Council & Creation of Secondary Trading Markets
+    historical_date: 1873-1879
+    year_start: 1873
+    year_end: 1879
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: A sequence of federal Orders-in-Council normalized assignable bearer scrip certificates rather than non-alienable
+      family land patents, deliberately enabling brokers and chartered banks to bundle scrip certificates into bulk land-acquisition
+      blocks — laying the legal foundation for decades of Prairie scrip speculation.
+    actors_implicated:
+    - Department of the Interior
+    - Privy Council of Canada
+    - Chartered Banks
+    - Winnipeg & Montreal Land Brokers
+    follow_the_money: Bundled scrip discounted on secondary markets to acquire prime agricultural/timber lands at fractions
+      of statutory upset price ($1-$2/acre baseline — verify primary schedules).
+    motive_and_quid_pro_quo: Streamline land-disposal liquidity while clearing Indigenous title off Dominion Lands books.
+    beneficiaries_and_dispossessed: 'Winners: wholesale scrip buyers and bank-backed land corporations. Losers: original Metis
+      certificate holders.'
+    primary_source: Orders-in-Council P.C. series (1873-1879), LAC RG 2 / RG 15
+    corroborating_sources:
+    - Senate APPA Portal (MET-SRC-024)
+    source_families:
+    - government_archive
+    - parliamentary_committee
+    bluebook_mcgill_citation: Privy Council Orders-in-Council re Half-Breed Scrip (1873-1879), LAC RG 2 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0003
+    - MET-VEC-0059
+    - MET-VEC-0062
+    - MET-VEC-0064
+    - MET-VEC-0076
+    source_artifact_id: MET-GAP-025
+    traceability_tier: 1
+    source_artifact_hash: f355c1c647fbd89eb5031ca925c183f930bd4ee0848b2eb614580a9246efb0b4
+    source_artifact_file: MET-GAP-025_open.json
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b9ea33de1a88a581caf7613d24e883fdcc763d64820120f10741ce64d70c15be
+  - vector_id: MET-VEC-0066
+    vector_name: 1873 Establishment of North-West Mounted Police (NWMP) & Coercive Pacification
+    historical_date: '1873-05-23'
+    year_start: 1873
+    year_end: 1874
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Parliament authorized the North-West Mounted Police (May 1873; March West 1874) as a paramilitary federal
+      constabulary policing Indigenous and Metis populations, asserting Canadian jurisdiction across unceded plains prior
+      to Treaty 4, 6, and 7 signings and enforcing game/liquor/pass laws against marginalized communities.
+    actors_implicated:
+    - Sir John A. Macdonald
+    - Col. George Arthur French
+    - James Farquharson Macleod
+    - North-West Mounted Police (later RCMP)
+    follow_the_money: Ongoing federal security budget protecting incoming rail surveys, HBC posts, and ranching syndicates;
+      1874 march expenditure UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Assert visible British-Canadian armed sovereignty without the diplomatic provocation of a full
+      U.S.-style standing army.
+    beneficiaries_and_dispossessed: 'Winners: rail/ranch/settlement investors gaining state-subsidized security. Policed/displaced:
+      Plains First Nations and Metis communities.'
+    primary_source: Administration of Justice in the North-West Territories Act, 1873, 36 Vict., c. 35; LAC RG 18
+    corroborating_sources:
+    - RCMP Historical Records
+    source_families:
+    - statutory_text
+    - government_archive
+    - military_record
+    bluebook_mcgill_citation: 36 Vict., c. 35 (Can., 1873); LAC RG 18 RCMP Records [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0064
+    - MET-VEC-0067
+    - MET-VEC-0068
+    - MET-VEC-0090
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 4ec75ff6b95a26d4e2bb5bed2b8000da143f0421d07317ed08520a972224b23b
+  - vector_id: MET-VEC-0067
+    vector_name: 1873 St. Laurent Provisional Council — Autonomous Metis Local Law & Governance
+    historical_date: '1873-12-10'
+    year_start: 1873
+    year_end: 1875
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Metis Governance, Resistance & Treaties
+    description: Displaced Red River Metis settled along the South Saskatchewan formed the Council of St. Laurent (Dec 1873)
+      under Gabriel Dumont, codifying self-governing Laws and Regulations for civil order, bison-hunt conservation, and dispute
+      resolution — continuing the indigenous tradition of the Laws of the Prairie. When HBC Chief Factor Lawrence Clarke alarmed
+      Ottawa over the Council in 1875, NWMP Commissioner French rode in to assert federal supremacy.
+    actors_implicated:
+    - Gabriel Dumont
+    - Fr. Alexis Andre
+    - Council of St. Laurent
+    - Lawrence Clarke (HBC)
+    - NWMP Commissioner George A. French
+    follow_the_money: Self-administered community fines and mutual-aid governance operating without federal taxation.
+    motive_and_quid_pro_quo: Metis sought orderly community rule in the absence of Canadian municipal/land institutions; Clarke
+      painted lawful Metis governance as insurrection to justify NWMP intervention.
+    beneficiaries_and_dispossessed: Foreshadowed Clarke's 1884-85 escalation that directly precipitated the Batoche conflict.
+    primary_source: Laws and Regulations of St. Laurent (1873-1875); LAC RG 18 / Oblate Records
+    corroborating_sources:
+    - Gabriel Dumont Institute
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - metis_governance
+    - provincial_archive
+    - church_institutional
+    bluebook_mcgill_citation: Laws and Regulations of the Community of St. Laurent (Dec. 10, 1873) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0024
+    - MET-VEC-0066
+    - MET-VEC-0085
+    - MET-VEC-0086
+    source_artifact_id: MET-ALT-037
+    traceability_tier: 1
+    source_artifact_hash: 706f652563b1ed8bda530226602897b468815dedb47e06c1da4c90760800ea9c
+    source_artifact_file: MET-ALT-037_dcb_biography_gabriel_dumont_st_laurent_bato.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-028
+    supporting_artifact_hashes:
+      MET-SRC-028: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: ec06666f4cd4988fcb784c609251da642ac5f5faba2d1ee50fb5a99176326d0c
+  - vector_id: MET-VEC-0068
+    vector_name: 1874-1877 Numbered Treaties 4, 5, 6 & 7 — Systematic Exclusion of Metis Collective Title
+    historical_date: 1874-1877
+    year_start: 1874
+    year_end: 1877
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Metis Governance, Resistance & Treaties
+    description: Canada concluded Treaty 4 (1874, Qu'Appelle), Treaty 5 (1875, Lake Winnipeg), Treaty 6 (1876, Forts Carlton/Pitt),
+      and Treaty 7 (1877, Blackfoot Crossing) across southern/central Prairies. Metis acted extensively as translators, mediators,
+      and kin-allies — yet federal commissioners systematically excluded Metis as a distinct collective party, deferring Metis
+      claims to future individual scrip commissions while extinguishing surrounding lands.
+    actors_implicated:
+    - Alexander Morris
+    - Edgar Dewdney
+    - Cree, Assiniboine, Saulteaux, Blackfoot, Nakoda & Tsuut'ina Nations
+    - Metis Interpreters & Kin
+    follow_the_money: Secured vast Prairie acreage for homestead/CPR disposal at nominal annuity obligations while withholding
+      collective Metis land bases.
+    motive_and_quid_pro_quo: Acquire legally marketable unencumbered land title ahead of CPR construction; suppress joint
+      First Nations–Metis bargaining power.
+    beneficiaries_and_dispossessed: 'Winners: Dominion Treasury and railway/settlement capital. Disadvantaged: First Nations
+      facing famine/treaty-breach clauses and Metis excluded entirely from reserve allocations.'
+    primary_source: Treaties 4, 5, 6, 7 Texts (CIRNAC / LAC RG 10)
+    corroborating_sources:
+    - Alexander Morris, Treaties of Canada (1880)
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: Treaties Nos. 4 (1874), 5 (1875), 6 (1876), 7 (1877) (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0061
+    - MET-VEC-0066
+    - MET-VEC-0072
+    - MET-VEC-0076
+    - MET-VEC-0119
+    source_artifact_id: MET-TXT-002
+    traceability_tier: 1
+    source_artifact_hash: b8c63a980685357cc2648d14bae3cb4bb9de3cd3d4f8703ad42b82172cfeda44
+    source_artifact_file: MET-TXT-002_cihm_30387_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: fac0b21ef340ce0ba2f0d11415e48272bc63b96b6c0dfe1ad3d6938ff2123aae
+  - vector_id: MET-VEC-0069
+    vector_name: 1873-1875 Pacific Scandal — Corporate Rail Financing & Patronage Nexus
+    historical_date: '1873'
+    year_start: 1873
+    year_end: 1873
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: Sir Hugh Allan (Montreal shipping/banking magnate linked to U.S. Northern Pacific financiers) contributed
+      massive campaign funds to Sir John A. Macdonald's Conservatives in exchange for the first Pacific railway charter —
+      exposing early state-corporate collusion over Prairie land-grant rail monopolies before forcing Macdonald's resignation
+      (1873) and paving the way for the reorganized 1880-81 Stephen–Smith CPR syndicate.
+    actors_implicated:
+    - Sir Hugh Allan
+    - Sir John A. Macdonald
+    - Sir George-Etienne Cartier
+    - Jay Cooke / U.S. Financiers
+    - Conservative Party of Canada
+    follow_the_money: Reported ~$350,000 political campaign contributions (historical standard figure — verify 1873 Royal
+      Commission transcript; marked PENDING_PRIMARY_SOURCE) tied to proposed 50M-acre rail grant.
+    motive_and_quid_pro_quo: 'Quid pro quo: corporate control of transcontinental rail land grants and subsidies in return
+      for governing-party election financing.'
+    beneficiaries_and_dispossessed: Exposed the structural patronage architecture governing Western Canada's land and rail
+      monopolies — subsequently replicated in less-scandal-prone form via BMO/CPR in 1881.
+    primary_source: Report of the Royal Commission on the Canadian Pacific Railway (1873)
+    corroborating_sources:
+    - LAC Macdonald Papers
+    source_families:
+    - parliamentary_legislation
+    - corporate_financial
+    - government_archive
+    bluebook_mcgill_citation: Royal Commission on the Canadian Pacific Railway, Report (1873) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0064
+    - MET-VEC-0081
+    - MET-VEC-0083
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 42308f15626d9c63469b11327206af719890021c12ce3985d05fd02e749da976
+  - vector_id: MET-VEC-0070
+    vector_name: 1870-1884 Collapse of the Plains Bison & Famine Leverage Policy
+    historical_date: 1870-1884
+    year_start: 1870
+    year_end: 1884
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Harvesting, Hunting & Economic Subjugation
+    description: Industrial hide hunting (largely driven by U.S. tanneries and railroad corridors), drought, disease, and
+      cross-border movement reduced plains bison from millions to near-extinction by 1879-1881. The collapse destroyed the
+      core economic pillar of both First Nations and Metis buffalo-hunting societies; Canadian Indian Affairs officials (including
+      Edgar Dewdney) withheld rations as leverage to compel treaty compliance and reserve confinement, while Metis received
+      zero famine entitlement.
+    actors_implicated:
+    - Department of Indian Affairs
+    - Edgar Dewdney
+    - Plains Metis Buffalo Hunters
+    - Cree/Blackfoot/Assiniboine Nations
+    - Hide-Market Tanneries
+    follow_the_money: Destruction of multi-generational indigenous food/protein/hide economy without compensation; acute poverty
+      drove desperate Metis scrip sales for pennies on the dollar.
+    motive_and_quid_pro_quo: Imperial/Canadian authorities recognized bison disappearance accelerated Indigenous submission
+      to agrarian settlement and rail corridors.
+    beneficiaries_and_dispossessed: 'Winners: U.S./eastern hide traders, Dominion pacification, scrip speculators exploiting
+      starvation distress. Devastated: Plains First Nations and Metis communities.'
+    primary_source: Annual Reports of the Department of Indian Affairs (1879-1884); LAC RG 10
+    corroborating_sources:
+    - James Daschuk, Clearing the Plains (secondary historiography)
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: Canada, Dept. of Indian Affairs, Annual Reports 1879-1884 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0024
+    - MET-VEC-0055
+    - MET-VEC-0072
+    - MET-VEC-0088
+    - MET-VEC-0102
+    - MET-VEC-0103
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 7ecdd78c9b21a81e4ebed8f3859d57fe878b22324a003b4430da851e0e72640d
+  - vector_id: MET-VEC-0071
+    vector_name: 1876 Indian Act (39 Vict., c. 18) — Statutory Exclusion & Identity Bifurcation
+    historical_date: '1876-04-12'
+    year_start: 1876
+    year_end: 1876
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Legislation & Omnibus Statutes
+    description: Consolidating earlier colonial statutes (1857 Gradual Civilization Act, 1869 Gradual Enfranchisement Act),
+      the Indian Act, 1876 codified rigid paternalistic 'status' definitions — explicitly barring 'half-breeds' who accepted
+      scrip or Manitoba land grants from Indian status (and stripping status from Indigenous women marrying non-status men).
+      This divided Indigenous communities legally and excluded Metis from reserve, health, and treaty-education obligations.
+    actors_implicated:
+    - Parliament of Canada
+    - Department of Indian Affairs
+    - David Laird
+    - Metis & First Nations Peoples
+    - Indigenous Women
+    follow_the_money: Systematically reduced federal statutory fiduciary/treaty-cost exposure by shifting Metis off federal
+      status rolls.
+    motive_and_quid_pro_quo: Impose assimilationist legal classification aimed at shrinking the population holding collective
+      Indigenous rights.
+    beneficiaries_and_dispossessed: 'Winners: federal Treasury short-term; perpetuated 140 years of jurisdictional neglect
+      until Daniels (2016 SCC 12).'
+    primary_source: Indian Act, 1876, 39 Vict., c. 18 (Can.)
+    corroborating_sources:
+    - R.S.C. 1985, c. I-5 (current consolidated version, MET-SRC-012)
+    source_families:
+    - statutory_text
+    - judicial_docket
+    bluebook_mcgill_citation: Indian Act, 1876, 39 Vict., c. 18, s. 3(3)(e) (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0061
+    - MET-VEC-0064
+    - MET-VEC-0072
+    - MET-VEC-0129
+    - MET-VEC-0139
+    - MET-VEC-0149
+    - MET-VEC-0182
+    - MET-VEC-0187
+    source_artifact_id: MET-GAP-047
+    traceability_tier: 1
+    source_artifact_hash: d2e0fe23b9f7c8ec72a78e98f03ee920fc934af77a7ed922fc9b88bae3d4dba2
+    source_artifact_file: MET-GAP-047_Indian_Act_1876_39_Vict_c18_NCTR.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 845f2c938fdecdb11ec54438c0a77d8c918f4f65d14476de0b66ec5e641d9334
+  - vector_id: MET-VEC-0072
+    vector_name: 1876-1884 Starvation, Pass System Precursors & Treaty-Withdrawal Pressures
+    historical_date: 1876-1884
+    year_start: 1876
+    year_end: 1884
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: During the late 1870s and early 1880s, numerous impoverished Metis families sought entry ('taking treaty')
+      into First Nations bands for survival amid bison collapse; later Indian Act amendments (1880-84) and federal instructions
+      encouraged 'withdrawal from treaty' to take cash scrip — effectively severing kinship ties and shrinking treaty reserve
+      rolls.
+    actors_implicated:
+    - Edgar Dewdney
+    - Hayter Reed
+    - Department of Indian Affairs
+    - Treaty 4/6 Bands
+    - Impoverished Metis Families
+    follow_the_money: One-time scrip payout extinguished recurring $5/year treaty annuities, rations, and reserve-acreage
+      obligations per withdrawn person.
+    motive_and_quid_pro_quo: Cut escalating Department of Indian Affairs relief expenditures while fracturing potential Cree–Metis
+      solidarity.
+    beneficiaries_and_dispossessed: 'Winners: Dominion Treasury; scrip speculators buying freshly issued withdrawal scrip.
+      Losers: families losing permanent treaty protection.'
+    primary_source: LAC RG 10 / RG 15 Treaty Withdrawal Registers (1885-1900)
+    corroborating_sources:
+    - RCAP Vol. 4, Ch. 5
+    source_families:
+    - government_archive
+    - secondary_historiography
+    bluebook_mcgill_citation: LAC RG 10, Records Relating to Half-Breed Treaty Withdrawals [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0068
+    - MET-VEC-0070
+    - MET-VEC-0071
+    - MET-VEC-0088
+    - MET-VEC-0103
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 6f84083d6a1f77360f25a65fe8ef6ed155d49080592c991e36451142d7007d82
+  - vector_id: MET-VEC-0073
+    vector_name: 1877 Creation of St. Albert / Edmonton Trade & Land-Claim Nexus
+    historical_date: 1877-1884
+    year_start: 1877
+    year_end: 1884
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: Originally founded by Bishop Grandin and Fr. Albert Lacombe (1861) as a Catholic Metis mission, St. Albert
+      and adjacent Fort Edmonton grew into the western anchor of the Metis homeland — yet incoming Dominion surveyors and
+      Edmonton speculators (precursors of McDougall & Secord) began disregarding river-lot tenure even before 1885 scrip commissions
+      arrived.
+    actors_implicated:
+    - Bishop Vital Grandin
+    - Fr. Albert Lacombe
+    - St. Albert Metis
+    - Fort Edmonton Merchants
+    - Department of the Interior
+    follow_the_money: Early escalation of North Saskatchewan river-front land values anticipating branch railways.
+    motive_and_quid_pro_quo: Secure mission stability vs. encroaching settler/speculator property acquisition.
+    beneficiaries_and_dispossessed: Directly set the stage for Edmonton's post-1885 scrip-fraud epicentre (McDougall & Secord,
+      Richard Secord prosecution 1921).
+    primary_source: Oblate Archives / Provincial Archives of Alberta; Edmonton Bulletin (est. 1880, Frank Oliver)
+    corroborating_sources:
+    - Otipemisiwak Metis Government portal (MET-SRC-033)
+    source_families:
+    - church_institutional
+    - provincial_archive
+    - press_archive
+    bluebook_mcgill_citation: Edmonton Bulletin (1880-1885, ed. Frank Oliver) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0063
+    - MET-VEC-0074
+    - MET-VEC-0112
+    - MET-VEC-0131
+    source_artifact_id: MET-TXT-022
+    traceability_tier: 1
+    source_artifact_hash: 109279570772d50e0a6674ec47330a59f76be72aab7adacd14f71614622d13d1
+    source_artifact_file: MET-TXT-022_P003801_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b08b0007a351aa6bfb7f8af35f5448305bde98708ba40fbe789a18e9697a7a91
+  - vector_id: MET-VEC-0074
+    vector_name: 1880 Founding of the Edmonton Bulletin by Frank Oliver — Anti-Metis Press & Land Influence
+    historical_date: '1880-12-06'
+    year_start: 1880
+    year_end: 1911
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: Frank Oliver (later MP for Alberta/Edmonton and Laurier's Minister of the Interior 1905-1911) launched the
+      Edmonton Bulletin in December 1880, becoming an influential voice promoting settler colonization, dispossession of nearby
+      Papaschase Reserve, and later presiding as Minister of the Interior over key late-stage Half-Breed scrip and Dominion
+      Lands administration.
+    actors_implicated:
+    - Frank Oliver
+    - Edmonton Bulletin
+    - Department of the Interior
+    - Papaschase Cree & Metis
+    follow_the_money: Combined newspaper influence, town-site land interests, and later Cabinet control over western Dominion
+      Lands disposal.
+    motive_and_quid_pro_quo: Advance rapid European-Canadian agrarian/urban development and real-estate appreciation around
+      Edmonton.
+    beneficiaries_and_dispossessed: 'Winners: Edmonton settler/speculator elites; later overlapped with the 1905-1911 Interior
+      Ministry era of unchecked scrip transfers.'
+    primary_source: Edmonton Bulletin Archives (1880-1911); LAC RG 15 Oliver-era files
+    corroborating_sources:
+    - Dictionary of Canadian Biography (Frank Oliver)
+    source_families:
+    - press_archive
+    - government_archive
+    bluebook_mcgill_citation: Edmonton Bulletin (1880-1911); Dictionary of Canadian Biography [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0073
+    - MET-VEC-0116
+    - MET-VEC-0117
+    - MET-VEC-0124
+    - MET-VEC-0133
+    source_artifact_id: MET-ALT-039
+    traceability_tier: 1
+    source_artifact_hash: 2c022130f55852b97766bd2e4e9c4bc41eac7954f92c15ff9c22c784a626ae2a
+    source_artifact_file: MET-ALT-039_dcb_biography_frank_oliver_edmonton_bulletin.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a5729636b6703b12aa4e7f2412c4ab4c0082f29d636938ffacb73229a9780070
+  - vector_id: MET-VEC-0075
+    vector_name: 1878-1880 Macdonald's National Policy — Tariffs, Settlement & Railway Integration
+    historical_date: 1878-1879
+    year_start: 1878
+    year_end: 1880
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: 'Returning to office in 1878, Sir John A. Macdonald implemented the ''National Policy'': protective manufacturing
+      tariffs, mass Prairie immigration, and accelerated transcontinental rail construction. Western Canada was explicitly
+      engineered as an agricultural raw-material colony exporting grain east via monopolistic railways while purchasing protected
+      eastern manufactures.'
+    actors_implicated:
+    - Sir John A. Macdonald
+    - Sir Leonard Tilley
+    - Sir Charles Tupper
+    - Montreal/Toronto Manufacturers
+    - Chartered Banks
+    follow_the_money: Customs tariffs generated core federal tax revenue underwriting CPR cash subsidies and bond guarantees.
+    motive_and_quid_pro_quo: Build a unified east-west economic empire insulating Canadian banks and manufacturers from U.S.
+      competition.
+    beneficiaries_and_dispossessed: 'Winners: central Canadian industrialists, Montreal banks, railway promoters. Dispossessed:
+      western Indigenous/Metis polities treated as impediments to freight-generating wheat monoculture.'
+    primary_source: Customs Tariff Act, 1879, 42 Vict., c. 15 (Can.); House of Commons Debates (1878-79)
+    corroborating_sources:
+    - Economic history literature
+    source_families:
+    - statutory_text
+    - parliamentary_legislation
+    bluebook_mcgill_citation: Customs Tariff Act, 1879, 42 Vict., c. 15 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0062
+    - MET-VEC-0081
+    - MET-VEC-0083
+    - MET-VEC-0084
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bd41bb390ffe46d0c63835153d8d09fa750d95903ceef2f2ee59f012d4fae58c
+  - vector_id: MET-VEC-0076
+    vector_name: 1879 Dominion Lands Act Consolidation (42 Vict., c. 31, s. 125) — Scrip Extended West
+    historical_date: '1879-05-15'
+    year_start: 1879
+    year_end: 1879
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Scrip Commissions & Land Speculation Syndicates
+    description: Section 125(e) of the consolidated Dominion Lands Act, 1879 formally empowered the Governor in Council to
+      'satisfy any claims existing in connection with the extinguishment of the Indian title, preferred by half-breeds resident
+      in the North-West Territories outside the limits of Manitoba' — providing the statutory basis for all post-1885 travelling
+      scrip commissions while granting zero statutory mandate for collective Metis reserves.
+    actors_implicated:
+    - Parliament of Canada
+    - Department of the Interior
+    - Privy Council of Canada
+    - North-West Metis
+    follow_the_money: Statutory hook authorizing millions of acres/dollars of individual assignable scrip over 1885-1921 —
+      aggregate exact total PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Keep western title extinguishment strictly within executive Cabinet discretion (Orders-in-Council),
+      avoiding parliamentary debate or treaty negotiations.
+    beneficiaries_and_dispossessed: 'Winners: Cabinet flexibility, railway/settlement title certainty, and future scrip speculators.
+      Losers: North-West Metis denied collective land rights despite petitions since 1873.'
+    primary_source: Dominion Lands Act, 1879, 42 Vict., c. 31, s. 125(e) (Can.)
+    corroborating_sources:
+    - LAC RG 15; Senate APPA Portal (MET-SRC-024)
+    source_families:
+    - statutory_text
+    - government_archive
+    bluebook_mcgill_citation: Dominion Lands Act, 1879, 42 Vict., c. 31, s. 125(e) (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0003
+    - MET-VEC-0062
+    - MET-VEC-0065
+    - MET-VEC-0068
+    - MET-VEC-0077
+    - MET-VEC-0102
+    source_artifact_id: MET-TXT-028
+    traceability_tier: 1
+    source_artifact_hash: 732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9
+    source_artifact_file: MET-TXT-028_regulationsforsu00cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-025: f355c1c647fbd89eb5031ca925c183f930bd4ee0848b2eb614580a9246efb0b4
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0eace55e22476fed705b76f587f1ea6a07ab1dc87366e3932ff5c75975a235d2
+  - vector_id: MET-VEC-0077
+    vector_name: 1879-1883 Red River / Qu'Appelle / Cypress Hills Displaced Metis Petitions
+    historical_date: 1879-1883
+    year_start: 1879
+    year_end: 1883
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Metis Governance, Resistance & Treaties
+    description: Hundreds of Metis families at Qu'Appelle, Cypress Hills, Prince Albert, St. Laurent, Duck Lake, and St. Albert
+      repeatedly petitioned Ottawa between 1878 and 1884 asking for survey recognition of river lots, free timber/hay access,
+      scrip equity matching Manitoba, and political representation — petitions left unanswered or buried in Interior Ministry
+      files until armed crisis erupted in 1885.
+    actors_implicated:
+    - Gabriel Dumont
+    - Charles Nolin
+    - Maxime Lepine
+    - William Henry Jackson (Honoré Jaxon)
+    - Fr. Alexis Andre
+    - Sir John A. Macdonald
+    - David Macpherson
+    follow_the_money: Zero compensation awarded in response to 6+ years of documented petitions prior to March 1885.
+    motive_and_quid_pro_quo: Interior Ministry sought to delay scrip administration until after railway routes and prime land
+      patents were locked up.
+    beneficiaries_and_dispossessed: Direct documentary proof of peaceful exhaustion of administrative remedies prior to 1885
+      — undermining Ottawa's 'sudden rebellion' narrative.
+    primary_source: Sessional Papers of Canada (1885, Return No. 116) — Copies of Petitions from the North-West
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - parliamentary_legislation
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: Canada, Sessional Papers, 1885, Return No. 116 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0063
+    - MET-VEC-0076
+    - MET-VEC-0086
+    - MET-VEC-0087
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 97f5e2c9887b12cff23aca60023fa48f803e27ea5798e3610b3f2f77c8c767fe
+  - vector_id: MET-VEC-0078
+    vector_name: 1878-1880 Interlocking Bank of Montreal–St. Paul Railway Coup (Stephens, Smith, Hill, Kittson)
+    historical_date: 1878-1880
+    year_start: 1878
+    year_end: 1880
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: Using Bank of Montreal President George Stephen's institutional leverage and Donald A. Smith's HBC/inside
+      wealth, alongside James J. Hill and Norman Kittson (former Pembina trader), the 'Associates' acquired defaulted St.
+      Paul & Pacific railroad bonds from Dutch bondholders at steep discounts, rebranded as the St. Paul, Minneapolis & Manitoba
+      Railway, and reaped massive windfall profits — amassing the exact capital war-chest used to launch the 1880-81 CPR syndicate.
+    actors_implicated:
+    - George Stephen (Lord Mount Stephen)
+    - Donald A. Smith (Lord Strathcona)
+    - James J. Hill
+    - Norman Kittson
+    - Richard B. Angus
+    - Bank of Montreal
+    - St. Paul, Minneapolis & Manitoba Railway
+    follow_the_money: Massive capital gains from distressed bond buyout; exact net profit UNQUANTIFIED — PENDING_PRIMARY_SOURCE
+      (verify archival BMO/Hill papers).
+    motive_and_quid_pro_quo: Leverage Montreal banking liquidity and HBC/Pembina intelligence to monopolize Red River rail
+      freight corridors.
+    beneficiaries_and_dispossessed: 'Winners: Stephen, Smith, Hill, Angus, Kittson — the core oligarchy that pivoted seamlessly
+      to claim Canada''s 1881 CPR subsidy and 25M-acre land grant.'
+    primary_source: Bank of Montreal Historical Records; James J. Hill Papers (Minnesota Historical Society)
+    corroborating_sources:
+    - Dictionary of Canadian Biography (Stephen, Smith, Angus)
+    source_families:
+    - corporate_financial
+    - secondary_historiography
+    bluebook_mcgill_citation: James J. Hill Papers & Bank of Montreal Minutes (1878-1881) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0051
+    - MET-VEC-0079
+    - MET-VEC-0081
+    - MET-VEC-0083
+    source_artifact_id: MET-ALT-038
+    traceability_tier: 1
+    source_artifact_hash: 7850b0fb629330818f86e0804c7c2f7ad19010c54e8ec9b9c915c0d89026b638
+    source_artifact_file: MET-ALT-038_dcb_biography_george_stephen_lord_mount_step.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-033
+    - MET-TXT-025
+    - MET-TXT-026
+    supporting_artifact_hashes:
+      MET-ALT-033: 66178580236043fa226556761b6491fdd4bbe429af9527620f75b1b971482c7e
+      MET-TXT-025: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
+      MET-TXT-026: 7646bc8ba86c3bed8178de39d3147532359390afeb2684ce4634c22f83f9755e
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 98bb0979bc1b5651639f4de55fe00542f8f13d44440ce4db1e3122f93952cb75
+  - vector_id: MET-VEC-0079
+    vector_name: 1878-1881 Bank of Montreal Revolving State-Finance Nexus
+    historical_date: 1878-1885
+    year_start: 1878
+    year_end: 1885
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: Serving simultaneously as Canada's de facto central bank / government fiscal agent, lender to the CPR syndicate,
+      and employer/board base for George Stephen, Donald A. Smith, Richard B. Angus, and Duncan McIntyre, the Bank of Montreal
+      bridged imperial London capital, Dominion borrowing, and private western land/rail accumulation — directly illustrating
+      Cluster A's state-finance-monopoly interlock.
+    actors_implicated:
+    - Bank of Montreal
+    - George Stephen
+    - Donald A. Smith
+    - Richard B. Angus
+    - Duncan McIntyre
+    - Dominion Finance Ministry
+    follow_the_money: Extended revolving credit facilities underwriting early CPR construction and Canadian federal loans;
+      exact peak balance UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Concentrate fiscal-agent privileges and western land-grant upside inside a tight Montreal banking
+      circle.
+    beneficiaries_and_dispossessed: 'Winners: Bank of Montreal shareholders and syndicate directors. Displaced: western Indigenous
+      economies converted into collateralized freight corridors.'
+    primary_source: Bank of Montreal Annual Reports (1878-1886); NBER/economic history literature
+    corroborating_sources:
+    - Dictionary of Canadian Biography
+    source_families:
+    - corporate_financial
+    - secondary_historiography
+    bluebook_mcgill_citation: Bank of Montreal, Annual Reports (1878-1886) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0078
+    - MET-VEC-0081
+    - MET-VEC-0083
+    - MET-VEC-0084
+    - MET-VEC-0108
+    source_artifact_id: MET-TXT-025
+    traceability_tier: 1
+    source_artifact_hash: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
+    source_artifact_file: MET-TXT-025_centenaryofbanko00bankuoft_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-033
+    - MET-ALT-038
+    supporting_artifact_hashes:
+      MET-ALT-033: 66178580236043fa226556761b6491fdd4bbe429af9527620f75b1b971482c7e
+      MET-ALT-038: 7850b0fb629330818f86e0804c7c2f7ad19010c54e8ec9b9c915c0d89026b638
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 38e7207a71f7d11e6b6cbcc81dc2d72a0c7c8206f9f78bb7fa5cb74ec88c8d0a
+  - vector_id: MET-VEC-0080
+    vector_name: 1879-1884 Colonization Companies Act & Preferential Speculator Reserves
+    historical_date: 1881-1883
+    year_start: 1881
+    year_end: 1883
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Dominion Lands, Homestead & Road Allowance
+    description: Under revised Dominion Lands regulations (1881-82), Ottawa leased or sold vast tracts (~millions of acres
+      — exact total PENDING_PRIMARY_SOURCE) to politically connected private 'colonization companies' (including the Prince
+      Albert Colonization Company and Temperance Colonization Society) at discounted rates ($2/acre installment structures),
+      reserving prime lands directly surrounding existing Metis settlements.
+    actors_implicated:
+    - Department of the Interior
+    - Prince Albert Colonization Company
+    - Temperance Colonization Society
+    - Conservative-Aligned Syndicates
+    follow_the_money: Discounted Crown land allocations contingent on nominal settler recruitment quotas — frequently defaulted
+      yet leveraged for speculative resale.
+    motive_and_quid_pro_quo: Attract partisan capital investment and accelerate Anglo-Protestant settlement blocks surrounding
+      Metis river lots.
+    beneficiaries_and_dispossessed: 'Winners: Eastern/British shareholders and partisan insiders. Losers: Metis occupants
+      unable to purchase adjacent expansion lands for their children.'
+    primary_source: Department of the Interior Annual Reports (1882-1886); Orders-in-Council
+    corroborating_sources:
+    - LAC RG 15 Colonization Company Files
+    source_families:
+    - government_archive
+    - corporate_financial
+    bluebook_mcgill_citation: Canada, Dept. of the Interior, Annual Reports 1882-1886 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0062
+    - MET-VEC-0063
+    - MET-VEC-0064
+    - MET-VEC-0087
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: fa4d4337a3e100ab8e3345e2397379291f512d93bb5258df5d2758d5f75e3e16
+  - vector_id: MET-VEC-0081
+    vector_name: 1880-10-21 Canadian Pacific Railway Syndicate Contract Signed
+    historical_date: '1880-10-21'
+    year_start: 1880
+    year_end: 1880
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Railways, CPR/CN & Corridor Dispossession
+    description: On October 21, 1880, the Macdonald Cabinet signed the transcontinental railway contract with George Stephen's
+      syndicate (Stephen, Duncan McIntyre, Richard B. Angus, James J. Hill, John S. Kennedy, Morton Rose & Co., Kohn Reinach
+      & Co. — with Donald A. Smith acting behind the scenes due to political optics). The syndicate received **$25,000,000
+      cash**, **25,000,000 acres** of alternating odd-numbered Prairie sections ('fairly fit for settlement'), completed government
+      rail lines, perpetual duty-free imports, tax exemptions, and a 20-year regional monopoly clause prohibiting rival lines
+      south to the U.S.
+    actors_implicated:
+    - George Stephen
+    - Donald A. Smith
+    - Richard B. Angus
+    - Duncan McIntyre
+    - James J. Hill
+    - John S. Kennedy
+    - Sir John A. Macdonald
+    - Sir Charles Tupper
+    follow_the_money: $25,000,000 CAD cash subsidy + 25,000,000 acres Prairie land grant + ~700 miles pre-built rail lines
+      + 20-year monopoly + property tax exemptions (historical contract terms; verify exact Act schedule!).
+    motive_and_quid_pro_quo: Fulfill British Columbia's Confederation promise and build an east-west extraction corridor while
+      rewarding Montreal/London/Paris/NY banking syndicate.
+    beneficiaries_and_dispossessed: 'Winners: CPR syndicate partners, Bank of Montreal, London/NY investment banks (Morton
+      Rose). Losers: Prairie Metis and First Nations whose unceded lands became the syndicate''s collateralized endowment.'
+    primary_source: Contract between Her Majesty and George Stephen et al., Oct. 21, 1880 (Schedule to 44 Vict., c. 1)
+    corroborating_sources:
+    - NBER historical analyses
+    - CPR Corporate Archives
+    source_families:
+    - statutory_text
+    - corporate_financial
+    bluebook_mcgill_citation: Canadian Pacific Railway Act, 1881, 44 Vict., c. 1, Schedule (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0051
+    - MET-VEC-0069
+    - MET-VEC-0075
+    - MET-VEC-0078
+    - MET-VEC-0079
+    - MET-VEC-0082
+    - MET-VEC-0083
+    - MET-VEC-0084
+    - MET-VEC-0087
+    - MET-VEC-0110
+    - MET-VEC-0209
+    source_artifact_id: MET-TXT-017
+    traceability_tier: 1
+    source_artifact_hash: bb7dc402cc9a2f0a2feed8420436386ff474ecb52b0a612d1c8247d5908eb431
+    source_artifact_file: MET-TXT-017_P001047_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-048
+    - MET-TXT-018
+    supporting_artifact_hashes:
+      MET-GAP-048: 3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621
+      MET-TXT-018: d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 0f6fcafe3c65b177bab6eb65417c6503ff97cf16b2200ea0ab3e6c288b46d19c
+  - vector_id: MET-VEC-0082
+    vector_name: 1881-1882 Southern Rerouting of CPR Mainline — Bypassing Battleford & Prince Albert
+    historical_date: 1881-1882
+    year_start: 1881
+    year_end: 1882
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Railways, CPR/CN & Corridor Dispossession
+    description: Abandoning Sandford Fleming's northern route through fertile parkland settlements (Battleford, Prince Albert,
+      Edmonton — closer to Metis hubs), the CPR syndicate abruptly rerouted the mainline far south through barren/drylands
+      (Regina, Moose Jaw, Medicine Hat, Calgary) to choke off U.S. competition and maximize undeveloped land-grant profits
+      (town-site speculation via Canada North-West Land Co.). This devastated northern Saskatchewan Metis property values
+      and transport economics.
+    actors_implicated:
+    - Canadian Pacific Railway
+    - George Stephen
+    - William Cornelius Van Horne
+    - Edgar Dewdney (Lt.-Gov. / Regina town-site conflict)
+    - Prince Albert & Batoche Metis
+    follow_the_money: Canada North-West Land Company acquired millions of CPR acres plus town-site stakes — e.g., Pile of
+      Bones / Regina (criticized publicly for Dewdney's personal real-estate conflict).
+    motive_and_quid_pro_quo: Maximize private town-site speculative upside and block Northern Pacific intrusion along the
+      49th parallel.
+    beneficiaries_and_dispossessed: 'Winners: CPR, Canada North-West Land Co., Regina insider investors. Losers: Prince Albert,
+      Battleford, and Batoche Metis settlements economically stranded.'
+    primary_source: Sessional Papers (1882-83) re CPR Route Change; Dictionary of Canadian Biography (Edgar Dewdney)
+    corroborating_sources:
+    - Canada North-West Land Co. Annual Reports
+    source_families:
+    - corporate_financial
+    - parliamentary_legislation
+    - secondary_historiography
+    bluebook_mcgill_citation: Canada, Sessional Papers (1882-1883), CPR Southern Route Returns [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0081
+    - MET-VEC-0083
+    - MET-VEC-0084
+    - MET-VEC-0086
+    source_artifact_id: MET-TXT-018
+    traceability_tier: 1
+    source_artifact_hash: d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168
+    source_artifact_file: MET-TXT-018_cihm_14535_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-017
+    supporting_artifact_hashes:
+      MET-TXT-017: bb7dc402cc9a2f0a2feed8420436386ff474ecb52b0a612d1c8247d5908eb431
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8060e26121e52469f4b30f7a7e12e55b589b0fc58827daa40f65b55759d3e9e1
+  - vector_id: MET-VEC-0083
+    vector_name: 1881-02-15 Canadian Pacific Railway Act (44 Vict., c. 1) — Parliamentary Fast-Track Charter
+    historical_date: '1881-02-15'
+    year_start: 1881
+    year_end: 1881
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Legislation & Omnibus Statutes
+    description: Parliament ratified the CPR syndicate contract via 44 Vict., c. 1 (Feb 15, 1881) in a landmark legislative
+      fast-track overriding competing Canadian bids, enshrining the $25M cash + 25M-acre grant, 20-year regional monopoly
+      clause, perpetual tax immunity on lands until sold/occupied for 20 years, and expropriation powers — directly paralleling
+      Bill C-39's 2026 omnibus statutory acceleration for modern infrastructure corridors.
+    actors_implicated:
+    - Parliament of Canada
+    - Sir John A. Macdonald
+    - Canadian Pacific Railway
+    - George Stephen
+    - Donald A. Smith
+    - HBC Interlock
+    follow_the_money: $25,000,000 CAD + 25,000,000 acres + tax-exemption subsidy (exact present value UNQUANTIFIED — PENDING_PRIMARY_SOURCE).
+    motive_and_quid_pro_quo: Guarantee private capital profitability through sovereign risk absorption and extraordinary statutory
+      privileges.
+    beneficiaries_and_dispossessed: 'Winners: CPR shareholders, BMO, HBC (adjacent Secs. 8/26 soared in value as CPR arrived).
+      Dispossessed: Prairie Metis and First Nations bearing uncompensated territorial loss.'
+    primary_source: An Act Respecting the Canadian Pacific Railway, 1881, 44 Vict., c. 1 (Can.)
+    corroborating_sources:
+    - Bill C-39 Genealogy Compendium
+    source_families:
+    - statutory_text
+    - corporate_financial
+    - parliamentary_legislation
+    bluebook_mcgill_citation: Canadian Pacific Railway Act, 1881, 44 Vict., c. 1 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0045
+    - MET-VEC-0051
+    - MET-VEC-0069
+    - MET-VEC-0075
+    - MET-VEC-0078
+    - MET-VEC-0079
+    - MET-VEC-0081
+    - MET-VEC-0082
+    - MET-VEC-0084
+    - MET-VEC-0087
+    - MET-VEC-0092
+    - MET-VEC-0110
+    - MET-VEC-0209
+    - MET-VEC-0231
+    source_artifact_id: MET-GAP-048
+    traceability_tier: 1
+    source_artifact_hash: 3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621
+    source_artifact_file: MET-GAP-048_CPR_Act_1881_44_Vict_c1_Wikisource.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-017
+    - MET-TXT-018
+    supporting_artifact_hashes:
+      MET-TXT-017: bb7dc402cc9a2f0a2feed8420436386ff474ecb52b0a612d1c8247d5908eb431
+      MET-TXT-018: d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b57e64bfd339b9772e2b0a30f70f8a5bb07590ae89dd169571952cf5f5173bdd
+  - vector_id: MET-VEC-0084
+    vector_name: 1882 Canada North-West Land Company & HBC–CPR Land Cartel
+    historical_date: '1882'
+    year_start: 1882
+    year_end: 1900
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Corporate, Banking & Railway Extraction
+    description: British/Montreal investors overlapping with CPR and HBC leadership created the Canada North-West Land Company
+      (1882) to purchase 5,000,000 acres of CPR grant land alongside HBC town-site partnerships (Regina, Moose Jaw, Brandon,
+      Calgary), transforming Indigenous/Metis plains into an integrated Anglo-Canadian real-estate syndicate.
+    actors_implicated:
+    - Canada North-West Land Company
+    - Canadian Pacific Railway
+    - Hudson's Bay Company
+    - Donald A. Smith
+    - George Stephen
+    - Richard B. Angus
+    follow_the_money: Contracted purchase of up to 5M CPR grant acres (adjusted downward after 1883-84 land-boom slowdown
+      — verify exact final acreage PENDING_PRIMARY_SOURCE).
+    motive_and_quid_pro_quo: Monetize land-value uplift generated by Dominion-subsidized rail lines and immigration.
+    beneficiaries_and_dispossessed: 'Winners: London/Montreal real-estate shareholders and corporate insiders. Displaced:
+      Indigenous/Metis communities locked out of urban/rail town-site equity.'
+    primary_source: Canada North-West Land Company Prospectuses & Annual Reports (Archives of Manitoba)
+    corroborating_sources:
+    - CPR Archives
+    source_families:
+    - corporate_financial
+    - provincial_archive
+    bluebook_mcgill_citation: Canada North-West Land Co., Annual Reports (1882-1890) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0075
+    - MET-VEC-0079
+    - MET-VEC-0081
+    - MET-VEC-0082
+    - MET-VEC-0083
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 651a4dedeb849c18f8f2ef95522543337b4be49edf715627df106b178b6b20b2
+  - vector_id: MET-VEC-0085
+    vector_name: 1878-1885 Lawrence Clarke — HBC Chief Factor, Magistrate & Provocateur
+    historical_date: 1878-1885
+    year_start: 1878
+    year_end: 1885
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Corporate, Banking & Railway Extraction
+    description: As HBC Chief Factor at Fort Carlton, Territorial Council member, and local magistrate, Lawrence Clarke wielded
+      dual corporate and state authority across the Saskatchewan district. He substituted scrip-cash wages with HBC store
+      chits, inflated freight-contract rates, opposed the St. Laurent Council, and returned from Ottawa in March 1885 spreading
+      inflammatory claims that Ottawa was sending 500 NWMP to arrest Riel — precipitating the Duck Lake clash.
+    actors_implicated:
+    - Lawrence Clarke
+    - Hudson's Bay Company
+    - North-West Council
+    - Gabriel Dumont
+    - Louis Riel
+    - Fort Carlton Metis
+    follow_the_money: Controlled regional freighting wages and HBC retail credit monopolies across the Saskatchewan district.
+    motive_and_quid_pro_quo: Preserve HBC regional authority and suppress rival Metis political organization (and allegedly
+      deflect scrutiny from local grievances/elections).
+    beneficiaries_and_dispossessed: Direct catalyst of armed outbreak at Duck Lake (March 26, 1885); historians cite Clarke's
+      escalation extensively.
+    primary_source: Dictionary of Canadian Biography (Lawrence Clarke); HBC Archives (MET-SRC-027)
+    corroborating_sources:
+    - Gabriel Dumont Institute
+    - Beal & Macleod, Prairie Fire
+    source_families:
+    - corporate_financial
+    - metis_governance
+    - secondary_historiography
+    bluebook_mcgill_citation: Dictionary of Canadian Biography, s.v. 'Clarke, Lawrence' [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0067
+    - MET-VEC-0086
+    - MET-VEC-0090
+    source_artifact_id: MET-ALT-034
+    traceability_tier: 1
+    source_artifact_hash: 91f7cfc7e13183c2fb546fbfd9ed2a20ab5d9a86b784c3f797a840a04652937f
+    source_artifact_file: MET-ALT-034_dcb_biography_lawrence_clarke_hbc_chief_fact.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-027
+    supporting_artifact_hashes:
+      MET-SRC-027: 8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 5c7e18b06688c4b10dbed62098cbff53c3401e0110c5261a61558b4244e72e6a
+  - vector_id: MET-VEC-0086
+    vector_name: 1884-06 Return of Louis Riel from Montana & Unified Constitutional Petitioning
+    historical_date: 1884-06 to 1884-12
+    year_start: 1884
+    year_end: 1884
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Metis Governance, Resistance & Treaties
+    description: In June 1884 a Metis delegation (Gabriel Dumont, James Isbister, Moise Ouellette, Michel Dumas) travelled
+      to Sun River, Montana to recruit Louis Riel — now an exiled U.S. citizen teaching school — to draft a unified constitutional
+      petition combining Metis river-lot claims, First Nations treaty-compliance complaints, and settler tariff/representation
+      demands (Dec 16, 1884 Petition to Ottawa).
+    actors_implicated:
+    - Louis Riel
+    - Gabriel Dumont
+    - James Isbister
+    - Moise Ouellette
+    - Michel Dumas
+    - William Henry Jackson
+    - Saskatchewan Settlers
+    follow_the_money: Petition requested federal provincial status, public-lands parity, responsible government, and immediate
+      settlement of Metis river-lot claims.
+    motive_and_quid_pro_quo: Pursue peaceful parliamentary redress uniting Metis, First Nations, and aggrieved white settlers
+      against Ottawa indifference.
+    beneficiaries_and_dispossessed: Macdonald acknowledged receipt only by authorizing an inquiry commission in early 1885
+      — too late to avert armed confrontation triggered by Clarke/NWMP rumors.
+    primary_source: Petition of the Inhabitants of the District of Lorne (Dec. 16, 1884), LAC
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - metis_governance
+    - provincial_archive
+    bluebook_mcgill_citation: Petition of the Inhabitants of the District of Lorne (Dec. 16, 1884), Sessional Papers 1885
+      [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0063
+    - MET-VEC-0067
+    - MET-VEC-0077
+    - MET-VEC-0082
+    - MET-VEC-0085
+    - MET-VEC-0087
+    - MET-VEC-0088
+    - MET-VEC-0089
+    source_artifact_id: MET-ALT-036
+    traceability_tier: 1
+    source_artifact_hash: 6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90
+    source_artifact_file: MET-ALT-036_dcb_biography_louis_riel_red_river_batoche_l.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-028
+    supporting_artifact_hashes:
+      MET-SRC-028: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bfac452befb6ab81b38cd79a94b583a160343ffee8717198ebef0cf2b5045a77
+  - vector_id: MET-VEC-0087
+    vector_name: 1884-1885 CPR Financial Crisis — $22.5M Loan (1884) & Rescue Context
+    historical_date: 1884-02 to 1885-07
+    year_start: 1884
+    year_end: 1885
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Banking Syndicates, BMO & Montreal Capital
+    description: Teetering near bankruptcy with unfinished track north of Lake Superior, the CPR obtained an emergency **$22,500,000
+      federal loan** in Feb 1884 (47 Vict., c. 1) and sought further bailout authority in early 1885 — which Parliament hesitated
+      to grant until the 1885 North-West Resistance broke out. Transporting Canadian troops west in days saved the CPR politically
+      and unlocked additional federal bond/loan guarantees in July 1885 (48-49 Vict., c. 57).
+    actors_implicated:
+    - George Stephen
+    - Donald A. Smith
+    - William Cornelius Van Horne
+    - Sir John A. Macdonald
+    - Bank of Montreal
+    - Parliament of Canada
+    follow_the_money: $22,500,000 emergency loan (1884) + $30M–$35M refinancing/bond package (1885 — verify exact statutory
+      figures in 48-49 Vict., c. 57; marked PENDING_PRIMARY_SOURCE).
+    motive_and_quid_pro_quo: 'Quid pro quo synergy: CPR saved Ottawa militarily; Ottawa saved CPR shareholders from insolvency
+      using sovereign credit.'
+    beneficiaries_and_dispossessed: 'Winners: CPR syndicate, Bank of Montreal, bondholders. Losers: Batoche Metis crushed
+      rapidly by rail-borne Militia.'
+    primary_source: 47 Vict., c. 1 (1884); 48-49 Vict., c. 57 (1885)
+    corroborating_sources:
+    - CPR Historical Archives
+    - Dictionary of Canadian Biography
+    source_families:
+    - statutory_text
+    - corporate_financial
+    bluebook_mcgill_citation: An Act to Amend the Act Respecting the CPR, 1884, 47 Vict., c. 1 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0063
+    - MET-VEC-0077
+    - MET-VEC-0080
+    - MET-VEC-0081
+    - MET-VEC-0083
+    - MET-VEC-0086
+    - MET-VEC-0092
+    source_artifact_id: MET-TXT-026
+    traceability_tier: 1
+    source_artifact_hash: 7646bc8ba86c3bed8178de39d3147532359390afeb2684ce4634c22f83f9755e
+    source_artifact_file: MET-TXT-026_lifetimesoflords00pres_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-018
+    - MET-TXT-025
+    supporting_artifact_hashes:
+      MET-TXT-018: d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168
+      MET-TXT-025: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b36feb26d7e11e31e7dd9ec36f9ac6fec3c7eef96eb8eefd1688ffab908969cb
+  - vector_id: MET-VEC-0088
+    vector_name: 1884-1885 Cree & Assiniboine Diplomatic Alignment (Big Bear, Poundmaker & Treaty Grievances)
+    historical_date: 1884-1885
+    year_start: 1884
+    year_end: 1885
+    era: 'Era 6: Dominion Lands, Treaties, NWMP & CPR Axis (1872-1884)'
+    category: Metis Governance, Resistance & Treaties
+    description: Concurrent with Metis petitioning, Cree chiefs Mistahimaskwa (Big Bear) and Pitikwahanapiwiyin (Poundmaker)
+      convened inter-band councils demanding federal compliance with Treaty 6 starvation-relief and agricultural-assistance
+      clauses, resisting forced confinement on separate reserves. Federal officials falsely portrayed parallel First Nations
+      diplomacy as a coordinated armed conspiracy with Riel.
+    actors_implicated:
+    - Mistahimaskwa (Big Bear)
+    - Pitikwahanapiwiyin (Poundmaker)
+    - Department of Indian Affairs
+    - Edgar Dewdney
+    - Hayter Reed
+    - Louis Riel
+    follow_the_money: Withholding of promised Treaty 6 farm implements, cattle, and famine rations saved short-term Indian
+      Affairs budgets while exacerbating mortality.
+    motive_and_quid_pro_quo: Ottawa conflated separate Indigenous treaty protests with Metis resistance to justify military
+      suppression and post-1885 pass-system restrictions.
+    beneficiaries_and_dispossessed: 'Winners: federal coercive control over Prairie reserves. Losers: First Nations subjected
+      to imprisonment, starvation, and the Battleford executions.'
+    primary_source: LAC RG 10; Trial Transcripts of Big Bear & Poundmaker (1885)
+    corroborating_sources:
+    - Sessional Papers of Canada (1886)
+    source_families:
+    - government_archive
+    - judicial_docket
+    bluebook_mcgill_citation: R. v. Big Bear; R. v. Poundmaker (1885, Regina), Sessional Papers 1886 [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0070
+    - MET-VEC-0072
+    - MET-VEC-0086
+    - MET-VEC-0091
+    - MET-VEC-0094
+    - MET-VEC-0099
+    - MET-VEC-0101
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 93928543eb6cb1ff767738ead92e45ffa930878f91128398ed8904b9a8f79328
+  - vector_id: MET-VEC-0089
+    vector_name: 1885-03-19 Declaration of Provisional Government of Saskatchewan (Batoche)
+    historical_date: '1885-03-19'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Metis Governance, Resistance & Treaties
+    description: On March 19, 1885 at Batoche, Metis declared the Provisional Government of Saskatchewan (known as the Exovedate),
+      naming Louis Riel spiritual/political leader and Gabriel Dumont adjutant-general, asserting self-defense and unresolved
+      land/treaty rights after years of ignored petitions and rumors of imminent NWMP raids.
+    actors_implicated:
+    - Louis Riel
+    - Gabriel Dumont
+    - Philippe Garnot
+    - Exovedate Council
+    - Batoche Metis Community
+    follow_the_money: Requisitioned local supply stores under wartime necessity; subsequently charged as treasonous acts.
+    motive_and_quid_pro_quo: Establish defensive local governance mirroring 1869-70 Assiniboia to compel negotiation with
+      Ottawa.
+    beneficiaries_and_dispossessed: Provided legal pretext for Ottawa's full-scale military mobilization and high-treason
+      indictments.
+    primary_source: Exovedate Council Minutes (LAC / Batoche National Historic Site)
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - provincial_archive
+    - metis_governance
+    bluebook_mcgill_citation: Minutes of the Provisional Government of Saskatchewan (Mar.-May 1885) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
+      analog FRE 803(16)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0086
+    - MET-VEC-0090
+    - MET-VEC-0096
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 730c6c377a640902c0645dfd0bee73d67f0c101623774a19efc52e1e28675637
+  - vector_id: MET-VEC-0090
+    vector_name: 1885-03-26 Battle of Duck Lake — First Armed Engagement
+    historical_date: '1885-03-26'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: NWMP Superintendent Leif Crozier and Prince Albert volunteers marched toward Duck Lake to retrieve supplies;
+      parley collapsed into gunfire when Metis negotiators (Isidore Dumont and Assiyiy) were shot, triggering a 30-minute
+      battle in which 12 NWMP/volunteers and 5 Metis/Cree fighters died. Lawrence Clarke had goaded Crozier forward prior
+      to the clash.
+    actors_implicated:
+    - Supt. Leif Crozier
+    - Lawrence Clarke
+    - Gabriel Dumont
+    - Isidore Dumont
+    - North-West Mounted Police
+    - Prince Albert Volunteers
+    follow_the_money: Triggered immediate mobilization of ~5,000+ Canadian militia east to west.
+    motive_and_quid_pro_quo: Crozier feared losing face after Clarke's taunts; Metis blocked coercive seizure of community
+      stores.
+    beneficiaries_and_dispossessed: Escalated local grievance into full-scale federal war justifying CPR bailout and emergency
+      military appropriations.
+    primary_source: NWMP Commissioner Reports (1885); LAC RG 18
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - military_record
+    bluebook_mcgill_citation: Canada, NWMP Annual Report 1885, Sessional Papers [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0066
+    - MET-VEC-0085
+    - MET-VEC-0089
+    - MET-VEC-0091
+    - MET-VEC-0092
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 17f7a55b84abf068884df885fec162effbe391f471b0e5863a75f70dcb21c238
+  - vector_id: MET-VEC-0091
+    vector_name: 1885-04-02 Frog Lake Incident & Separate First Nations Crisis
+    historical_date: '1885-04-02'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Amid severe starvation and anger over abusive Indian Agent Thomas Quinn, warriors from Big Bear's band led
+      by Wandering Spirit (Kapapamahchakwew) killed Quinn and eight other non-Indigenous men at Frog Lake on April 2, 1885
+      (Big Bear attempted to restrain the attack). Ottawa exploited Frog Lake in eastern press to brand all Indigenous/Metis
+      resistance as atrocity.
+    actors_implicated:
+    - Wandering Spirit (Kapapamahchakwew)
+    - Mistahimaskwa (Big Bear)
+    - Indian Agent Thomas Quinn
+    - Department of Indian Affairs
+    follow_the_money: Zero relief reallocation; galvanized Parliament to vote emergency war credits.
+    motive_and_quid_pro_quo: Decades of starvation rations and humiliation under Indian Agent Quinn culminated in isolated
+      outbreak distinct from Riel's Exovedate command.
+    beneficiaries_and_dispossessed: Resulted in execution of Wandering Spirit and five other Cree men plus two Nakoda warriors
+      at Battleford (Nov 27, 1885).
+    primary_source: Trial Transcripts of Battleford (1885); LAC RG 13
+    corroborating_sources:
+    - Dictionary of Canadian Biography
+    source_families:
+    - judicial_docket
+    - government_archive
+    bluebook_mcgill_citation: R. v. Wandering Spirit (1885, Battleford) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0088
+    - MET-VEC-0090
+    - MET-VEC-0099
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: af6c511be56d0ec80ce7432c45790c982a26df78faed7316d7f51b4f7745eacf
+  - vector_id: MET-VEC-0092
+    vector_name: 1885-03 to 1885-04 Rapid CPR Troop Transport — Corporate-Military Integration
+    historical_date: 1885-03 to 1885-04
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Railways, CPR/CN & Corridor Dispossession
+    description: CPR General Manager William Cornelius Van Horne promised Ottawa troops could cross incomplete gaps north
+      of Lake Superior in ~10 days; moving thousands of Canadian Militia from Ontario/Quebec to Qu'Appelle in roughly nine
+      days demonstrated the railway's coercive geopolitical value — directly unlocking the parliamentary bailout saving the
+      CPR from bankruptcy in summer 1885.
+    actors_implicated:
+    - William Cornelius Van Horne
+    - George Stephen
+    - Sir John A. Macdonald
+    - Maj.-Gen. Frederick Middleton
+    - Canadian Pacific Railway
+    - Canadian Militia
+    follow_the_money: Government compensated CPR for emergency troop transport while advancing refinancing legislation (48-49
+      Vict., c. 57).
+    motive_and_quid_pro_quo: Simultaneous state pacification and corporate solvency rescue.
+    beneficiaries_and_dispossessed: 'Winners: CPR syndicate and Dominion sovereignty. Losers: Batoche Metis overwhelmed by
+      rapid eastern troop concentration.'
+    primary_source: Dept. of Militia Report (1886); CPR Archives
+    corroborating_sources:
+    - 48-49 Vict., c. 57 (1885)
+    source_families:
+    - military_record
+    - corporate_financial
+    - statutory_text
+    bluebook_mcgill_citation: Canadian Pacific Railway Loan Act, 1885, 48-49 Vict., c. 57 (Can.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
+      FRE 201
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0083
+    - MET-VEC-0087
+    - MET-VEC-0090
+    - MET-VEC-0093
+    - MET-VEC-0094
+    - MET-VEC-0095
+    - MET-VEC-0096
+    source_artifact_id: MET-TXT-010
+    traceability_tier: 1
+    source_artifact_hash: 6135e15cbad8fbf31de7a513ccf903be5f29aaddbf88b94fa68d4f7e0ae97bff
+    source_artifact_file: MET-TXT-010_P001470_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-003
+    supporting_artifact_hashes:
+      MET-TXT-003: cb0d459e70a1e1c5271a7a18d4628c806e1a680700cabf62ff08d584a344521c
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 4dff4fd9eef62a87dac66ff233b713b2fb93996d6a043ee4b0f10052fff3f007
+  - vector_id: MET-VEC-0093
+    vector_name: 1885-04-24 Battle of Tourond's Coulee / Fish Creek
+    historical_date: '1885-04-24'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Gabriel Dumont and roughly 130–150 Metis and Dakota/First Nations defenders ambushed Maj.-Gen. Middleton's
+      ~900-man column at Tourond's Coulee (Fish Creek), halting the federal advance toward Batoche for two weeks through superior
+      prairie-terrain tactics and rifle pits.
+    actors_implicated:
+    - Gabriel Dumont
+    - Maj.-Gen. Frederick Middleton
+    - Batoche Metis Defenders
+    - Canadian Militia
+    follow_the_money: Delayed federal campaign, increasing militia supply/transport expenditures.
+    motive_and_quid_pro_quo: Defensive ambush protecting Batoche families and forcing federal negotiation pause.
+    beneficiaries_and_dispossessed: Demonstrated high tactical discipline of Metis defensive forces; bought two weeks before
+      Gatling-gun assault on Batoche.
+    primary_source: Middleton Despatches (1885-86); Gabriel Dumont Memoir (1888/1903)
+    corroborating_sources:
+    - Parks Canada / Gabriel Dumont Institute
+    source_families:
+    - military_record
+    - metis_governance
+    bluebook_mcgill_citation: Middleton, Suppression of the Rebellion (1886); Gabriel Dumont Memoir [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0092
+    - MET-VEC-0095
+    - MET-VEC-0096
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 377e83999580c4750f892d3a129e71c1de82621f7740de030572b3e1c0d4226d
+  - vector_id: MET-VEC-0094
+    vector_name: 1885-05-02 Battle of Cut Knife Hill — Restraint by Poundmaker
+    historical_date: '1885-05-02'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Lt.-Col. William Otter launched an unauthorized surprise attack on Poundmaker's Cree and Assiniboine camp
+      at Cut Knife Hill (using Gatling gun and artillery). Cree/Assiniboine defenders routed the column; Poundmaker famously
+      restrained warriors from pursuing and slaughtering the retreating soldiers — yet was nonetheless convicted of treason-felony
+      and imprisoned (exonerated posthumously by PM Trudeau in 2019).
+    actors_implicated:
+    - Pitikwahanapiwiyin (Poundmaker)
+    - Fine Day (Kamisackis)
+    - Lt.-Col. William Otter
+    - Cree & Assiniboine Defenders
+    follow_the_money: Post-conviction deprivation of leadership, liberty, and health (Poundmaker died months after 1886 release).
+    motive_and_quid_pro_quo: Military deterrence and punishment of independent treaty-advocacy leadership.
+    beneficiaries_and_dispossessed: 'Winners: Ottawa coercive narrative. Posthumous exoneration (May 23, 2019) confirmed miscarriage
+      of justice.'
+    primary_source: Otter Official Report (1885); R. v. Poundmaker (1885); 2019 Prime Ministerial Exoneration
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan
+    source_families:
+    - military_record
+    - judicial_docket
+    - government_archive
+    bluebook_mcgill_citation: R. v. Poundmaker (1885, Regina) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0088
+    - MET-VEC-0092
+    - MET-VEC-0099
+    source_artifact_id: null
+    traceability_tier: 1
+    source_artifact_hash: null
+    source_artifact_file: null
+    status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 18d853d890b2f4beea3003a8aaa7fbc363e0ed39f2a2e4190825c1507549b383
+  - vector_id: MET-VEC-0095
+    vector_name: 1885-05-09 to 1885-05-12 Battle of Batoche — Gatling Gun & Scorched-Earth Destruction
+    historical_date: 1885-05-09 to 1885-05-12
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: Over four days (May 9–12, 1885), ~850–900 Canadian Militia equipped with artillery and a U.S.-loaned Gatling
+      gun operated by Capt. Arthur 'Gat' Howard assaulted roughly 200–300 depleted Metis defenders holding rifle pits at Batoche.
+      After defenders ran out of ammunition (firing nails and pebbles), troops overran the village, burning homes, destroying
+      barns/food stores, looting personal property, and forcing families into homelessness.
+    actors_implicated:
+    - Maj.-Gen. Frederick Middleton
+    - Capt. Arthur Howard (Gatling Gun)
+    - Gabriel Dumont
+    - Louis Riel
+    - Batoche Metis Civilians
+    follow_the_money: Severe civilian property loss across South Saskatchewan Metis farms — Rebellion Losses Commission denied
+      claims from alleged 'disloyal' families; aggregate loss UNQUANTIFIED — PENDING_PRIMARY_SOURCE.
+    motive_and_quid_pro_quo: Decisive military crushing of armed Metis autonomy and confiscation/destruction of community
+      economic base.
+    beneficiaries_and_dispossessed: 'Winners: Dominion military/corporate nexus. Dispossessed: Batoche community pushed into
+      generational poverty and diaspora.'
+    primary_source: Middleton Official Report (1886); Rebellion Losses Commission Records (LAC RG 15)
+    corroborating_sources:
+    - Parks Canada Batoche NHS
+    - Gabriel Dumont Institute
+    source_families:
+    - military_record
+    - government_archive
+    - metis_governance
+    bluebook_mcgill_citation: LAC RG 15, North-West Rebellion Losses Commission (1886-1887) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0092
+    - MET-VEC-0093
+    - MET-VEC-0096
+    - MET-VEC-0100
+    source_artifact_id: MET-TXT-003
+    traceability_tier: 1
+    source_artifact_hash: cb0d459e70a1e1c5271a7a18d4628c806e1a680700cabf62ff08d584a344521c
+    source_artifact_file: MET-TXT-003_cihm_50982_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-037
+    - MET-TXT-029
+    supporting_artifact_hashes:
+      MET-ALT-037: 706f652563b1ed8bda530226602897b468815dedb47e06c1da4c90760800ea9c
+      MET-TXT-029: 5d2ec40d1cbe5e89a0698db48af46daaa174e546e76d4f12ba4b37d69b3ddb97
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: a24b8900f422a6489ef8e0833dd4f351c142fffd746cfb5adfdd9bb4e5fecf01
+  - vector_id: MET-VEC-0096
+    vector_name: 1885-05-15 Surrender of Louis Riel & Exile of Gabriel Dumont
+    historical_date: '1885-05-15'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Metis Governance, Resistance & Treaties
+    description: Louis Riel surrendered voluntarily to Canadian scouts on May 15, 1885 believing a public trial would expose
+      Ottawa's decade of neglect; Gabriel Dumont refused surrender and escaped south to Montana, later performing in Buffalo
+      Bill's Wild West show while advocating Metis rights before returning under 1886 amnesty.
+    actors_implicated:
+    - Louis Riel
+    - Gabriel Dumont
+    - Maj.-Gen. Frederick Middleton
+    - Canadian Scouts
+    follow_the_money: Disrupted Riel's hope for political forum as Crown steered prosecution into narrow criminal treason
+      venue.
+    motive_and_quid_pro_quo: Riel sought judicial record exposing federal breach; Ottawa sought rapid exemplary conviction.
+    beneficiaries_and_dispossessed: Outcome shifted venue to Regina stipendiary magistrate court rather than Manitoba Queen's
+      Bench with bilingual jury.
+    primary_source: LAC RG 13 Department of Justice Files; Dumont Memoirs
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - judicial_docket
+    - metis_governance
+    bluebook_mcgill_citation: LAC, RG 13, Series A-2, Riel Prosecution Files (1885) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0089
+    - MET-VEC-0092
+    - MET-VEC-0093
+    - MET-VEC-0095
+    - MET-VEC-0097
+    source_artifact_id: MET-ALT-036
+    traceability_tier: 1
+    source_artifact_hash: 6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90
+    source_artifact_file: MET-ALT-036_dcb_biography_louis_riel_red_river_batoche_l.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-037
+    - MET-SRC-028
+    supporting_artifact_hashes:
+      MET-ALT-037: 706f652563b1ed8bda530226602897b468815dedb47e06c1da4c90760800ea9c
+      MET-SRC-028: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 516fd01dfd0341d178f3bc03fb8dba7c12e2648a63cef13127556e1467b4d36c
+  - vector_id: MET-VEC-0097
+    vector_name: 1885-07 Trial of Louis Riel — Venue Manipulation, All-White Protestant Jury & Ancient Statute
+    historical_date: 1885-07-20 to 1885-08-01
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Judicial Precedents & Treason Trials
+    description: Charged under the medieval English Treason Act, 1351 (25 Edw. 3, Stat. 5, c. 2) — avoiding trial in Manitoba
+      before a bilingual 12-person jury — Louis Riel was tried in Regina (North-West Territories) before Stipendiary Magistrate
+      Hugh Richardson and a six-man all-English-speaking Protestant jury (no Metis, no Francophones, no Catholics). Defense
+      counsel Francois-Xavier Lemieux and Charles Fitzpatrick (later Chief Justice of Canada!) raised an insanity defense
+      over Riel's fierce objection; the jury convicted Riel on August 1, 1885 WITH a unanimous recommendation for mercy.
+    actors_implicated:
+    - Louis Riel
+    - Magistrate Hugh Richardson
+    - Charles Fitzpatrick
+    - Francois-Xavier Lemieux
+    - Christopher Robinson (Crown)
+    - B.B. Osler (Crown)
+    - Sir John A. Macdonald
+    follow_the_money: Zero fiscal redress for land grievances admitted into jury consideration; counsel defense funded by
+      Quebec sympathizers.
+    motive_and_quid_pro_quo: Ottawa chose Regina NWT venue expressly to eliminate bilingual jury rights and secure a conviction.
+    beneficiaries_and_dispossessed: 'Notable career arc: Crown/defense lawyers rose to pinnacle of Canadian judiciary (Fitzpatrick
+      → Chief Justice of Canada; Lemieux → Chief Justice of Quebec Superior Court).'
+    primary_source: The Queen v. Louis Riel, Trial Transcripts (1885, Sessional Papers 1886, No. 43)
+    corroborating_sources:
+    - Famous-Trials / University of Saskatchewan Archives
+    source_families:
+    - judicial_docket
+    - parliamentary_legislation
+    - government_archive
+    bluebook_mcgill_citation: R. v. Riel (1885), 1 Terr. L.R. 23, aff'd 10 A.C. 675 (P.C.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0096
+    - MET-VEC-0098
+    - MET-VEC-0100
+    source_artifact_id: MET-TXT-001
+    traceability_tier: 1
+    source_artifact_hash: 5189e52f9d56e83aed2bc089b2d4ba700f1b466f809124f6a0117010efe82d42
+    source_artifact_file: MET-TXT-001_queenvslouisriel00riel_1_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-027
+    - MET-GAP-026
+    - MET-TXT-029
+    supporting_artifact_hashes:
+      MET-ALT-027: 6fd3278d1749e01e75318f598fb9cb0b6c6870f94fc123fa74cac79614405abb
+      MET-GAP-026: 731eaab945cef3e4b8f5dd310e0d8817c648d838625758e567885bb9037b0216
+      MET-TXT-029: 5d2ec40d1cbe5e89a0698db48af46daaa174e546e76d4f12ba4b37d69b3ddb97
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 8e66aff29b5e9ad25fd91c29a1f62ec9b54e2c016376a0fa4e756f0eae038da5
+  - vector_id: MET-VEC-0098
+    vector_name: 1885-11-16 Execution of Louis Riel — Rejection of Mercy Recommendation
+    historical_date: '1885-11-16'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Judicial Precedents & Treason Trials
+    description: After appeals failed before the Manitoba Court of Queen's Bench and the Judicial Committee of the Privy Council
+      refused leave (Sept-Oct 1885), and after a questionable medical panel review ordered by Macdonald's Cabinet (ignoring
+      conflicting sanity views), Prime Minister Macdonald declared 'He shall die though every dog in Quebec bark in his favour.'
+      Louis Riel was hanged at the NWMP barracks in Regina on November 16, 1885, ignoring the jury's unanimous mercy recommendation.
+    actors_implicated:
+    - Louis Riel
+    - Sir John A. Macdonald
+    - Privy Council (JCPC)
+    - Cabinet Medical Commission
+    - NWMP Regina Barracks
+    follow_the_money: Deepened federal-Quebec fracture while eliminating the single most prominent bilingual constitutional
+      advocate for Prairie Metis.
+    motive_and_quid_pro_quo: Macdonald prioritized holding Ontario Orange/Conservative voters over judicial mercy or Metis
+      reconciliation.
+    beneficiaries_and_dispossessed: Created enduring constitutional martyr figure; federal Parliament has still not passed
+      formal full exoneration statute (though 1992 resolution recognized him as Founder of Manitoba).
+    primary_source: JCPC Leave Refusal, Riel v. The Queen (1885), 10 App. Cas. 675 (P.C.); Cabinet Warrant
+    corroborating_sources:
+    - LAC RG 13; 1992 House of Commons Resolution
+    source_families:
+    - judicial_docket
+    - government_archive
+    - parliamentary_legislation
+    bluebook_mcgill_citation: Riel v. The Queen (1885), 10 App. Cas. 675 (P.C.) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0097
+    - MET-VEC-0099
+    - MET-VEC-0100
+    - MET-VEC-0173
+    source_artifact_id: MET-TXT-015
+    traceability_tier: 1
+    source_artifact_hash: 295001b99ef52f8696adbfa718f6127eb885894e15c44460e5c066ff58f83ef9
+    source_artifact_file: MET-TXT-015_ministersontrial00blak_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-036
+    - MET-TXT-001
+    supporting_artifact_hashes:
+      MET-ALT-036: 6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90
+      MET-TXT-001: 5189e52f9d56e83aed2bc089b2d4ba700f1b466f809124f6a0117010efe82d42
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: b350283fa9582f1af39d096d19dde6b7edb345ce2960eca94c64579d07d3de84
+  - vector_id: MET-VEC-0099
+    vector_name: 1885-11-27 Battleford Mass Execution — Eight First Nations Men Hanged
+    historical_date: '1885-11-27'
+    year_start: 1885
+    year_end: 1885
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Military, NWMP/RCMP & 1885 Suppression Apparatus
+    description: 'Eleven days after Riel''s hanging, Canada executed eight First Nations men simultaneously at Fort Battleford
+      on November 27, 1885 (six Cree and two Nakoda/Assiniboine: Wandering Spirit, Little Bear, Walking the Sky, Bad Arrow,
+      Miserable Man, Iron Body, Man Without Blood, and Round the Sky — verify exact anglicized/Indigenous spellings from LAC
+      RG 13), in the largest mass hanging in Canadian history. Local Indigenous children from nearby residential schools were
+      reportedly brought to witness the execution as state terror deterrence.'
+    actors_implicated:
+    - Wandering Spirit & 7 Co-Defendants
+    - Magistrate Charles Rouleau
+    - Sir John A. Macdonald
+    - Department of Indian Affairs
+    - NWMP
+    follow_the_money: State-funded spectacle deterrence consolidating federal control over Prairie reserves and residential-school
+      discipline.
+    motive_and_quid_pro_quo: Enforce absolute colonial submission across Treaty 4/6 communities by exemplary collective violence.
+    beneficiaries_and_dispossessed: Enduring trauma reinforcing residential-school coercion and the pass-system era.
+    primary_source: LAC RG 13 Battleford Execution Files; Parks Canada Fort Battleford NHS
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan (MET-SRC-028)
+    source_families:
+    - government_archive
+    - judicial_docket
+    - military_record
+    bluebook_mcgill_citation: LAC RG 13, Battleford Capital Cases (1885) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0088
+    - MET-VEC-0091
+    - MET-VEC-0094
+    - MET-VEC-0098
+    - MET-VEC-0101
+    source_artifact_id: MET-SRC-028
+    traceability_tier: 1
+    source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
+    source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: bc7b8470b483640f3b85a70a347fe3d53b33fe71120cc7f889ffdbaa5eed4715
+  - vector_id: MET-VEC-0100
+    vector_name: 1885-1886 Treason-Felony Convictions, Imprisonment & Exclusion from Rebellion Losses
+    historical_date: 1885-1886
+    year_start: 1885
+    year_end: 1886
+    era: 'Era 7: North-West Resistance, Batoche & 1885 Trials (1885-1886)'
+    category: Judicial Precedents & Treason Trials
+    description: Over 40 Metis and First Nations leaders (including Maxime Lepine, Albert Monkman, Philippe Garnot, Pierre
+      Parenteau, and others) received prison sentences at Stony Mountain Penitentiary ranging up to 7 years (some later pardoned
+      in 1886), while white agitators (e.g., Thomas Jackson) faced lighter treatment. Meanwhile, the Rebellion Losses Commission
+      compensated loyalist/merchant claimants while excluding Metis families suspected of resistance sympathy.
+    actors_implicated:
+    - Maxime Lepine
+    - Philippe Garnot
+    - Albert Monkman
+    - Stony Mountain Penitentiary
+    - Rebellion Losses Commission
+    - Department of Justice
+    follow_the_money: 'Aggregate Rebellion Losses awards to settler/HBC merchants vs. denied Metis claims: UNQUANTIFIED —
+      PENDING_PRIMARY_SOURCE (verify 1887 Commission report).'
+    motive_and_quid_pro_quo: Transfer postwar financial recovery entirely to colonial merchants and loyalist settlers while
+      bankrupting Metis resistance families.
+    beneficiaries_and_dispossessed: 'Winners: Prince Albert/Battleford merchants and HBC claims. Losers: imprisoned Metis
+      breadwinners and destitute families.'
+    primary_source: LAC RG 15 Rebellion Losses Commission Report (1887); Stony Mountain Penitentiary Registers
+    corroborating_sources:
+    - Provincial Archives of Saskatchewan
+    source_families:
+    - government_archive
+    - judicial_docket
+    bluebook_mcgill_citation: Report of the North-West Rebellion Losses Commission (1887) [PENDING_PRIMARY_SOURCE]
+    evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
+    linked_vectors:
+    - MET-VEC-0002
+    - MET-VEC-0095
+    - MET-VEC-0097
+    - MET-VEC-0098
+    - MET-VEC-0101
+    source_artifact_id: MET-TXT-003
+    traceability_tier: 1
+    source_artifact_hash: cb0d459e70a1e1c5271a7a18d4628c806e1a680700cabf62ff08d584a344521c
+    source_artifact_file: MET-TXT-003_cihm_50982_ocr.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-026
+    - MET-TXT-029
+    supporting_artifact_hashes:
+      MET-GAP-026: 731eaab945cef3e4b8f5dd310e0d8817c648d838625758e567885bb9037b0216
+      MET-TXT-029: 5d2ec40d1cbe5e89a0698db48af46daaa174e546e76d4f12ba4b37d69b3ddb97
+    verification_agent: prairie-metis-corpus-builder
+    verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
+    hardened_date: '2026-12-30'
+    record_sha256: 12bf1b5b703343897546bb4ef3a18d9f79ba9abd867b7ec744645c6fa4ebfce8

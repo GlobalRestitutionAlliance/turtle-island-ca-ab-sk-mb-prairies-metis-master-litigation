@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Reusable Markdown-to-DOCX Formal Legal Bundle Generator — Prairie Metis Master Litigation.
-Converts every substantive .md draft in 01_Pleadings_and_Complaints .. 07_Enforcement_and_Restitution
+Converts every substantive .md draft in 01_Pleadings_and_Complaints .. 09_Enforcement_and_Restitution
 into a formatted .docx counterpart with counsel-review banner, formal serif typography,
 and structured Markdown tables. Zero content fabrication.
 """
@@ -18,11 +18,11 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 LIT_DIRS = [
     "01_Pleadings_and_Complaints",
     "02_Discovery_and_Evidentiary",
-    "03_Motions_and_Briefs",
-    "04_International_Tribunals",
-    "05_Strategic_Doctrines_and_Red_Team",
-    "06_Trial_and_Appellate_Prep",
-    "07_Enforcement_and_Restitution",
+    "04_Motions_and_Briefs",
+    "05_International_Tribunals",
+    "07_Strategic_Doctrines_and_Red_Team",
+    "08_Trial_and_Appellate_Prep",
+    "09_Enforcement_and_Restitution",
 ]
 
 
@@ -145,7 +145,7 @@ def md_to_docx(md_path: Path, docx_path: Path) -> None:
     footer_p = doc.add_paragraph()
     footer_p.paragraph_format.space_before = Pt(12)
     fr = footer_p.add_run(
-        f"Source Markdown: {md_path.name} | GlobalRestitutionAlliance/turtle-island-ca-prairies-metis-master-litigation | "
+        f"Source Markdown: {md_path.name} | GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation | "
         "No docket number, court seal, or counsel signature asserted prior to Phase H review."
     )
     fr.italic = True

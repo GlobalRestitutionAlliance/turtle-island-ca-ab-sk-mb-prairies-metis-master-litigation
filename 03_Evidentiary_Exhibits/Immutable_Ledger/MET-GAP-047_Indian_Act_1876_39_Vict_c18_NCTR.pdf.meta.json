@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-GAP-047",
+  "filename": "MET-GAP-047_Indian_Act_1876_39_Vict_c18_NCTR.pdf",
+  "source_url": "https://nctr.ca/wp-content/uploads/2021/04/1876_Indian_Act_Reduced_Size.pdf",
+  "final_url": "https://nctr.ca/wp-content/uploads/2021/04/1876_Indian_Act_Reduced_Size.pdf",
+  "captured_at_utc": "2026-12-30T06:35:14Z",
+  "byte_size": 7779439,
+  "sha256": "d2e0fe23b9f7c8ec72a78e98f03ee920fc934af77a7ed922fc9b88bae3d4dba2",
+  "content_type": "application/pdf",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "Indian Act, 1876 (39 Vict., c. 18) official scanned PDF hosted by NCTR — resolves MET-SRC-012 / MET-GAP-014."
+}

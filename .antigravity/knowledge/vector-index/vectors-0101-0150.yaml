@@ -1,8 +1,8 @@
 vector_index:
-  campaign: turtle-island-ca-prairies-metis-master-litigation
+  campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
   file_range: 0101-0150
   total_vectors: 50
-  last_updated: '2026-12-30T06:07:53Z'
+  last_updated: '2026-12-30T11:33:16Z'
   status_policy: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGN_OFF
   vectors:
   - vector_id: MET-VEC-0101
@@ -40,15 +40,21 @@ vector_index:
     - MET-VEC-0099
     - MET-VEC-0100
     - MET-VEC-0151
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-038
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: fc26dcd72f8f930c96db8cfcd5fd4a90866942b8fdbdf966332520be4c8111df
+    source_artifact_file: MET-TXT-038_ridersoftheplain009801mbp_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-TXT-040
+    supporting_artifact_hashes:
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+      MET-TXT-040: b71cc8d5296430d88c8e964b33be6b56af8b7aa5cfe8c0aab6b55db2852dcbbb
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 9a72b440b476bf2ffef4df28b7c90cf99d29d79ffd85c158796ab935fa34a7aa
+    record_sha256: 29ed7e7b4c78132480c0dcdb758eca1a8ead8d6171861290ea2b1a1275b341c5
   - vector_id: MET-VEC-0102
     vector_name: 1885-03-30 Establishment of First North-West Half-Breed Commission (Street-Forget-Gouin)
     historical_date: '1885-03-30'
@@ -90,15 +96,21 @@ vector_index:
     - MET-VEC-0103
     - MET-VEC-0104
     - MET-VEC-0105
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-TXT-031
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7
+    source_artifact_file: MET-TXT-031_P001635_IA_OCR.txt
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 9f0cf9ef0f58b5af14f569685bb00e2bf26232ece9662900f5129577da067661
+    record_sha256: 53328db9338833a2431a07cb2c486523b2a382be5e21ae6866169cae9bab809e
   - vector_id: MET-VEC-0103
     vector_name: 1885-1887 Scrip Commission Shadow Markets — Speculators Traveling Beside Commissioners
     historical_date: 1885-1887
@@ -138,15 +150,21 @@ vector_index:
     - MET-VEC-0072
     - MET-VEC-0102
     - MET-VEC-0106
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-TXT-031
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7
+    source_artifact_file: MET-TXT-031_P001635_IA_OCR.txt
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-033
+    - MET-TXT-032
+    supporting_artifact_hashes:
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+      MET-TXT-032: c234ecd804f1756b24dbf80731818765655497a2e7d587d3a18ba9b24ec51902
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 0ed3509dc0e6fee59f55130863abf99ff34d4c2f8c0a2b7b3b3f56245055b398
+    record_sha256: cfee1fbae14b079234aa4cd4846de06f670d531efe93730c91c1834d5f8a5d42
   - vector_id: MET-VEC-0104
     vector_name: 1886-1887 Goulet-Cote Follow-Up Scrip Commission (Northern Saskatchewan & Athabasca Fringe)
     historical_date: 1886-1887
@@ -171,21 +189,31 @@ vector_index:
     - N.O. Cote, Political Appointments / Interior records
     source_families:
     - government_archive
+    - human_rights_report
+    - metis_governance
     bluebook_mcgill_citation: LAC RG 15, Half-Breed Commission Reports (1886-1887) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
     - MET-VEC-0102
     - MET-VEC-0105
     - MET-VEC-0109
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-032
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: c234ecd804f1756b24dbf80731818765655497a2e7d587d3a18ba9b24ec51902
+    source_artifact_file: MET-TXT-032_northwesthalfbre00goul_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-065
+    - MET-TXT-031
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-TXT-031: fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 602c554965f41995bfff4a0486dfcce1162c2bb75da81c653d437f1848b02cb7
+    record_sha256: ca54b28d09a8c71a417dcb865e35bef6650354a427d66b0dcadd4d28516fcf8f
   - vector_id: MET-VEC-0105
     vector_name: 1885-1900 Money Scrip vs. Land Scrip Asymmetry & Bearer-Instrument Design Flaw
     historical_date: 1885-1900
@@ -226,15 +254,27 @@ vector_index:
     - MET-VEC-0107
     - MET-VEC-0108
     - MET-VEC-0115
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-GAP-044
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+    source_artifact_file: MET-GAP-044_MNA_RCMR_Scrip_Booklet_2018.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-051
+    - MET-GAP-111
+    - MET-SRC-033
+    - MET-TXT-031
+    supporting_artifact_hashes:
+      MET-GAP-045: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+      MET-GAP-051: c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111
+      MET-GAP-111: 6b6d780914ae603222dc6da49731dea60d370fe808efe54324a726f4b5f2b6f6
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
+      MET-TXT-031: fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: c5bf03973a0dac130bfabf7176526e11dcbe63ec0473e53dbf5fa71ce7013a6c
+    record_sha256: afa2a7e1fc9d3cbc0c0872c767ddf2ed15424920ce7e66eaceaaee2dc8e987ee
   - vector_id: MET-VEC-0106
     vector_name: 1885-1910 McDougall & Secord (Edmonton) — Industrial-Scale Scrip Brokerage
     historical_date: 1885-1910
@@ -279,15 +319,23 @@ vector_index:
     - MET-VEC-0131
     - MET-VEC-0132
     - MET-VEC-0134
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-GAP-044
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+    source_artifact_file: MET-GAP-044_MNA_RCMR_Scrip_Booklet_2018.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-050
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-GAP-045: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+      MET-GAP-050: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 62e6d4d23e021ee7bd4caadda5e79f23f4e482a5ffa9c685fa55f7b77bfb0bb3
+    record_sha256: 9c1c6bff24f96ee13e1193ad99561c0033bd239066ec7fae979e4b8472951997
   - vector_id: MET-VEC-0107
     vector_name: 1885-1910 Blanket Scrip, Powers of Attorney & 'X'-Mark Fraud Mechanics
     historical_date: 1885-1910
@@ -323,15 +371,23 @@ vector_index:
     - MET-VEC-0131
     - MET-VEC-0132
     - MET-VEC-0136
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-045
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+    source_artifact_file: MET-GAP-045_UAlberta_RCMR_Davis_Scrip_Presentation_Wayback.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-050
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-050: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 167211e4e5b9d17bffff4bc9b3628ba913aec2d5a0aa89820008d4201e1cbaf0
+    record_sha256: e87ae8db06dcc3104b801bed7477c79db43e284d07413865f817eee8ea05eadb
   - vector_id: MET-VEC-0108
     vector_name: 1885-1905 Chartered Bank Collateralization of Scrip & Prairie Land Mortgages
     historical_date: 1885-1905
@@ -371,15 +427,21 @@ vector_index:
     - MET-VEC-0120
     - MET-VEC-0121
     - MET-VEC-0126
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-025
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
+    source_artifact_file: MET-TXT-025_centenaryofbanko00bankuoft_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-051
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-051: c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: cfece73529d047ca987841b0e655451a0b3656fc150f03d97b4f232b941497b3
+    record_sha256: 0089d7dff8dfa313685e6bd26274da3ff9457cfd52decf3b36fc4f5c13f46b40
   - vector_id: MET-VEC-0109
     vector_name: 1885-1906 Deputy Minister A.M. Burgess & N.O. Cote Interior Ministry Oversight
     historical_date: 1885-1906
@@ -406,6 +468,7 @@ vector_index:
     - Department of the Interior Annual Reports
     source_families:
     - government_archive
+    - human_rights_report
     bluebook_mcgill_citation: LAC RG 15, Deputy Minister Letterbooks (1885-1906) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -414,15 +477,19 @@ vector_index:
     - MET-VEC-0110
     - MET-VEC-0113
     - MET-VEC-0114
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-028
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9
+    source_artifact_file: MET-TXT-028_regulationsforsu00cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: d26ebd42e1bdd0b8d89fc6062b8dfec829bd7088815e914f7a3ac44838b40900
+    record_sha256: 349de2409237ba27146d34c798644b57f432aaa3deb56b15016ac9a20c10a664
   - vector_id: MET-VEC-0110
     vector_name: 1888-1890 End of CPR Monopoly Clause & Expansion of Branch-Line Land Grants
     historical_date: 1888-1890
@@ -461,15 +528,19 @@ vector_index:
     - MET-VEC-0109
     - MET-VEC-0118
     - MET-VEC-0120
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-026
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 7646bc8ba86c3bed8178de39d3147532359390afeb2684ce4634c22f83f9755e
+    source_artifact_file: MET-TXT-026_lifetimesoflords00pres_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-TXT-025
+    supporting_artifact_hashes:
+      MET-TXT-025: e17a935931f12d678c4ee59ee767e4d64b4c582a3a8bfd64dbb401ee5081caf7
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 77d55fbb739cb7330579bd996bbcb352becc71bbd6c8b36db9563fae448ef717
+    record_sha256: 5de5a9c3dc269b9868a86427e8da8034b90908170f06b9265036a3bf5f3716d5
   - vector_id: MET-VEC-0111
     vector_name: 1890 Manitoba Language & Schools Abolition — Cultural Erasure Under Greenway
     historical_date: '1890'
@@ -507,15 +578,21 @@ vector_index:
     - MET-VEC-0150
     - MET-VEC-0171
     - MET-VEC-0174
-    source_artifact_id: null
+    source_artifact_id: MET-SCC-017
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: cb1eb3e1afc32e2005963e0729f36704d1dc20b16d195685b7c81e0fa1861559
+    source_artifact_file: MET-SCC-017_Re_Manitoba_Language_Rights_1985_1_SCR_721.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-011
+    - MET-SCC-016
+    supporting_artifact_hashes:
+      MET-GAP-011: 6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4
+      MET-SCC-016: 8580ed0f9289d42890d862d3a1ea5aba061357a22ae05ac7fd692b7603ff24bb
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 91c44c830f80f111f96ec411981d80576c4e7b96670a17b8cc40f7431c94ef6a
+    record_sha256: 360c0b0102b5ec42ed98c8f8639fe33e7977435e0d46cba028d6bb9e72f88957
   - vector_id: MET-VEC-0112
     vector_name: 1896-1909 St. Paul des Metis Colony Experiment & Failure/Liquidation
     historical_date: 1896-1909
@@ -555,15 +632,21 @@ vector_index:
     - MET-VEC-0106
     - MET-VEC-0124
     - MET-VEC-0146
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-TXT-022
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: 109279570772d50e0a6674ec47330a59f76be72aab7adacd14f71614622d13d1
+    source_artifact_file: MET-TXT-022_P003801_IA_OCR.txt
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-025
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-GAP-025: f355c1c647fbd89eb5031ca925c183f930bd4ee0848b2eb614580a9246efb0b4
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: ecbb4c25ef98504e86c3926153f39da638c3275040b468c55cab0405a4d4cf7c
+    record_sha256: 5d1c864be36468de0b71121eeee3d9d39ac1e0bd1497301187a5feb36ba03c8d
   - vector_id: MET-VEC-0113
     vector_name: 1896-1905 Clifford Sifton Immigration Drive & Demographic Submergence
     historical_date: 1896-1905
@@ -590,6 +673,8 @@ vector_index:
     - LAC RG 76 Immigration Branch
     source_families:
     - government_archive
+    - human_rights_report
+    - secondary_historiography
     bluebook_mcgill_citation: Canada, Dept. of the Interior, Annual Immigration Reports (1897-1905) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -597,15 +682,21 @@ vector_index:
     - MET-VEC-0114
     - MET-VEC-0116
     - MET-VEC-0125
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-026
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 7646bc8ba86c3bed8178de39d3147532359390afeb2684ce4634c22f83f9755e
+    source_artifact_file: MET-TXT-026_lifetimesoflords00pres_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-067
+    - MET-GAP-068
+    supporting_artifact_hashes:
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 3f2f1cabc35f54aa0cae7a621b1cbecb94cee612095b0b9ee45034528cdfcbf1
+    record_sha256: fa94f55e010c9b24ee9b06d82471cecf4976f1ab819866af5679fac58a525faf
   - vector_id: MET-VEC-0114
     vector_name: 1899-1900 Treaty 8 & Northern Half-Breed Scrip Commission (Athabasca / Peace River)
     historical_date: 1899-1900
@@ -650,15 +741,23 @@ vector_index:
     - MET-VEC-0115
     - MET-VEC-0117
     - MET-VEC-0118
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-GAP-044
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+    source_artifact_file: MET-GAP-044_MNA_RCMR_Scrip_Booklet_2018.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-045
+    - MET-GAP-055
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-GAP-045: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+      MET-GAP-055: 5be2c17a41bc531255e51293ea9998d2c1c1ecf18f8b5ea7f456b290a3dc3089
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 8f2cf9bc0dfb2dcc8e609bbf5c10b68681efd4d37bb7fb3052d236a5dcb6ceda
+    record_sha256: 6c2dc3ec69251e0d24b5d5f1a91d5a4743f1800a2bb871425c235cd9a65aea3e
   - vector_id: MET-VEC-0115
     vector_name: 1900 Order-in-Council Revisions Allowing Absentee Scrip Locations
     historical_date: '1900'
@@ -700,10 +799,12 @@ vector_index:
     source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 36e75914fec72c6d2561821c2d32518b010c3eea43ab2fdc94bf3eb7524d0d34
+    record_sha256: f8bf8360817e99c8e3ce68229d8419f99e770e16740ddc080a7523664aa3f604
   - vector_id: MET-VEC-0116
     vector_name: 1898-1904 J.G. Turriff & Saskatchewan Valley Land Co. — Insider Federal Land Politics
     historical_date: 1898-1904
@@ -740,15 +841,19 @@ vector_index:
     - MET-VEC-0113
     - MET-VEC-0115
     - MET-VEC-0133
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-050
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-043
+    supporting_artifact_hashes:
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 2bf1595b3c6b308a50a193254dd5e27e027ee8d060ba7708c2c709871cbf6e3e
+    record_sha256: ba38eeed38fc454b175687e01e9d736ecd8daf4a0892385233291adc9d77b03b
   - vector_id: MET-VEC-0117
     vector_name: 1905 Creation of Alberta & Saskatchewan — Denial of Public Lands & Metis Representation
     historical_date: '1905-09-01'
@@ -776,6 +881,7 @@ vector_index:
     - Constitution Act, 1930 (MET-SRC-007)
     source_families:
     - statutory_text
+    - human_rights_report
     bluebook_mcgill_citation: Alberta Act, 1905, 4-5 Edw. 7, c. 3; Saskatchewan Act, 1905, 4-5 Edw. 7, c. 42 (Can.) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
       FRE 201
@@ -786,15 +892,23 @@ vector_index:
     - MET-VEC-0122
     - MET-VEC-0127
     - MET-VEC-0140
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-046
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 846201cad73ad3ef348ae448aa2e739c0f2b26b585099d34ecc917c936ac91b2
+    source_artifact_file: MET-TXT-046_actsofparl1905v01cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-011
+    - MET-GAP-065
+    - MET-TXT-043
+    supporting_artifact_hashes:
+      MET-ALT-011: 7635208256a0197dce9bc0a90fcccb85fad92ccfdc910296b2df3d7cc9b8b093
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-TXT-043: 60134e89491b896aecfb6979964f82e1ca79dc863470adb90d5a48088fad57b8
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 6d676a314cbb6a8e3ac512a0d13528540608e4c21d9a59fa42e7307901e17956
+    record_sha256: 5ab2bc4f4a13dd2bdede4b965f1f2a53e8d987f90d74f13a64119e3026d0b877
   - vector_id: MET-VEC-0118
     vector_name: 1906-1907 Treaty 10 & Northern Saskatchewan Half-Breed Scrip Commission
     historical_date: 1906-1907
@@ -839,10 +953,14 @@ vector_index:
     source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
     source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-055
+    supporting_artifact_hashes:
+      MET-GAP-055: 5be2c17a41bc531255e51293ea9998d2c1c1ecf18f8b5ea7f456b290a3dc3089
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f79dfc18f6a4f631641e21267dcda963226068e4f1ddc0f4d93581e7c214341c
+    record_sha256: 6843cf8f0f1bdc2108f41535946e50bf95a9c8b3687684f8f7097dad6e2c3bf6
   - vector_id: MET-VEC-0119
     vector_name: 1908-1910 Treaty 5 Adhesions & Northern Manitoba Scrip Administration
     historical_date: 1908-1910
@@ -869,6 +987,8 @@ vector_index:
     source_families:
     - government_archive
     - provincial_archive
+    - treaty_instrument
+    - statutory_text
     bluebook_mcgill_citation: Treaty No. 5 Adhesions (1908-1910), LAC RG 10 [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -877,15 +997,17 @@ vector_index:
     - MET-VEC-0122
     - MET-VEC-0163
     - MET-VEC-0211
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-158
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: ff6a589e660251463a35dd472f60d43dd63a0bf10d64321200ada467b94b950a
+    source_artifact_file: MET-GAP-158_Treaty_No_5_1875_1910_RCAANC.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: a70e71d62937c6ce0b7efdabe0c3b7c1ec497596560e49694b70480714526564
+    record_sha256: d4061bb506f7540cc48d7a16695c0fbfda900402192efc2d26885e586e587c1a
   - vector_id: MET-VEC-0120
     vector_name: 1903-1918 Grand Trunk Pacific & Canadian Northern Rail Expansion (Later CN)
     historical_date: 1903-1918
@@ -916,6 +1038,8 @@ vector_index:
     source_families:
     - corporate_financial
     - parliamentary_legislation
+    - royal_commission_or_inquiry
+    - historical_archive
     bluebook_mcgill_citation: Drayton-Acworth Report (Can., 1917); Canadian National Railways Act, S.C. 1919, c. 13 [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -923,15 +1047,17 @@ vector_index:
     - MET-VEC-0110
     - MET-VEC-0121
     - MET-VEC-0209
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-053
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 708099ebde6746cfc65d64932162a3ad8bd32cb132b468d235ce42f1060b99e5
+    source_artifact_file: MET-TXT-053_cihm_991010_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 6ee7789a7f92fec149faba377c049b8499348ca07e4decc146c5f7266d7a1ec3
+    record_sha256: acb8b00f3287d7913db803720c8988d543e680295f6be72c836e862defd11cd8
   - vector_id: MET-VEC-0121
     vector_name: 1905-1920 Prairie Grain Elevator & Wheat-Board Monopoly Consolidation
     historical_date: 1905-1920
@@ -957,6 +1083,8 @@ vector_index:
     source_families:
     - corporate_financial
     - provincial_archive
+    - royal_commission_or_inquiry
+    - historical_archive
     bluebook_mcgill_citation: Royal Commission on the Grain Trade (1906/1924) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, s. 30/35; common-law ancient documents rule; comparative
       analog FRE 803(16)
@@ -964,15 +1092,17 @@ vector_index:
     - MET-VEC-0108
     - MET-VEC-0120
     - MET-VEC-0141
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-054
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 67898b04f4d390bd4d4becf4b261fa359ee76ebae97fc8927831d97677499a5c
+    source_artifact_file: MET-TXT-054_19071908v42i18p59_0527_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 72efc9578f5f10416e3b236250cb38e56ed8e95af4299ff25c728c0058d456ef
+    record_sha256: da7e66897c88321551e31350c6b0987a91518d3b69f03b538c66822820f4a139
   - vector_id: MET-VEC-0122
     vector_name: 1912 Boundary Extensions Act (Manitoba, Ontario, Quebec) — Northern Territories Reallocated
     historical_date: '1912'
@@ -997,6 +1127,7 @@ vector_index:
     - Archives of Manitoba
     source_families:
     - statutory_text
+    - human_rights_report
     bluebook_mcgill_citation: Manitoba Boundaries Extension Act, 1912, 2 Geo. 5, c. 32 (Can.) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 17-19 (judicial notice of public Acts); comparative analog
       FRE 201
@@ -1004,15 +1135,19 @@ vector_index:
     - MET-VEC-0117
     - MET-VEC-0119
     - MET-VEC-0140
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-042
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: ffaf25bee6d2b7071b338be22b63bd4a57562239a47599403c11934936b4566e
+    source_artifact_file: MET-TXT-042_actsofparl1912v01cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 1939bc7b6ce7dcd0f1d35774fdf2ed1d43f69b8801a4be1c070b71cd0e56d43c
+    record_sha256: 69ace7c3905b12a41e141dbfd101a5b475daf3cc31dfd1d46e05939a66e5573e
   - vector_id: MET-VEC-0123
     vector_name: 1906-1914 Senator Sir James Lougheed — Calgary Corporate Law, Land & Cabinet Nexus
     historical_date: 1906-1921
@@ -1051,15 +1186,17 @@ vector_index:
     - MET-VEC-0132
     - MET-VEC-0133
     - MET-VEC-0134
-    source_artifact_id: null
+    source_artifact_id: MET-ALT-035
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: e848729856bb75ffd2cd6d7f1d8378b2abba9e687c22f973ff5f838a8536dc28
+    source_artifact_file: MET-ALT-035_dcb_biography_sir_james_alexander_lougheed_1.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 43c07123f1ef9131397404aad661b464fa9fb05e977637f3e09b3a4ccb42ecd3
+    record_sha256: 3b5d1e93c4e7932e8407b06005065cd4a26fb8adaefb7ab65ae8e72e70ce8d0e
   - vector_id: MET-VEC-0124
     vector_name: 1905-1911 Frank Oliver Tenure as Minister of the Interior — Scrip & Land-Reserve Disposal
     historical_date: 1905-1911
@@ -1093,15 +1230,17 @@ vector_index:
     - MET-VEC-0112
     - MET-VEC-0118
     - MET-VEC-0133
-    source_artifact_id: null
+    source_artifact_id: MET-ALT-039
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 2c022130f55852b97766bd2e4e9c4bc41eac7954f92c15ff9c22c784a626ae2a
+    source_artifact_file: MET-ALT-039_dcb_biography_frank_oliver_edmonton_bulletin.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 7b26d1d022083cc822ef42746f998aa3054fa968d0fec6266f956c499318da8d
+    record_sha256: 318f810a1498a8971c037ee55556e025553f3299f148961294af67891a78a2ee
   - vector_id: MET-VEC-0125
     vector_name: 1914-1918 World War I Metis Enlistment & Unequal Postwar Soldier Settlement
     historical_date: 1914-1919
@@ -1136,15 +1275,17 @@ vector_index:
     - MET-VEC-0113
     - MET-VEC-0146
     - MET-VEC-0152
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-041
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: c0d842285605b7b1acb889a7b773f46f99ad51ffcacb8d37531753d79a5462e2
+    source_artifact_file: MET-TXT-041_reportofsoldiers00canauoft_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 235d8fe43959b60f00e473b69924e875485e1aa14b12bfd8210ef3bc19ae7f4d
+    record_sha256: b68139be52866726c0771a026e5f44f00d9ddc8323374026537a0f19f52f5e6e
   - vector_id: MET-VEC-0126
     vector_name: 1910-1921 Municipal Tax-Sale Forfeitures & Loss of Residual Metis Lots
     historical_date: 1910-1921
@@ -1183,10 +1324,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 1cb0690ae4271980c58b62128d82d007366415b15ed8aea6163eb1b119366f03
+    record_sha256: b2f40887e4f8c34b73027d12128f2899d6dddb62a7a7d2082c0535e6248b5d71
   - vector_id: MET-VEC-0127
     vector_name: 1911-1921 Early Northern Alberta Oil, Coal & Timber Concessions (Turner Valley / Athabasca)
     historical_date: 1911-1921
@@ -1227,10 +1370,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 7683f849297f2081fe38cede2f1a67d46ac29ba42ee6bd5716b35113c3015176
+    record_sha256: 87d245b7d0bb7ef906110e533f58ab4a60b9d575a3b77388e3bbd1337503ed30
   - vector_id: MET-VEC-0128
     vector_name: 1890-1920 Provincial Game & Trapping Licences Restricting Metis Harvesting
     historical_date: 1890-1920
@@ -1271,10 +1416,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 629ed74281223bd4681adcea8421b517afa650d40737c45222a2e16956a4009f
+    record_sha256: 93e5473d91f97c7d66b940869ddc51e17cdf2d58faa20b9652c1982f02743e62
   - vector_id: MET-VEC-0129
     vector_name: 1899-1921 Destruction of Traditional Michif/French Metis Parish & Census Visibility
     historical_date: 1901-1941
@@ -1300,6 +1447,7 @@ vector_index:
     - Statistics Canada historical series
     source_families:
     - government_archive
+    - human_rights_report
     bluebook_mcgill_citation: Census of Canada, Instructions to Commissioners and Enumerators (1901-1941) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -1308,15 +1456,25 @@ vector_index:
     - MET-VEC-0141
     - MET-VEC-0150
     - MET-VEC-0155
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-065
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+    source_artifact_file: MET-GAP-065_RCAP_31761116493313_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-063
+    - MET-GAP-064
+    - MET-GAP-066
+    - MET-GAP-067
+    supporting_artifact_hashes:
+      MET-GAP-063: a387f271d3233c573058f92c46489db4bd0c04113f9b2b94afcf2ac7d62247de
+      MET-GAP-064: ac7fca66c4e880a68aafe88087b903303b3b5175fdad2989d7621c6c408b520f
+      MET-GAP-066: c83ddc5c198e2e171048f06862de784cf999467ea0b97175e63665d95507b846
+      MET-GAP-067: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 337a9adba6c0674c0f21214e3ec27f58910ff4ba70cfc2e6025ef60f8461a9b0
+    record_sha256: 4bc80d669230292fcacde04aead9a3adeb4f3519b8e740ca47f2656678705105
   - vector_id: MET-VEC-0130
     vector_name: 1921 Treaty 11 & Mackenzie Valley Final Half-Breed Scrip Commission
     historical_date: '1921'
@@ -1345,21 +1503,24 @@ vector_index:
     - government_archive
     - corporate_financial
     - statutory_text
+    - treaty_instrument
     bluebook_mcgill_citation: Treaty No. 11 Report (1921), LAC RG 10 [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
     - MET-VEC-0118
     - MET-VEC-0127
     - MET-VEC-0131
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-159
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: a1f6a4dbd1fed721313b9f2e5d3ab38d15f35101f69f1594fc25dffbf29a6077
+    source_artifact_file: MET-GAP-159_Treaty_No_11_1921_RCAANC.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: a0726173b298c983e4d4385aeb6bc1260be87f2023940ec58e71e4f5a1de0620
+    record_sha256: 4e4437811491210203b21f74a3f46e4fd2db9f4ec4345bbe3ba28b8b9e50cba1
   - vector_id: MET-VEC-0131
     vector_name: 1921-01 to 1921-04 Criminal Prosecution of Richard Secord & Flora Taylor Testimony
     historical_date: 1921-04
@@ -1403,15 +1564,27 @@ vector_index:
     - MET-VEC-0132
     - MET-VEC-0133
     - MET-VEC-0134
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-050
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-016
+    - MET-GAP-043
+    - MET-GAP-044
+    - MET-GAP-045
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-016: ee5b23a2c55fb8c868bced55ec018626eaf83d04b8af7093722100a255eac28e
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-045: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 6a13f3dee3a40fb3da4309ca18b1023a6ca72083266c95c567654621b658aae3
+    record_sha256: 03f959700b93fde90fd8b7ad535d9d01399bf27915ef77135fe779f17a06cf44
   - vector_id: MET-VEC-0132
     vector_name: 1921-04 to 1921-05 Lobbying & Interior Ministry Intervention (Lougheed & Turriff Nexus)
     historical_date: 1921-04 to 1921-05
@@ -1451,15 +1624,23 @@ vector_index:
     - MET-VEC-0131
     - MET-VEC-0133
     - MET-VEC-0134
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-050
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-035
+    - MET-GAP-043
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-ALT-035: e848729856bb75ffd2cd6d7f1d8378b2abba9e687c22f973ff5f838a8536dc28
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 67bd6ab833f3df68e587a287d5d7d550da37f8ef1972e9227f245cd10d1de110
+    record_sha256: 9d93f8dc429b63f152de0dc9368b6853bf8ce66e5dbe6249e356bb2443fb7b95
   - vector_id: MET-VEC-0133
     vector_name: 1921-06-04 Criminal Code Amendment Act (S.C. 1921, c. 25, s. 20) — Retroactive 3-Year Shield
     historical_date: '1921-06-04'
@@ -1512,15 +1693,27 @@ vector_index:
     - MET-VEC-0149
     - MET-VEC-0208
     - MET-VEC-0231
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-060
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12
+    source_artifact_file: MET-GAP-060_Statutes_of_Canada_1921_v01_ch1-54_Scan.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-GAP-050
+    - MET-GAP-051
+    - MET-SRC-024
+    - MET-TXT-016
+    supporting_artifact_hashes:
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-GAP-050: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+      MET-GAP-051: c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
+      MET-TXT-016: 05637813a6033a9d8bd289c0336960df11c59bdc71e47262a1ba55e979d0c62b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: c276099b3af2b142523c92a305ccb8c75eea62b80a07322b958f9363768d9770
+    record_sha256: fdace67da3eeb90eee7a2d5db7d05143cc936b3453664a72f767594632ef169f
   - vector_id: MET-VEC-0134
     vector_name: 1921-1922 Collapse of Secord Prosecution & Stay of Related Scrip Investigations
     historical_date: 1921-1922
@@ -1554,15 +1747,23 @@ vector_index:
     - MET-VEC-0131
     - MET-VEC-0132
     - MET-VEC-0133
-    source_artifact_id: MET-SRC-024
+    source_artifact_id: MET-GAP-050
     traceability_tier: 1
-    source_artifact_hash: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
-    source_artifact_file: MET-SRC-024_report_on_metis_scrip_historic_land_grievances_p.html
+    source_artifact_hash: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+    source_artifact_file: MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-043
+    - MET-GAP-044
+    - MET-SRC-024
+    supporting_artifact_hashes:
+      MET-GAP-043: cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-SRC-024: ec7afcbceaf7fdc38b257357f40b7b3bd91c64e82f99ee9f669aaeb02943988e
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: a0cfc8f8d511e6d77b26135790c3b15a2206720713f183379b6634345867eae4
+    record_sha256: 3a98794274d999f6290eec158832bb9fb043fdc379ee19d9279c58274ff59166
   - vector_id: MET-VEC-0135
     vector_name: 1921-1955 Persistence of Scrip Limitation Provision in Revised Statutes of Canada
     historical_date: 1927-1955
@@ -1595,15 +1796,21 @@ vector_index:
     - MET-VEC-0149
     - MET-VEC-0180
     - MET-VEC-0197
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-060
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12
+    source_artifact_file: MET-GAP-060_Statutes_of_Canada_1921_v01_ch1-54_Scan.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-050
+    - MET-TXT-016
+    supporting_artifact_hashes:
+      MET-GAP-050: b53a1d9b72ce0517d17f744efb3e0dc975d222ce79d7a47584b652b7b42da25c
+      MET-TXT-016: 05637813a6033a9d8bd289c0336960df11c59bdc71e47262a1ba55e979d0c62b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 3704a60c0971417ff73e6193adbcbce9bedfab40291e81ea74ef6ff68e0fea5c
+    record_sha256: 7ea187ffd09bedcda5cb754b53a8b56ece87a180e4d0d54a0aca72d474900c50
   - vector_id: MET-VEC-0136
     vector_name: 1921 Torrens Indefeasibility Interaction — Protecting Third-Party Corporate Purchasers
     historical_date: 1886-1921
@@ -1639,15 +1846,21 @@ vector_index:
     - MET-VEC-0133
     - MET-VEC-0185
     - MET-VEC-0215
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-051
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111
+    source_artifact_file: MET-GAP-051_Tough_2013_Full_Circle_JAED_331.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-044
+    - MET-GAP-111
+    supporting_artifact_hashes:
+      MET-GAP-044: 16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27
+      MET-GAP-111: 6b6d780914ae603222dc6da49731dea60d370fe808efe54324a726f4b5f2b6f6
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 0b233ed7dc4b6381bf1a7c24bea1844d9ae7192d1d2480a51d90a3c0d841e00d
+    record_sha256: 2a6ccc03969d13cf1ef7127a3bc48175456eabf3c1f52da80ccf0fb307bd37af
   - vector_id: MET-VEC-0137
     vector_name: 1920s-1950s 'Road Allowance People' — Structural Squatter Marginalization
     historical_date: 1920-1955
@@ -1689,15 +1902,21 @@ vector_index:
     - MET-VEC-0147
     - MET-VEC-0154
     - MET-VEC-0174
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-045
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 8bbc2eceaa738a25e4ba2162f6bc5f2c0f34bd80030db0530ef9122c4f1562be
+    source_artifact_file: MET-GAP-045_UAlberta_RCMR_Davis_Scrip_Presentation_Wayback.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-GAP-068
+    supporting_artifact_hashes:
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e45cb053d75d000a8024bc8b5c4851623a8759ebe562e1d294fab0b96c6d924b
+    record_sha256: a30323479f791b114a9a19fe34833a45076dc5b8daa571e4158bbbbfcbbe5682
   - vector_id: MET-VEC-0138
     vector_name: 1926-1938 Forced Evictions of Ste. Madeleine (Manitoba) Under Prairie Farm Rehabilitation Act
     historical_date: 1935-1939
@@ -1734,15 +1953,21 @@ vector_index:
     - MET-VEC-0142
     - MET-VEC-0147
     - MET-VEC-0148
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-047
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: d5d15a91797c1b671975c7229f7108b25d6151b2f0c5406ece815f87e62211e7
+    source_artifact_file: MET-TXT-047_actsofparl1935v01cana_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-065
+    - MET-TXT-044
+    supporting_artifact_hashes:
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
+      MET-TXT-044: a10052898a9af0d0e6c4fa5300081d85ac4b164c7eaa360e06bb3d90536a1d3b
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 2788d6deaac68f2655374cbbc9f800157d2807c6bf65fa7e3ceed2403220618b
+    record_sha256: fc5ef7eaccebacc04f5d37920ce0c626622cdd869547c73672dacaacecc73acf
   - vector_id: MET-VEC-0139
     vector_name: 1929-1935 Great Depression Relief Exclusion & Federal–Provincial Buck-Passing
     historical_date: 1929-1935
@@ -1769,6 +1994,8 @@ vector_index:
     source_families:
     - provincial_archive
     - judicial_docket
+    - royal_commission_or_inquiry
+    - historical_archive
     bluebook_mcgill_citation: Alberta, Report of the Royal Commission (Ewing Commission, 1936) [PENDING_PRIMARY_SOURCE]
     evidentiary_hooks: Canada Evidence Act, R.S.C. 1985, c. C-5, ss. 24-28 (public records); comparative analog FRE 803(8)
     linked_vectors:
@@ -1781,15 +2008,17 @@ vector_index:
     - MET-VEC-0145
     - MET-VEC-0153
     - MET-VEC-0187
-    source_artifact_id: null
+    source_artifact_id: MET-TXT-055
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 648a33b10c15a75436136d2c0f263c6e1556ff81a2afa46f7ebc60f27927322c
+    source_artifact_file: MET-TXT-055_31761117117317_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f01cf7bf192531aa2391c6bac394bccf2488a3c782d8e299b67a9d2b52d60466
+    record_sha256: f6a1136fc07988a891a441e1c674da62fc16f9768da141bc4765799a4aeec0e0
   - vector_id: MET-VEC-0140
     vector_name: 1930-07-10 Constitution Act, 1930 — Natural Resources Transfer Agreements (MB/SK/AB)
     historical_date: '1930-07-10'
@@ -1838,15 +2067,19 @@ vector_index:
     - MET-VEC-0212
     - MET-VEC-0217
     - MET-VEC-0231
-    source_artifact_id: null
+    source_artifact_id: MET-ALT-012
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: ad4b4c833d7aa67cf938ce660fcdd0127bd402b21fdfeddb3980e869c83f8d1d
+    source_artifact_file: MET-ALT-012_british_north_america_act_1930_constitution.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-ALT-020
+    supporting_artifact_hashes:
+      MET-ALT-020: 1679b3060c14f3ed89455fe98bda9fd0734fe2b40d0dbc32e16a158946f512b3
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: afd4e97cb1f161f09481a7badbf2c1a1d5f4cc0074093ff382d35ac923fb50df
+    record_sha256: f1050f3d3abe1a18fad4eb09beaa2dd376b3f7b78811f59cf1053629fa3631e5
   - vector_id: MET-VEC-0141
     vector_name: 1928-1934 Organizing L'Association des Metis de l'Alberta — The 'Big Five' Leaders
     historical_date: 1928-1934
@@ -1893,10 +2126,12 @@ vector_index:
     source_artifact_hash: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
     source_artifact_file: MET-SRC-029_alberta_metis_settlements_legislation_history.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 54ce6df2ceb2dce31eb31719034022091121ad6d981d6c00e59dd7b0a6f93648
+    record_sha256: 6e8bf4878946c8662000c150ec3023429e55423850965f8199a62722aa048860
   - vector_id: MET-VEC-0142
     vector_name: 1934-1936 Ewing Royal Commission (Alberta) on Half-Breed Conditions
     historical_date: 1934-1936
@@ -1933,15 +2168,21 @@ vector_index:
     - MET-VEC-0139
     - MET-VEC-0141
     - MET-VEC-0143
-    source_artifact_id: MET-SRC-033
+    source_artifact_id: MET-GAP-026
     traceability_tier: 1
-    source_artifact_hash: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
-    source_artifact_file: MET-SRC-033_otipemisiwak_metis_government_official_portal.html
+    source_artifact_hash: 731eaab945cef3e4b8f5dd310e0d8817c648d838625758e567885bb9037b0216
+    source_artifact_file: MET-GAP-026_open.json
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-SRC-029
+    - MET-SRC-033
+    supporting_artifact_hashes:
+      MET-SRC-029: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
+      MET-SRC-033: e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 08f2cb4648bc053ad5d6d5ee8e9a09bd5c4388708b291d2d3d647d39e7ae0112
+    record_sha256: d2db9f8f5db0eec73d945d88d277f42076e8a38a997ce44ceed826fbd34d722d
   - vector_id: MET-VEC-0143
     vector_name: 1938 Alberta Metis Population Betterment Act — 12 Colonies & Paternalistic Control
     historical_date: '1938'
@@ -1987,10 +2228,14 @@ vector_index:
     source_artifact_hash: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
     source_artifact_file: MET-SRC-029_alberta_metis_settlements_legislation_history.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-026
+    supporting_artifact_hashes:
+      MET-GAP-026: 731eaab945cef3e4b8f5dd310e0d8817c648d838625758e567885bb9037b0216
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 4abdf4bab4734aceb99d82babdbe989ac702e66a3fe9820d27f5640161d9de27
+    record_sha256: 1e1c8ed676f1ac4495d76b526c309fe38b63a400a5ecf7bd976dea2731f369c3
   - vector_id: MET-VEC-0144
     vector_name: 1940s-1960s Unilateral Dissolution of Wolf Lake, Touchwood, Marlboro & Cold Lake Colonies
     historical_date: 1940-1960
@@ -2029,10 +2274,12 @@ vector_index:
     source_artifact_hash: d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b
     source_artifact_file: MET-SRC-029_alberta_metis_settlements_legislation_history.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 3b9ee3693679eab1e59b48274bf41f6ad68101c85c164d9cf59725534fa37a03
+    record_sha256: fb71771571ace81d44b18ae56db3e3257adc42eab1cd3ab686dbc2bb85e31fec
   - vector_id: MET-VEC-0145
     vector_name: 1937-1944 Saskatchewan Metis Society & Tommy Douglas CCF Farm/Colony Policies
     historical_date: 1937-1949
@@ -2071,10 +2318,12 @@ vector_index:
     source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
     source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 30d75dde9599ebb0224b7ece1303e89ab273d5c540fc690f39d271d38bac896c
+    record_sha256: d154c453bbfa8e1b70e312e782f3ca8c0b996f04759bd81625996f93037cb7aa
   - vector_id: MET-VEC-0146
     vector_name: 1939-1945 World War II Metis Veterans — Service Without Equality or Benefits Parity
     historical_date: 1939-1945
@@ -2113,10 +2362,12 @@ vector_index:
     source_artifact_hash: e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99
     source_artifact_file: MET-SRC-031_mnc_official_portal_policy_bill_c_39_statements.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 03a574422997f454f683d65f9681fcb3ff9e09bfd0adee453f0d79230425cfb9
+    record_sha256: 8be69b77ef1bf25ac7a59c30730cd2f4c9070bfc92682dcb951ae0cb540cd4ac
   - vector_id: MET-VEC-0147
     vector_name: 1945-1960 Postwar Highway Paving & Final Road-Allowance Clearances
     historical_date: 1945-1960
@@ -2157,10 +2408,12 @@ vector_index:
     source_artifact_hash: null
     source_artifact_file: null
     status: PENDING_PRIMARY_SOURCE
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: e5261b736e5d9d7885ec98bdb74d249aac27ed03c93372937d2f6039261e8dec
+    record_sha256: 0cb2c72b8bd5f1b650139a6ed1b29d97c22c1b89072325838a4451f9dbaef26a
   - vector_id: MET-VEC-0148
     vector_name: 1930s-1960s Northern Manitoba/SK Conservation Areas & Fur-Block Restrictions
     historical_date: 1936-1960
@@ -2195,10 +2448,12 @@ vector_index:
     source_artifact_hash: 2570facd4919d5db6e1dfef74918cce3769b1b7ea26e06433009e6ac2b93be30
     source_artifact_file: MET-SRC-028_provincial_archives_of_saskatchewan_portal.html
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids: []
+    supporting_artifact_hashes: {}
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 600f51ca5ac449b2965b95ef8077c091530d5a84c7dc15100d163aa8a288da86
+    record_sha256: 1b4552c102e9119be0342b1ad06fe8e99e3e24a2116ab7317496d35b05b52b17
   - vector_id: MET-VEC-0149
     vector_name: 1927-1951 Indian Act s. 141 Lawyer Ban & Parallel Suppression of Indigenous Claims
     historical_date: 1927-1951
@@ -2231,15 +2486,19 @@ vector_index:
     - MET-VEC-0133
     - MET-VEC-0135
     - MET-VEC-0155
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-067
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436
+    source_artifact_file: MET-GAP-067_RCAP_31761116493271_IA_OCR.txt
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-068
+    supporting_artifact_hashes:
+      MET-GAP-068: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: 53140b90b73e523f54aabb59e70c256ca50375e52ca7b4111aac039fa903c298
+    record_sha256: f4600422360aae5e2b3f5ce2d66a68aaf01dc39c9dc8e3d1f4daca88e308d655
   - vector_id: MET-VEC-0150
     vector_name: 1920s-1960s Compulsory School Attendance & Denial of Michif Language
     historical_date: 1920-1960
@@ -2273,12 +2532,18 @@ vector_index:
     - MET-VEC-0129
     - MET-VEC-0155
     - MET-VEC-0156
-    source_artifact_id: null
+    source_artifact_id: MET-GAP-068
     traceability_tier: 1
-    source_artifact_hash: null
-    source_artifact_file: null
-    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: 689af07f9cfaf1900a03917fc231879c01f3381c344a14444d7e5c5a3899c862
+    source_artifact_file: MET-GAP-068_TRC_Vol3_Metis_Experience_2015_IA.pdf
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    supporting_artifact_ids:
+    - MET-GAP-049
+    - MET-GAP-065
+    supporting_artifact_hashes:
+      MET-GAP-049: 77dd865670ddd858c98de17e41dab35c8e9d34d5713ca0847207aca93dfb8941
+      MET-GAP-065: 3c0d8300bc4f899d3dc72df46931eb702703dd383ad6851e201e3ab7a18627f3
     verification_agent: prairie-metis-corpus-builder
     verification_authority: CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)
     hardened_date: '2026-12-30'
-    record_sha256: f34ca420c68654d8098ba0bc33c31480d07920059c4f6be0acc1a9b841dc71a0
+    record_sha256: 8b4f74552d9bfadfd641f2a0177db965bda0d7cf5a86d0ba09e69d8c6d3c171e

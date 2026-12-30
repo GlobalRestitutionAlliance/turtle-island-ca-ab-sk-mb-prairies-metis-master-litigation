@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-TXT-020",
+  "filename": "MET-TXT-020_cihm_48795_IA_OCR.txt",
+  "source_url": "https://archive.org/download/cihm_48795/cihm_48795_djvu.txt",
+  "final_url": "https://dn790008.ca.archive.org/0/items/cihm_48795/cihm_48795_djvu.txt",
+  "captured_at_utc": "2026-12-30T06:40:37Z",
+  "byte_size": 2822909,
+  "sha256": "3c531ef149118afb08bb656c24bce28540d70a9b577fce7f612666d0d94c32c5",
+  "content_type": "text/plain; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "UK Select Committee Report on the Hudson's Bay Company (1857, IA OCR) — HBC archive."
+}

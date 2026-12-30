@@ -42,3 +42,25 @@
 - ***Lameman*, 2008 SCC 14:** Statutory limitation periods can strike historical damages claims; declaratory relief under *MMF* / *Shot Both Sides* remains the primary non-barred remedy.
 - **Third-Party Title Protection:** No claim herein seeks to dispossess innocent current homeowners or private farmland owners holding indefeasible Torrens title (`MET-VEC-0136`).
 - **Standing / Collective Nature:** Counsel must confirm authorized collective representation versus individual descendancy class certification to avoid duplicating/conflicting with Red River Métis Treaty processes (`MET-VEC-0222`).
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-GAP-060` | `MET-GAP-060_Statutes_of_Canada_1921_v01_ch1-54_Scan.pdf` | 36,371,010 | `b1651c94f2d299d3…` | *Acts of the Parliament of Canada, 1921* (11–12 Geo. V, Vol. 1, 420-pp scan): visually verified **p. 121 `[Assented to 4th June, 1921.]`** & **p. 128 (`c. 25, s. 20`)** adding `s. 1140(1)(a)(iv)` 3-year half-breed scrip prosecution bar. |
+| `MET-GAP-050` | `MET-GAP-050_Senate_APPA_41-1_Issue25_Scrip_Secord.pdf` | 607,776 | `b53a1d9b72ce0517…` | Senate APPA 41-1 Issue 25 Official PDF (44 pp; `Secord=17`, `Flora Taylor=4`, `s.1140=12`, Bill 138, Jul 21, 1921 drop, Apr 24, 1922 Bill 54). |
+| `MET-GAP-051` | `MET-GAP-051_Tough_2013_Full_Circle_JAED_331.pdf` | 128,876 | `c294be4ff099f09e…` | Frank J. Tough (2013), *'Full Circle'* (*JAED* Vol. 8 No. 2, DOI `10.29173/jaed331` — scrip individualization & property-rights forensics). |
+| `MET-GAP-044` | `MET-GAP-044_MNA_RCMR_Scrip_Booklet_2018.pdf` | 4,778,154 | `16a1df4d8f87ea56…` | MNA / RCMR *Scrip Booklet* (2018, 28 pp): pin-cites `LAC RG13 Vol. 2170 file 1853` (Oct 14, 1921 DOJ opinion) & `LAC RG15 File 315770 Liber 151 Folio 165` (37 Lac La Biche assignments = `8,880 acres`). |
+| `MET-GAP-045` | `MET-GAP-045_UAlberta_RCMR_Davis_Scrip_Presentation_Wayback.pdf` | 62,619,890 | `8bbc2eceaa738a25…` | Zachary Davis UAlberta RCMR Scrip Presentation PDF (62 pp, 62.6 MB; March 1921 John Graham complaint against Richard Secord). |
+| `MET-TXT-031` | `MET-TXT-031_P001635_IA_OCR.txt` | 53,113 | `fcd89f197d448749…` | 1886 *Detailed Report upon All Claims to Land — North-West Half-Breed Grant* (original Commission report OCR). |
+| `MET-TXT-032` | `MET-TXT-032_northwesthalfbre00goul_IA_OCR.txt` | 14,633 | `c234ecd804f1756b…` | 1888 *North-West Half-Breed Claims Commission* (Goulet-Coté Commission OCR). |
+| `MET-SCC-003` | `MET-SCC-003_2013_SCC_14.pdf` | 787,961 | `0ca7d7aa5e767285…` | *MMF v. Canada*, 2013 SCC 14 (ss. 31–32 dishonourable delay & non-barred declarations). |
+| `MET-SCC-014` | `MET-SCC-014_2008scr1_372.pdf` | 181,756 | `ffec334ace5a17ee…` | *Canada (AG) v. Lameman*, 2008 SCC 14 (adverse limitations precedent confronted directly). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

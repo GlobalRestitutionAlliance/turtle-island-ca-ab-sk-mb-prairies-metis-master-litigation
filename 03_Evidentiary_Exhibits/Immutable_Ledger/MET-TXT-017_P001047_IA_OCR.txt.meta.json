@@ -1,0 +1,13 @@
+{
+  "artifact_id": "MET-TXT-017",
+  "filename": "MET-TXT-017_P001047_IA_OCR.txt",
+  "source_url": "https://archive.org/download/P001047/P001047_djvu.txt",
+  "final_url": "https://dn721603.ca.archive.org/0/items/P001047/P001047_djvu.txt",
+  "captured_at_utc": "2026-12-30T06:39:58Z",
+  "byte_size": 488560,
+  "sha256": "bb7dc402cc9a2f0a2feed8420436386ff474ecb52b0a612d1c8247d5908eb431",
+  "content_type": "text/plain; charset=utf-8",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
+  "notes": "CPR Contract and Act of 1881 (IA OCR) — resolves MET-GAP-010."
+}

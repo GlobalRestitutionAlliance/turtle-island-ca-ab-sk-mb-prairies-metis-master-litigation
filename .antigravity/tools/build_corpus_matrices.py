@@ -39,8 +39,11 @@ from _seed_vectors_part2 import VECTORS_PART2
 VECTOR_DIR = REPO_ROOT / ".antigravity" / "knowledge" / "vector-index"
 KB_DIR = REPO_ROOT / "00_Master_Knowledge_Base"
 LEDGER_DIR = REPO_ROOT / "03_Evidentiary_Exhibits" / "Immutable_Ledger"
+BINDINGS_FILE = REPO_ROOT / ".antigravity" / "datasets" / "vector_artifact_bindings.yaml"
 TODAY = "2026-12-30"
 NOW_ISO = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+AUTO_STATS_START = "<!-- AUTO-LEDGER-STATS:START -->"
+AUTO_STATS_END = "<!-- AUTO-LEDGER-STATS:END -->"
 
 # 14 thematic stratum crosswalk groupings (covering all 18 category tags cleanly)
 STRATA = [
@@ -151,22 +154,163 @@ TIER2_ENTITIES = [
 ]
 
 
-def load_captured_hashes() -> dict[str, dict]:
-    """Read real SHA-256 sidecars from Immutable_Ledger/ (captured artifacts only)."""
-    captured: dict[str, dict] = {}
+def scan_ledger_summary() -> dict:
+    """Scan Immutable_Ledger/*.meta.json across all sidecar schemas and verify SHA-256 + PDF magic bytes."""
+    summary: dict = {
+        "captured": {},
+        "total_clean_artifacts": 0,
+        "total_bytes": 0,
+        "total_mb": 0.0,
+        "sidecar_count": 0,
+        "failed_receipts": 0,
+        "missing_files": [],
+        "hash_mismatches": [],
+        "bad_pdfs": [],
+        "verified_count": 0,
+        "unauthenticated_count": 0,
+        "scc_pdfs": 0,
+        "cc39_brief_pdfs": 0,
+        "primary_texts": 0,
+        "rcap_vols": 0,
+        "trc_files": 0,
+        "by_prefix": collections.Counter(),
+    }
     if not LEDGER_DIR.exists():
-        return captured
+        return summary
+
     for mp in sorted(LEDGER_DIR.glob("*.meta.json")):
+        summary["sidecar_count"] += 1
         if mp.name.endswith("_FAILED.meta.json"):
+            summary["failed_receipts"] += 1
             continue
         meta = json.loads(mp.read_text(encoding="utf-8"))
-        if meta.get("verification_status") == "PUBLIC_CAPTURE_UNAUTHENTICATED" and meta.get("sha256"):
-            fpath = LEDGER_DIR / meta["artifact_filename"]
-            if fpath.exists():
-                actual = hashlib.sha256(fpath.read_bytes()).hexdigest()
-                if actual == meta["sha256"]:
-                    captured[meta["source_id"]] = meta
-    return captured
+        # Normalize both legacy (Phase F–F-4 / SCC 001-016) and newer (Phase F-5/F-6 / SCC 017) schemas
+        sid = (meta.get("source_id") or meta.get("artifact_id") or "").strip()
+        fname = (meta.get("artifact_filename") or meta.get("filename") or "").strip()
+        status = (meta.get("verification_status") or meta.get("evidentiary_status") or "").strip()
+        expected_sha = (meta.get("sha256") or "").strip()
+        if not fname:
+            summary["missing_files"].append(mp.name)
+            continue
+        fpath = LEDGER_DIR / fname
+        if not fpath.exists():
+            summary["missing_files"].append(fname)
+            continue
+
+        raw = fpath.read_bytes()
+        actual_sha = hashlib.sha256(raw).hexdigest()
+        size = len(raw)
+        if not expected_sha or actual_sha != expected_sha:
+            summary["hash_mismatches"].append(fname)
+            continue
+        if fpath.suffix.lower() == ".pdf" and not raw.startswith(b"%PDF-"):
+            summary["bad_pdfs"].append(fname)
+
+        summary["total_clean_artifacts"] += 1
+        summary["total_bytes"] += size
+        if status == "VERIFIED":
+            summary["verified_count"] += 1
+        elif status == "PUBLIC_CAPTURE_UNAUTHENTICATED":
+            summary["unauthenticated_count"] += 1
+
+        norm_id = sid.replace("_", "-")
+        parts = norm_id.split("-")
+        prefix = "-".join(parts[:2]) if len(parts) >= 2 else (norm_id or "UNKNOWN")
+        summary["by_prefix"][prefix] += 1
+
+        if fname.startswith("MET-SCC-") and fpath.suffix.lower() == ".pdf" and raw.startswith(b"%PDF-"):
+            summary["scc_pdfs"] += 1
+        if "_CC39_Brief_" in fname and fpath.suffix.lower() == ".pdf" and raw.startswith(b"%PDF-"):
+            summary["cc39_brief_pdfs"] += 1
+        if fname.startswith("MET-TXT-"):
+            summary["primary_texts"] += 1
+        if "_RCAP_" in fname:
+            summary["rcap_vols"] += 1
+        if "_TRC_" in fname:
+            summary["trc_files"] += 1
+
+        if sid and status == "PUBLIC_CAPTURE_UNAUTHENTICATED":
+            summary["captured"][norm_id] = {
+                "source_id": norm_id,
+                "artifact_filename": fname,
+                "sha256": actual_sha,
+                "bytes": size,
+                "verification_status": status,
+            }
+
+    summary["total_mb"] = round(summary["total_bytes"] / (1024 * 1024), 2)
+    return summary
+
+
+def load_captured_hashes() -> dict[str, dict]:
+    """Read real SHA-256 sidecars from Immutable_Ledger/ (captured artifacts only)."""
+    return scan_ledger_summary()["captured"]
+
+
+def build_auto_ledger_stats_block(summary: dict, total_vectors: int, single_fam_count: int) -> str:
+    """Render deterministic live-inventory Markdown bounded by AUTO_STATS markers."""
+    prefix_rows = [
+        f"| `{pfx}` | {cnt} |" for pfx, cnt in sorted(summary["by_prefix"].items())
+    ]
+    lines = [
+        AUTO_STATS_START,
+        f"*Auto-generated from `Immutable_Ledger/*.meta.json` by `build_corpus_matrices.py` ({NOW_ISO}). Curated notes outside these markers are never overwritten.*",
+        "",
+        "| Live Metric | Value |",
+        "| :--- | ---: |",
+        f"| **Clean Hashed Artifacts** | **{summary['total_clean_artifacts']}** (`{summary['total_mb']:.2f} MB`, `{summary['total_bytes']:,} B`) |",
+        f"| **Historical `*_FAILED.meta.json` Audit Receipts** | {summary['failed_receipts']} |",
+        f"| **Official SCC PDFs (`MET-SCC-*.pdf`, `%PDF-` verified)** | {summary['scc_pdfs']} |",
+        f"| **House `CC39` Bill C-39 Brief PDFs** | {summary['cc39_brief_pdfs']} |",
+        f"| **Primary-Text OCR Captures (`MET-TXT-*`)** | {summary['primary_texts']} |",
+        f"| **RCAP (1996) Volume Captures / TRC Vol. 3 Captures** | {summary['rcap_vols']} / {summary['trc_files']} |",
+        f"| **Status (`PUBLIC_CAPTURE_UNAUTHENTICATED` / `VERIFIED`)** | `{summary['unauthenticated_count']}` / **`{summary['verified_count']}`** |",
+        f"| **SHA-256 Mismatches / Missing Files / Non-PDF Headers** | `{len(summary['hash_mismatches'])}` / `{len(summary['missing_files'])}` / `{len(summary['bad_pdfs'])}` |",
+        f"| **Vectors Citing `<2` Source Families** | **{single_fam_count} / {total_vectors}** |",
+        "",
+        "| Artifact Prefix | Clean Count |",
+        "| :--- | ---: |",
+        *prefix_rows,
+        AUTO_STATS_END,
+    ]
+    return "\n".join(lines)
+
+
+def update_honest_gaps_worklist(path: Path, stats_block: str, single_fam_count: int, total_vectors: int) -> str:
+    """Safely update only the marker-bounded live-stats block; preserve 100% of curated prose."""
+    if path.exists():
+        existing = path.read_text(encoding="utf-8")
+        start_idx = existing.find(AUTO_STATS_START)
+        end_idx = existing.find(AUTO_STATS_END)
+        if start_idx != -1 and end_idx != -1 and start_idx < end_idx:
+            after_end = end_idx + len(AUTO_STATS_END)
+            updated = existing[:start_idx] + stats_block + existing[after_end:]
+            path.write_text(updated, encoding="utf-8", newline="\n")
+            return "replaced_markers"
+        # Existing file without markers: append live section without modifying curated text
+        sep = "" if existing.endswith("\n") else "\n"
+        updated = existing + sep + "\n## Live Ledger Inventory (Auto-Generated)\n\n" + stats_block + "\n"
+        path.write_text(updated, encoding="utf-8", newline="\n")
+        return "appended_markers"
+
+    # File does not exist yet: write a minimal, non-stale scaffold with live stats markers
+    scaffold = "\n".join([
+        "# Honest Gaps & Phase F/G Archival Acquisition Worklist",
+        "",
+        f"**Updated:** {TODAY}  ",
+        "**Doctrine:** Missing records, bot-gated endpoints, and unquantified damage figures are logged transparently here — NEVER papered over with invented citations or amounts, and NEVER silently skipped.",
+        "",
+        "## Live Ledger Inventory (Auto-Generated)",
+        "",
+        stats_block,
+        "",
+        "## Curated Gap & Archival Notes",
+        f"- Currently **{single_fam_count} of {total_vectors}** vectors cite `<2` source families (flagged for Phase G citation binding).",
+        "- All historic land-loss, scrip-discount, tax-sale, resource-royalty, and intergenerational harm totals remain strictly **`UNQUANTIFIED`** pending vetted forensic-economic methodology.",
+        "",
+    ])
+    path.write_text(scaffold, encoding="utf-8", newline="\n")
+    return "created_scaffold"
 
 
 def classify_actor(name: str) -> str:
@@ -240,12 +384,25 @@ def write_docx_table(path: Path, title: str, subtitle: str, headers: list[str], 
     doc.save(str(path))
 
 
+def load_artifact_bindings() -> dict[str, dict]:
+    """Load declarative primary/supporting artifact bindings YAML (modular across sister repos)."""
+    if not BINDINGS_FILE.exists():
+        return {}
+    raw = yaml.safe_load(BINDINGS_FILE.read_text(encoding="utf-8")) or {}
+    return dict(raw.get("bindings") or {})
+
+
 def main() -> int:
     VECTOR_DIR.mkdir(parents=True, exist_ok=True)
     KB_DIR.mkdir(parents=True, exist_ok=True)
 
-    captured = load_captured_hashes()
-    print(f"Verified local Phase F captures: {len(captured)}")
+    ledger_summary = scan_ledger_summary()
+    captured = ledger_summary["captured"]
+    print(
+        f"Verified Immutable_Ledger: clean={ledger_summary['total_clean_artifacts']} "
+        f"({ledger_summary['total_mb']:.2f} MB), failed_receipts={ledger_summary['failed_receipts']}, "
+        f"vector_bindable={len(captured)}, mismatches={len(ledger_summary['hash_mismatches'])}"
+    )
 
     raw_vectors = list(VECTORS_PART1) + list(VECTORS_PART2)
     by_id: dict[str, dict] = {}
@@ -274,20 +431,54 @@ def main() -> int:
     if missing_refs:
         raise ValueError(f"Broken linked_vectors references: {missing_refs[:20]}")
 
-    # Hydrate hardened omega metadata + deterministic record_sha256
+    # Hydrate declarative artifact bindings + hardened omega metadata + deterministic record_sha256
+    bindings = load_artifact_bindings()
+    print(f"Loaded declarative bindings: {len(bindings)} vectors from {BINDINGS_FILE.name}")
+    bound_artifact_ids: set[str] = set()
     vectors: list[dict] = []
     for vid in sorted(by_id.keys()):
         vec = by_id[vid]
         vec["linked_vectors"] = sorted(adj[vid])
-        art_id = vec.get("source_artifact_id")
+        bspec = bindings.get(vid, {})
+        # Apply primary override from declarative manifest when verified locally
+        override_primary = bspec.get("primary_artifact_id")
+        if override_primary:
+            norm_override = override_primary.replace("_", "-")
+            if norm_override not in captured:
+                raise ValueError(f"Binding primary_artifact_id {norm_override} for {vid} not verified in Immutable_Ledger/")
+            vec["source_artifact_id"] = norm_override
+        art_id = (vec.get("source_artifact_id") or "").replace("_", "-") or None
+        vec["source_artifact_id"] = art_id
         if art_id and art_id in captured:
             vec["source_artifact_hash"] = captured[art_id]["sha256"]
             vec["source_artifact_file"] = captured[art_id]["artifact_filename"]
             vec["status"] = "PUBLIC_CAPTURE_UNAUTHENTICATED"
+            bound_artifact_ids.add(art_id)
         else:
             vec["source_artifact_hash"] = None
             vec["source_artifact_file"] = None
             vec["status"] = "PENDING_PRIMARY_SOURCE"
+
+        # Bind supporting locally hashed artifacts (schema-uniform across all vectors)
+        sup_ids = sorted({
+            s.replace("_", "-")
+            for s in (bspec.get("supporting_artifact_ids") or [])
+            if s and s.replace("_", "-") != art_id
+        })
+        for sid in sup_ids:
+            if sid not in captured:
+                raise ValueError(f"Binding supporting_artifact_id {sid} for {vid} not verified in Immutable_Ledger/")
+            bound_artifact_ids.add(sid)
+        vec["supporting_artifact_ids"] = sup_ids
+        vec["supporting_artifact_hashes"] = {sid: captured[sid]["sha256"] for sid in sup_ids}
+
+        # Merge genuinely corroborated source families from bound local artifacts (deduplicated, order-preserved)
+        fams = list(vec.get("source_families") or [])
+        for nf in (bspec.get("add_source_families") or []):
+            if nf and nf not in fams:
+                fams.append(nf)
+        vec["source_families"] = fams
+
         vec["verification_agent"] = "prairie-metis-corpus-builder"
         vec["verification_authority"] = "CUBA_BASELINE_STANDARD / Vector-Node Doctrine (Phase H counsel review required)"
         vec["hardened_date"] = TODAY
@@ -300,6 +491,7 @@ def main() -> int:
         ).encode("utf-8")
         vec["record_sha256"] = hashlib.sha256(canonical).hexdigest()
         vectors.append(vec)
+    print(f"Bound unique ledger artifacts: {len(bound_artifact_ids)} / {len(captured)} (orphans={len(set(captured) - bound_artifact_ids)})")
 
     # Clear old shard files ONLY? Wait — policy says never delete! We overwrite vectors-0001-0050.yaml
     # and write exact non-overlapping shards.
@@ -317,7 +509,7 @@ def main() -> int:
             vec_to_shard[cv["vector_id"]] = fname
         payload = {
             "vector_index": {
-                "campaign": "turtle-island-ca-prairies-metis-master-litigation",
+                "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
                 "file_range": frange,
                 "total_vectors": len(chunk),
                 "last_updated": NOW_ISO,
@@ -343,14 +535,14 @@ def main() -> int:
         w.writerow([
             "year_start", "year_end", "vector_id", "vector_name", "era", "category",
             "historical_date", "status", "source_artifact_id", "source_artifact_sha256",
-            "linked_vector_count", "linked_vectors", "shard",
+            "supporting_artifact_ids", "linked_vector_count", "linked_vectors", "shard",
         ])
         for x in chron_fwd:
             w.writerow([
                 x["year_start"], x["year_end"], x["vector_id"], x["vector_name"], x["era"],
                 x["category"], x["historical_date"], x["status"], x.get("source_artifact_id") or "",
-                x.get("source_artifact_hash") or "", len(x["linked_vectors"]),
-                ";".join(x["linked_vectors"]), vec_to_shard[x["vector_id"]],
+                x.get("source_artifact_hash") or "", ";".join(x.get("supporting_artifact_ids") or []),
+                len(x["linked_vectors"]), ";".join(x["linked_vectors"]), vec_to_shard[x["vector_id"]],
             ])
 
     cap_linked = sum(1 for x in vectors if x["status"] == "PUBLIC_CAPTURE_UNAUTHENTICATED")
@@ -559,7 +751,7 @@ def main() -> int:
         "vector_id", "vector_name", "year_start", "year_end", "era", "category",
         "actors_count", "follow_the_money", "beneficiaries_and_dispossessed",
         "source_families", "status", "source_artifact_id", "source_artifact_sha256",
-        "evidentiary_hooks", "linked_vectors", "record_sha256",
+        "supporting_artifact_ids", "evidentiary_hooks", "linked_vectors", "record_sha256",
     ]
     with mc_csv.open("w", encoding="utf-8", newline="\n") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -570,6 +762,7 @@ def main() -> int:
                 x["category"], len(x["actors_implicated"]), x["follow_the_money"],
                 x["beneficiaries_and_dispossessed"], ";".join(x["source_families"]),
                 x["status"], x.get("source_artifact_id") or "", x.get("source_artifact_hash") or "",
+                ";".join(x.get("supporting_artifact_ids") or []),
                 x["evidentiary_hooks"], ";".join(x["linked_vectors"]), x["record_sha256"],
             ])
 
@@ -737,37 +930,15 @@ flowchart LR
 """
     (KB_DIR / "Cross_Era_Correlation_Graph.md").write_text(ceg, encoding="utf-8", newline="\n")
 
-    # 7. Honest Gaps & Archival Worklist
-    gap_lines = [
-        "# Honest Gaps & Phase F/G Archival Acquisition Worklist",
-        "",
-        f"**Updated:** {TODAY}  ",
-        "**Doctrine:** Missing records, bot-blocked downloads (`CAPTURE_FAILED`), and unquantified damage figures are logged transparently here — NEVER papered over with invented citations or amounts.",
-        "",
-        "## 1. Failed Automated Captures (24 of 36 Seeded Portals)",
-        "See `03_Evidentiary_Exhibits/EVIDENCE_INTAKE_LOG.md` for full HTTP status/error details. Primary manual/authorized acquisition targets:",
-        "- `laws-lois.justice.gc.ca` (`MET-SRC-005`..`012`): HTTP 403 bot gate — download consolidated PDFs manually for *Manitoba Act 1870*, *Constitution Acts 1867/1930/1982*, *UNDRIP Act*, *Bill C-38 (2012)*, *IAA*, *Indian Act*.",
-        "- `decisions.scc-csc.ca` (`MET-SRC-013`..`023`): HTTP 403 bot gate — download official SCC PDFs for *Powley*, *Blais*, *Cunningham*, *MMF v. Canada*, *Daniels*, *Haida Nation*, *Mikisew Cree*, *Shot Both Sides*, *Tsilhqot'in*, *Delgamuukw*, *Lameman*.",
-        "- `bac-lac.gc.ca` (`MET-SRC-025`): Connection reset — acquire LAC RG 15 Métis Scrip Series D-II-8-b/c registers and finding aids.",
-        "- `un.org` (`MET-SRC-035`) & `oas.org` (`MET-SRC-036`): HTTP 403 — acquire UNDRIP `A/RES/61/295` and 1948 American Declaration PDFs.",
-        "- `mhs.mb.ca` (`MET-SRC-026`) & `mmf.mb.ca/treaty` (`MET-SRC-030`): HTTP 404 — update URLs after verifying current site paths.",
-        "",
-        "## 2. High-Priority Uncaptured Primary Records",
-        "- Official *Statutes of Canada 2026, c. 36* (Bill C-39) Royal Assent PDF (once published in Canada Gazette Part III / Justice Laws).",
-        "- House Legislative Committee `CC39` & Special Senate Committee witness briefs/transcripts (MNC, MNO, Otipemisiwak, AFN, UBCIC).",
-        "- *Building Canada Act* / Major Projects Office Orders-in-Council designating any 'Regions of National Interest' affecting Prairie Métis territories.",
-        "- Red River Métis Self-Government Recognition and Implementation Treaty (Nov 30, 2024) executed full PDF.",
-        "- *R. v. Richard Secord* (1921) Edmonton preliminary-inquiry transcript & Flora Taylor testimony; *S.C. 1921, c. 25* full Royal Assent text.",
-        "- *Île-à-la-Crosse* April 29, 2026 SK Court of King's Bench settlement approval judgment PDF.",
-        "- Corporate/banking historical archives: HBC Archives A.1/B.239/E.16, BMO Historical Archives (1878–1905), CPKC Archives (1880–1890), Oblate/Diocesan residential-school registers.",
-        "",
-        "## 3. Single-Family Corroboration Needed",
-        f"- Currently **{len(single_fam)} of {len(vectors)}** vectors cite only one source family and remain flagged pending secondary-family corroboration or hashed primary capture.",
-        "",
-        "## 4. Unquantified Damages & Valuation Gaps",
-        "- All historic land-loss, scrip-discount, tax-sale forfeiture, resource-royalty, and intergenerational health/education totals remain strictly **`UNQUANTIFIED`** pending vetted forensic-economic methodology and primary RG 15 ledger sampling.",
-    ]
-    (KB_DIR / "Honest_Gaps_and_Archival_Worklist.md").write_text("\n".join(gap_lines) + "\n", encoding="utf-8", newline="\n")
+    # 7. Honest Gaps & Archival Worklist (safe marker-bounded live-stats update; never clobbers curated prose)
+    stats_block = build_auto_ledger_stats_block(ledger_summary, len(vectors), len(single_fam))
+    gap_mode = update_honest_gaps_worklist(
+        KB_DIR / "Honest_Gaps_and_Archival_Worklist.md",
+        stats_block,
+        len(single_fam),
+        len(vectors),
+    )
+    print(f"Honest_Gaps_and_Archival_Worklist.md update mode: {gap_mode}")
 
     print(
         f"DONE: vectors={len(vectors)}, edges={edge_count}, tier1_actors={len(actor_rows)}, "

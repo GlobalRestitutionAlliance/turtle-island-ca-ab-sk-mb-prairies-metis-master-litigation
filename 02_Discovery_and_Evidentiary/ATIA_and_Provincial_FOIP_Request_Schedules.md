@@ -18,3 +18,20 @@
 - **LAC RG 18 / RCMP & CSIS Historical Records:** Surveillance dossiers on James P. Brady, Malcolm Norris, Absalom Halkett (`MET-VEC-0151`) and early 1960s–1980s Métis organizing.
 - **LAC RG 15 / RG 2:** Unindexed scrip-fraud special investigation files (1885–1922), *R. v. Richard Secord* correspondence, and P.C. Orders-in-Council supporting `S.C. 1921, c. 25, s. 20` (`MET-VEC-0107`, `0131`–`0134`).
 - **Provincial FOIP (MB/SK/AB):** Tailings-seepage notification logs (`Kearl`, `Suncor`, `CNRL`, `MET-VEC-0210`), BHP Jansen / Sio Silica / Manitoba Hydro cumulative-effects files (`MET-VEC-0211`, `0213`).
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-ALT-002` | `MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html` | 1,628,774 | `248698538bce130e…` | `S.C. 2026, c. 36` cl. 291 (*Access to Information Act* amendment) & Part 1 *Crown consultation hub* / Major Projects Office records. |
+| `MET-GAP-070` | `MET-GAP-070_CC39_GetBriefs_13631207.html` | 256,384 | `83a175a8ddbc2bcc…` | House `CC39` `GetBriefs` Index (306 briefs; confirms `0` MMF/MN-S briefs on House record) + `MET-GAP-156` (Senate `CSCF` 158-org DOM index). |
+| `MET-GAP-044` | `MET-GAP-044_MNA_RCMR_Scrip_Booklet_2018.pdf` | 4,778,154 | `16a1df4d8f87ea56…` | Pin-cited federal archival call numbers: `LAC RG13 Vol. 2170 file 1853` (Oct 14, 1921 DOJ scrip memo) & `LAC RG15 File 315770 Liber 151 Folio 165`. |
+| `MET-GAP-055` | `MET-GAP-055_GDI_Metis_Genealogical_Research_2020.pdf` | 731,475 | `5be2c17a41bc5312…` | Gabriel Dumont Institute *Métis Genealogical Research* (2020, 10 pp — `RG 15` / Canadiana `C-149xx` microfilm series). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

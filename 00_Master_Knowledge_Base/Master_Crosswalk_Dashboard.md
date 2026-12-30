@@ -1,7 +1,7 @@
 # Master Crosswalk Dashboard — Prairie Métis Master Litigation (240 Vectors)
 
 **Generated:** 2026-12-30 | **Vectors:** 240 | **Bidirectional Edges:** 615 | **Actors (Tier 1 + 2):** 707  
-**Status:** `84` `PUBLIC_CAPTURE_UNAUTHENTICATED` · `156` `PENDING_PRIMARY_SOURCE` · `0` `VERIFIED`  
+**Status:** `224` `PUBLIC_CAPTURE_UNAUTHENTICATED` · `16` `PENDING_PRIMARY_SOURCE` · `0` `VERIFIED`  
 **Restitution Pool:** `UNQUANTIFIED` (no fabricated damage totals)
 
 ## Coverage by Era (1608–2026)

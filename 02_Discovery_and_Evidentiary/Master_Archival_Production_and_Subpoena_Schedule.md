@@ -16,3 +16,23 @@
 | **Corporate Extractive Proponents** *(non-party production where site-specific litigation arises)* | Consultation logs, cumulative-effects modeling, tailings monitoring (`Imperial Oil`, `Suncor`, `CNRL`, `Cameco`, `Orano`, `NexGen`, `BHP`, `Manitoba Hydro`, `SaskPower`, `Enbridge`, `TC Energy`) | 2004–2026 | `0163`–`0165`, `0191`, `0193`, `0202`, `0210`–`0214` | Site-specific *Haida* consultation and environmental-harm proof under Bill C-39 |
 
 > **Anti-Spoliation Note:** Send formal **Litigation Hold / Preservation Notices** immediately upon client retention for any Bill C-39 project designation consultation records, emails, Slack/Teams messages, and third-party consultant models (`MET-VEC-0232`–`0234`).
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-TXT-013` | `MET-TXT-013_primary.txt` | 80,945 | `9e91158f419944c4…` | 1670 Hudson's Bay Company Royal Charter (`MET-TXT-014` 1865 print; `MET-GAP-027` Wikisource) & `MET-GAP-057` (1869 *Deed of Surrender* Schedule C). |
+| `MET-TXT-019` | `MET-TXT-019_cihm_23097_IA_OCR.txt` | 10,318 | `aa32985c20badc51…` | 1863 *International Financial Society Ltd.: Issue of Stock in the HBC* + `MET-TXT-020` (1857 UK HBC Select Committee, 2.82 MB) + `MET-TXT-058` (1877 Confidential Dept. of Interior / Donald A. Smith HBC lands correspondence). |
+| `MET-GAP-158` | `MET-GAP-158_Treaty_No_5_1875_1910_RCAANC.html` | 79,485 | `ff6a589e66025146…` | *Treaty No. 5* (1875 & 1908–1910 Adhesions, RCAANC full text) + `MET-GAP-159` (*Treaty No. 11*, 1921, RCAANC full text) — Numbered Treaty/scrip overlap production anchors. |
+| `MET-TXT-017` | `MET-TXT-017_P001047_IA_OCR.txt` | 488,560 | `bb7dc402cc9a2f0a…` | 1881 *CPR Contract and Act* (`44 Vict., c. 1`) + `MET-TXT-018` (1882 *CPR Royal Commission Vol. I Evidence*, 3.56 MB) + `MET-TXT-037` (1873 *Pacific Scandal RC*). |
+| `MET-TXT-025` | `MET-TXT-025_centenaryofbanko00bankuoft_IA_OCR.txt` | 204,811 | `e17a935931f12d67…` | *The Centenary of the Bank of Montreal, 1817–1917* (`Smith=28`, `Stephen=12`, `Angus=6`) + `MET-TXT-026` (*Lord Strathcona*, 1914). |
+| `MET-TXT-022` | `MET-TXT-022_P003801_IA_OCR.txt` | 12,788 | `109279570772d50e…` | Oblate primary records: *La mission de Saint-Albert, O.M.I.* (Lacombe, 1919) & `MET-TXT-023` (Mgr Taché *Rapport*, 1887). |
+| `MET-GAP-056` | `MET-GAP-056_LAC_Metis_Scrip_Mirror_005005.html` | 25,364 | `37613e1163c18658…` | LAC `RG 15` series mirror (`lac-bac.gc.ca`) + `MET-GAP-093` (`collectionscanada.ca`) + `MET-TXT-031`/`032` (1886/1888 Scrip Commissions). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

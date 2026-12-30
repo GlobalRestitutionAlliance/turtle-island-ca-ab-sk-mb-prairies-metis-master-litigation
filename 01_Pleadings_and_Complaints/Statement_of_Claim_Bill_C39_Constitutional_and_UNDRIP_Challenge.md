@@ -63,3 +63,25 @@ The Plaintiffs explicitly plead around *Mikisew Cree First Nation v. Canada (Gov
 ---
 
 **Counsel Verification Checklist Before Filing:** `[ ] Confirm Plaintiff standing & community mandate` · `[ ] Identify concrete executive Order/Permit` · `[ ] Serve Notice of Constitutional Question (s. 57)` · `[ ] Replace all PENDING_PRIMARY_SOURCE anchors with certified/hashed copies`.
+
+<!-- AUTO-PRIMARY-PINCITES:START -->
+
+---
+
+## SCHEDULE OF LOCALLY HASHED PRIMARY EXHIBITS & PIN-CITES (`PUBLIC_CAPTURE_UNAUTHENTICATED`)
+
+> *Auto-wired from `03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json` (`wire_primary_pincites_to_drafts.py`). All SHA-256 digests verified against local raw bytes; zero `VERIFIED` status asserted prior to human custodial authentication and Phase H counsel sign-off.*
+
+| Exhibit ID | Local Filename | Bytes | SHA-256 (first 16) | Verified Clause / Page / Pin-Cite Note |
+| :--- | :--- | ---: | :--- | :--- |
+| `MET-ALT-002` | `MET-ALT-002_bill_c_39_45_1_royal_assent_full_text_s_c_20.html` | 1,628,774 | `248698538bce130e…` | Bill C-39 Royal Assent (`S.C. 2026, c. 36`): `Métis=0`, `UNDRIP=0`, `FPIC=0`, `accommodat*=0`, `Indigenous=64`, `s.35=34`, `consult*=79`, `exempt*=36`, `National Interest=53`, `one year=9`; Part 1 Div. 1 & 3 (*Crown consultation hub*), Div. 2 (*region of national interest*), cl. 114 (*Federal Courts Act*), cl. 291 (*ATIA*), *Northern Pipeline Act* s. 7(1), Div. 4 (*CNWA* ministerial shift). |
+| `MET-ALT-003` | `MET-ALT-003_bill_c_5_45_1_royal_assent_full_text_one_can.html` | 221,856 | `d57e47fe8a05a8f0…` | Bill C-5 Royal Assent (`S.C. 2025, c. 2`, *Building Canada Act* — 20-day enactment baseline). |
+| `MET-GAP-071` | `MET-GAP-071_CC39_Brief_Otipemisiwak_Metis_Gov.pdf` | 720,228 | `9d8f9215cdf9a318…` | House `CC39` Brief — Otipemisiwak Métis Government (9 pp; `Métis=60`, `s.35=12`, `FPIC=5`, `UNDRIP=3`). |
+| `MET-GAP-072` | `MET-GAP-072_CC39_Brief_Metis_National_Council.pdf` | 182,771 | `ba63610f9ff77acb…` | House `CC39` Brief — Métis National Council (10 pp; `Métis=44`, `s.35=6`). |
+| `MET-GAP-130` | `MET-GAP-130_CSCF_Brief_Brief_OMG_e.pdf` | 773,196 | `9840e5b35fed5169…` | Senate `CSCF` Brief — Otipemisiwak Métis Government (`Brief_OMG_e.pdf`, 773 KB). |
+| `MET-GAP-087` | `MET-GAP-087_CC39_Brief_Enbridge.pdf` | 207,617 | `f64e1e2a06e927eb…` | House `CC39` Proponent Counter-Brief — Enbridge Inc. (6 pp; `consult*=31`, `Métis=0`, `s.35=0`, `UNDRIP=0`, `FPIC=0`). |
+| `MET-SCC-003` | `MET-SCC-003_2013_SCC_14.pdf` | 787,961 | `0ca7d7aa5e767285…` | *Manitoba Metis Federation Inc. v. Canada (AG)*, 2013 SCC 14 (declaratory relief & honour of the Crown). |
+| `MET-SCC-006` | `MET-SCC-006_2018_SCC-CSC_40.pdf` | 488,423 | `4d38c7341f4e7edf…` | *Mikisew Cree First Nation v. Canada*, 2018 SCC 40 (law-making bar pleaded around via executive OIC/permit targets). |
+| `MET-SCC-010` | `MET-SCC-010_Jim_Shot_Both_Sides-en.pdf` | 547,133 | `84e89e199e158984…` | *Shot Both Sides v. Canada*, 2024 SCC 12 (declaratory relief survives statutory limitation bars). |
+
+<!-- AUTO-PRIMARY-PINCITES:END -->

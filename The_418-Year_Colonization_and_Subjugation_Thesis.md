@@ -2,7 +2,7 @@
 ## Prairie Métis Continuum: From Bill C-39 (*Building Canada Strong Act*, S.C. 2026, c. 36) Retroactively to Earliest European–Indigenous Contact
 
 > **Document Class:** Analytical Master Thesis — `DRAFT_FOR_COUNSEL_REVIEW`  
-> **Repository:** `GlobalRestitutionAlliance/turtle-island-ca-prairies-metis-master-litigation`  
+> **Repository:** `GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`  
 > **Baseline Exemplar:** `latam-us-cu-cuba-master-litigation` (`The_221-Year_Colonization_Thesis.md`)  
 > **Evidentiary Discipline:** Every statutory citation, judicial precedent, corporate figure, and historical event below is grounded in public record sources tracked in `03_Evidentiary_Exhibits/PRIMARY_PUBLIC_SOURCES.csv` and `.antigravity/knowledge/vector-index/`. No unverified claim is marked `VERIFIED`; unquantified damages remain strictly `UNQUANTIFIED`. Nothing herein constitutes filed legal advice; Phase H qualified counsel review is required before external reliance.
 

@@ -105,3 +105,15 @@
 - **OpenAlex — Métis Scrip / Half-Breed Scrip (199 works indexed, top 50 saved):** `MET-ALT-048_openalex_api_peer_reviewed_scholarship_on_me.json` (816,969 B, SHA-256 `3521d989be90eafd…`)
 - **OpenAlex — MMF v. Canada / Daniels / Mikisew Cree (1,494 works indexed, top 50 saved):** `MET-ALT-049_openalex_api_manitoba_act_s_31_mmf_v_canada.json` (1,128,720 B, SHA-256 `963f0bdeb20248d3…`)
 - **OpenAlex — UNDRIP Act & Consultation Canada (115 works indexed, top 40 saved):** `MET-ALT-050_openalex_api_building_canada_strong_act_bill.json` (791,466 B, SHA-256 `efb70ed5453c88a0…`)
+
+<!-- AUTO-PHASE-G-MINER:START -->
+
+## Phase F-5 / F-6 / F-7 / G Full-Ledger Local Mining Extension (v3)
+
+- **Total clean hashed artifacts in `Immutable_Ledger/`:** **`266`** (see `Honest_Gaps_and_Archival_Worklist.md` §4 for live byte/prefix totals).
+- **House `CC39` Bill C-39 Briefs Asymmetry Matrix:** `CC39_Briefs_Asymmetry_Matrix.{csv,md}` (**`23`** official PDF briefs quantified; `0` MMF/MN-S briefs in `CC39`).
+- **Senate `CSCF` Bill C-39 Briefs:** **42** unique Indigenous/Métis/FN/IBA/IUOE/Kwasniak PDFs (`MET-GAP-112`–`155`, 2 duplicate downloads relocated to `X:\scratch\`) + `MET-GAP-156` (158-org DOM index).
+- **Primary-Text Actor & Mechanism Co-Occurrence Web:** `Primary_Text_Actor_Cooccurrence_Web.{csv,md}` (**`115`** core primary texts/judgments/commissions mined across **`42`** actors/institutions/mechanisms).
+- **Extracted Quantities, Acreage, Statutory & Archival Refs:** `Extracted_Quantities_and_Instruments_Index.csv` (**`802`** raw pin-cited entries, all `EXTRACTED_RAW_PENDING_COUNSEL_REVIEW`; restitution pool remains **`UNQUANTIFIED`**).
+
+<!-- AUTO-PHASE-G-MINER:END -->

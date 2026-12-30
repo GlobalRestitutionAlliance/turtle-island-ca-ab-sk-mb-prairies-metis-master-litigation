@@ -1,0 +1,213 @@
+
+
+
+
+
+
+<div class="briefs-list-filter-container">
+
+    <form class="form-inline">
+        <div class="form-group search-form-group">
+            <div class="input-group">
+                <input type="text" id="FilterSearchTextBox" class="form-control" placeholder="Search Briefs by Name">
+                <div id="ClearFilter" class="clear-filter hoc-icon icon-times-circle"></div>
+                <div class="input-group-addon" style="padding:0"><button type="button" id="FilterSearchButton" class="btn btn-sm" title="Filter Results"><i class="hoc-icon icon-search"></i></button></div>
+            </div>
+        </div>
+        <div class="form-group view-form-group">
+            <div id="ViewOptionDropDown" class="dropdown view-options">
+                <div class="dropdown-toggle" id="view-dropdown" data-toggle="dropdown" >
+                    <a href="#"><span id="ViewTitle">Sort Chronologically</span> &nbsp;<i class="ion-android-arrow-dropdown" style="font-size: 16px;"></i></a>
+                </div>
+                <ul class="dropdown-menu" role="menu" aria-labelledby="view-dropdown">
+                    <li role="presentation" id="ViewOptionChronologicalItem" class=" active">
+                        <a role="menuitem" id="ViewOptionChronological" tabindex="-1">Sort Chronologically</a>
+                    </li>
+                    <li role="presentation" id="ViewOptionAlphabeticalItem" class="">
+                        <a role="menuitem" id="ViewOptionAlphabetical" tabindex="-1">Sort Alphabetically</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <img id="BriefsListContainerSpinner" class="hidden" src="/committees/Styles/images/spin_small.gif" alt="Loading" />
+    </form>
+
+</div>
+
+
+    <script language="javascript" type="text/javascript">
+
+        $(document).on("keypress", "input", function (e) {
+            var code = e.keyCode || e.which;
+            if (code == 13) {
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        $(document).ready(function () {
+
+            $("#FilterSearchTextBox").keyup(function () {
+                $(this).next().toggle(Boolean($(this).val()));
+            });
+
+            $("#ClearFilter").toggle(
+                Boolean($("#FilterSearchTextBox").val())
+            );
+
+            $("#ClearFilter").click(function () {
+                
+                $("#FilterSearchTextBox").val('');
+                FilterBriefs($('#FilterSearchTextBox').val())
+
+                //$(this).prev().val('').focus();
+                $(this).hide();
+            });
+
+        });
+
+        $("#FilterSearchButton").on("click", function () {
+                        
+            FilterBriefs($('#FilterSearchTextBox').val())
+        });
+        
+        $("#FilterSearchTextBox").keyup(function (e) {
+
+            setTimeout(function () {
+
+                if ($("#FilterSearchTextBox").val().length > 0) {
+                    FilterBriefs($('#FilterSearchTextBox').val())
+                } else {
+                    ClearFilter()
+                }
+            }, 1);
+        });
+
+        function FilterBriefs(filterText) {
+            
+            filterText = removeAccents(filterText.toLocaleLowerCase());
+            
+            var items = $('.brief-item');
+
+            $('#BriefsListContainerResultsMessage').html('');
+            items.hide();
+
+            var filteredItems = items.filter(function () {
+                return (removeAccents($(this).find('.name').text().toLowerCase()).indexOf(filterText, 0) != -1 ||
+                        removeAccents($(this).find('.joint-name').text().toLowerCase()).indexOf(filterText, 0) != -1 ||
+                        removeAccents($(this).find('.joint').text().toLowerCase()).indexOf(filterText, 0) != -1);
+            });
+
+            filteredItems.show();
+
+            if (filteredItems.length == 0){
+                $('#BriefsListContainerResultsMessage').html('No results found')
+            }
+
+            var filteredJointSubmitters = filteredItems.find('.joint-name');
+
+            filteredJointSubmitters
+                .hide()
+                .filter(function () {
+                    return ($(this).text().toLowerCase().indexOf(filterText, 0) != -1);
+                })
+                .show();
+        }
+
+        function ClearFilter(filterText) {
+            var items = $('.brief-item');
+            items.show()
+        }
+      
+        function removeAccents(name) {
+
+            name = name.replace(/À|Á|Â|Ã|Ä|Å/g, "A");
+            name = name.replace(/à|á|â|ã|ä|å/g, "a");
+            name = name.replace(/Ò|Ó|Ô|Õ|Õ|Ö|Ø/g, "O");
+            name = name.replace(/ò|ó|ô|õ|ö|ø/g, "o");
+            name = name.replace(/È|É|Ê|Ë/g, "E");
+            name = name.replace(/è|é|ê|ë/g, "e");
+            name = name.replace(/Ç|ç/g, "c");
+            name = name.replace(/Ì|Í|Î|Ï/g, "I");
+            name = name.replace(/ì|í|î|ï/g, "i");
+            name = name.replace(/Ù|Ú|Û|Ü/g, "U");
+            name = name.replace(/ù|ú|û|ü/g, "u");
+            return name;
+        }
+
+        $("#ViewOptionChronological").on("click", function () {
+            
+            document.getElementById('ViewTitle').innerHTML = 'Sort Chronologically';
+
+            $('#BriefsListContainerSpinner').removeClass("hidden");
+            //$('#BriefsListContainer').html('');
+            
+            $('#ViewOptionChronologicalItem').addClass("active");
+            $('#ViewOptionAlphabeticalItem').removeClass("active");
+
+            var a = "/committees/en/CC39/StudyActivity/GetBriefs?studyActivityId=13616307&includeFilters=False&view=Chronologically";
+
+            $.ajax({
+                url: a,
+                type: 'GET',
+                dataType: 'html',
+                // we set cache: false because GET requests are often cached by browsers
+                // IE is particularly aggressive in that respect
+                cache: false,
+                data: {},
+                success: function displayResults(results) {
+
+                    $('#BriefsListContainerSpinner').addClass("hidden");
+                    $('#BriefsListContainer').html(results);
+
+                    if ($('#FilterSearchTextBox').val() != '')
+                        FilterBriefs($('#FilterSearchTextBox').val())
+                }
+            });
+        });
+
+        $("#ViewOptionAlphabetical").on("click", function () {
+
+            document.getElementById('ViewTitle').innerHTML = 'Sort Alphabetically';
+
+            $('#BriefsListContainerSpinner').removeClass("hidden");
+            //$('#BriefsListContainer').html('');
+
+            $('#ViewOptionChronologicalItem').removeClass("active");
+            $('#ViewOptionAlphabeticalItem').addClass("active");
+
+            var a = "/committees/en/CC39/StudyActivity/GetBriefs?studyActivityId=13616307&includeFilters=False&view=Alphabetically";
+            
+            $.ajax({
+                url: a,
+                type: 'GET',
+                dataType: 'html',
+                // we set cache: false because GET requests are often cached by browsers
+                // IE is particularly aggressive in that respect
+                cache: false,
+                data: {},
+                success: function displayResults(results) {
+
+                    $('#BriefsListContainerSpinner').addClass("hidden");
+                    $('#BriefsListContainer').html(results);
+
+                    if ($('#FilterSearchTextBox').val() != '')
+                        FilterBriefs($('#FilterSearchTextBox').val())
+                }
+            });
+        });
+
+</script>
+
+
+
+
+<div id="BriefsListContainerResultsMessage"></div>
+<div id="BriefsListContainer">
+    
+    
+
+
+
+
+</div>
