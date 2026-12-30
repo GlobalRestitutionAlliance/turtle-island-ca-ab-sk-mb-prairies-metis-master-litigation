@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-042",
+  "maps_to": "MET-SRC-002",
+  "title": "OpenParliament Bill C-21 (45-1) Debate & Vote Tracker",
+  "portal_name": "OpenParliament.ca",
+  "source_family": "parliamentary_hansard",
+  "era": "2026",
+  "requested_url": "https://openparliament.ca/bills/45-1/C-21/",
+  "final_url": "https://openparliament.ca/bills/45-1/C-21/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 132175,
+  "truncated_at_cap": false,
+  "sha256": "c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa",
+  "captured_at": "2026-12-30T05:56:22Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-042_openparliament_bill_c_21_45_1_debate_vote_tr.html"
+}

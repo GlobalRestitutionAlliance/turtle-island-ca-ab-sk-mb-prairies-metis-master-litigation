@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-005",
+  "maps_to": "MET-SRC-004",
+  "title": "Bill C-53 (44-1) First Reading Full Text — Metis Self-Government Bill",
+  "portal_name": "Parliament of Canada DocumentViewer",
+  "source_family": "parliamentary_bill_text",
+  "era": "2023",
+  "requested_url": "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-53/first-reading",
+  "final_url": "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-53/first-reading",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 115898,
+  "truncated_at_cap": false,
+  "sha256": "79c8055f7897009f82cfbb2abb6f313b0a76b55ed56a80b32a0711393329bb67",
+  "captured_at": "2026-12-30T05:55:45Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-005_bill_c_53_44_1_first_reading_full_text_metis.html"
+}

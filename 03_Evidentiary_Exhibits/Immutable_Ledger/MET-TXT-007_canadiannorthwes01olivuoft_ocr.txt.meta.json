@@ -1,0 +1,16 @@
+{
+  "source_id": "MET-TXT-007",
+  "ia_identifier": "canadiannorthwes01olivuoft",
+  "year": "1914",
+  "title": "E.H. Oliver \u2014 The Canadian North-West: Minutes of Councils of Assiniboia (Vol. 1)",
+  "linked_vector": "MET-VEC-0037",
+  "requested_url": "https://archive.org/download/canadiannorthwes01olivuoft/canadiannorthwes01olivuoft_djvu.txt",
+  "final_url": "https://dn760006.eu.archive.org/0/items/canadiannorthwes01olivuoft/canadiannorthwes01olivuoft_djvu.txt",
+  "http_status": 200,
+  "bytes": 1684041,
+  "truncated_at_cap": false,
+  "sha256": "cbae62cf00dfbac6c5b1347161c6b32b7c18ed9766aa4171ea76857f6087b8a6",
+  "captured_at": "2026-12-30T05:57:51Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-007_canadiannorthwes01olivuoft_ocr.txt"
+}

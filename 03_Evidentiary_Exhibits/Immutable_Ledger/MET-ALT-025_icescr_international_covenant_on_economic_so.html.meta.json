@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-025",
+  "maps_to": "MET-VEC-0216",
+  "title": "ICESCR — International Covenant on Economic, Social and Cultural Rights (1966)",
+  "portal_name": "English Wikisource API",
+  "source_family": "open_primary_mirror",
+  "era": "1966",
+  "requested_url": "https://en.wikisource.org/wiki/International_Covenant_on_Economic,_Social_and_Cultural_Rights",
+  "final_url": "https://en.wikisource.org/wiki/International_Covenant_on_Economic,_Social_and_Cultural_Rights",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 136632,
+  "truncated_at_cap": false,
+  "sha256": "2b78fdbdd1269a6fb4f4fc6580ffaa9219c930ab14eda001c28186c0465c25a2",
+  "captured_at": "2026-12-30T05:55:50Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-025_icescr_international_covenant_on_economic_so.html"
+}

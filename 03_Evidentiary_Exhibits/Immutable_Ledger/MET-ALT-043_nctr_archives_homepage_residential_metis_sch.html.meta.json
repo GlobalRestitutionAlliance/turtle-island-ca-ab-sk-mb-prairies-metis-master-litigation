@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-043",
+  "maps_to": "MET-VEC-0155",
+  "title": "NCTR Archives Homepage — Residential & Metis School Records",
+  "portal_name": "National Centre for Truth & Reconciliation",
+  "source_family": "human_rights_archive",
+  "era": "1860-1996",
+  "requested_url": "https://nctr.ca/",
+  "final_url": "https://nctr.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 245579,
+  "truncated_at_cap": false,
+  "sha256": "c26522771be2dbab9c3e81af58bf890433330fa2ba33ddb38c9ebd7946943b2e",
+  "captured_at": "2026-12-30T05:56:22Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-043_nctr_archives_homepage_residential_metis_sch.html"
+}

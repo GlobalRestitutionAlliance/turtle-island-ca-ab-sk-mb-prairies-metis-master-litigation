@@ -1,0 +1,16 @@
+{
+  "source_id": "MET-TXT-002",
+  "ia_identifier": "cihm_30387",
+  "year": "1880",
+  "title": "Alexander Morris \u2014 The Treaties of Canada (MB & NWT, inc. Treaty 3 Half-Breed Adhesion)",
+  "linked_vector": "MET-VEC-0061",
+  "requested_url": "https://archive.org/download/cihm_30387/cihm_30387_djvu.txt",
+  "final_url": "https://dn790008.ca.archive.org/0/items/cihm_30387/cihm_30387_djvu.txt",
+  "http_status": 200,
+  "bytes": 951598,
+  "truncated_at_cap": false,
+  "sha256": "b8c63a980685357cc2648d14bae3cb4bb9de3cd3d4f8703ad42b82172cfeda44",
+  "captured_at": "2026-12-30T05:57:22Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-002_cihm_30387_ocr.txt"
+}

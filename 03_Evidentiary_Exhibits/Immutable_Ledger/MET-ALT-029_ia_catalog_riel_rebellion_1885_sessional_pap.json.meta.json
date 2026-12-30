@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-029",
+  "maps_to": "MET-VEC-0002",
+  "title": "IA Catalog: Riel Rebellion 1885 / Sessional Papers / Alexander Morris Treaties",
+  "portal_name": "Internet Archive Full Text",
+  "source_family": "primary_book_archive",
+  "era": "1885",
+  "requested_url": "https://archive.org/advancedsearch.php?q=%28%22Treaties+of+Canada+with+the+Indians%22+OR+%22Suppression+of+the+Rebellion+in+the+North-West%22+OR+%22Dominion+Lands+Act%22+OR+%22Queen+vs.+Louis+Riel%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&rows=60&output=json",
+  "final_url": "https://archive.org/advancedsearch.php?q=%28%22Treaties+of+Canada+with+the+Indians%22+OR+%22Suppression+of+the+Rebellion+in+the+North-West%22+OR+%22Dominion+Lands+Act%22+OR+%22Queen+vs.+Louis+Riel%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&rows=60&output=json",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 15530,
+  "truncated_at_cap": false,
+  "sha256": "eda4216c45aa81c201059f1269ac4eada161ad405cd334aadfa44107a1980b54",
+  "captured_at": "2026-12-30T05:55:54Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-029_ia_catalog_riel_rebellion_1885_sessional_pap.json"
+}

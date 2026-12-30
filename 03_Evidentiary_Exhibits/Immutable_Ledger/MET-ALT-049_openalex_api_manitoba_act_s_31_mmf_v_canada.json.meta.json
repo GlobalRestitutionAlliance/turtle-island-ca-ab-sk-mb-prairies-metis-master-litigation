@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-049",
+  "maps_to": "MET-VEC-0185",
+  "title": "OpenAlex API: Manitoba Act s. 31, MMF v. Canada, Daniels, Powley & Mikisew Cree",
+  "portal_name": "OpenAlex Scholarly API",
+  "source_family": "academic_database",
+  "era": "1990-2026",
+  "requested_url": "https://api.openalex.org/works?search=%22Manitoba+Metis+Federation%22+OR+%22Daniels+v+Canada%22+OR+%22Mikisew+Cree%22&per-page=50&sort=cited_by_count:desc",
+  "final_url": "https://api.openalex.org/works?search=%22Manitoba+Metis+Federation%22+OR+%22Daniels+v+Canada%22+OR+%22Mikisew+Cree%22&per-page=50&sort=cited_by_count:desc",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 1128720,
+  "truncated_at_cap": false,
+  "sha256": "963f0bdeb20248d3f7d6fdb59c92eebc8c0e90c182fb06ca6905ec96ae1dad16",
+  "captured_at": "2026-12-30T05:56:25Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-049_openalex_api_manitoba_act_s_31_mmf_v_canada.json"
+}

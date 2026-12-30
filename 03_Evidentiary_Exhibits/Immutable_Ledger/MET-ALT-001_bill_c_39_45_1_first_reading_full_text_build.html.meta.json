@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-001",
+  "maps_to": "MET-SRC-001",
+  "title": "Bill C-39 (45-1) First Reading Full Text — Building Canada Strong Act",
+  "portal_name": "Parliament of Canada DocumentViewer",
+  "source_family": "parliamentary_bill_text",
+  "era": "2026",
+  "requested_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/first-reading",
+  "final_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/first-reading",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 1829610,
+  "truncated_at_cap": false,
+  "sha256": "5acae4079a99c53489dcc55921802979b5ef6783922f64dbe34bed914b8b14cd",
+  "captured_at": "2026-12-30T05:55:43Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-001_bill_c_39_45_1_first_reading_full_text_build.html"
+}

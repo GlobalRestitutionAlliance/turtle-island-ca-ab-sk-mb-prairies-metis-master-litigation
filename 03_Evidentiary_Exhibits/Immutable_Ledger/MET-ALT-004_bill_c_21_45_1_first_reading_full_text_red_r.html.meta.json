@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-004",
+  "maps_to": "MET-SRC-002",
+  "title": "Bill C-21 (45-1) First Reading Full Text — Red River Metis Treaty Act",
+  "portal_name": "Parliament of Canada DocumentViewer",
+  "source_family": "parliamentary_bill_text",
+  "era": "2026",
+  "requested_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-21/first-reading",
+  "final_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-21/first-reading",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 72730,
+  "truncated_at_cap": false,
+  "sha256": "9d8036dbdadb36e0f46d52bf3f5ccebcc8b649a0295ddbbc0d487c4f4f312378",
+  "captured_at": "2026-12-30T05:55:45Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-004_bill_c_21_45_1_first_reading_full_text_red_r.html"
+}

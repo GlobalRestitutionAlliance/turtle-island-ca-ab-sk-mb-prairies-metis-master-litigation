@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-050",
+  "maps_to": "MET-VEC-0201",
+  "title": "OpenAlex API: Building Canada Strong Act / Bill C-39 / UNDRIP Act s. 5 Canada",
+  "portal_name": "OpenAlex Scholarly API",
+  "source_family": "academic_database",
+  "era": "2020-2026",
+  "requested_url": "https://api.openalex.org/works?search=%22UNDRIP+Act%22+Canada+consultation&per-page=40&sort=publication_date:desc",
+  "final_url": "https://api.openalex.org/works?search=%22UNDRIP+Act%22+Canada+consultation&per-page=40&sort=publication_date:desc",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 791466,
+  "truncated_at_cap": false,
+  "sha256": "efb70ed5453c88a0f829d072740f0f0987a2b3673cf35454985662fd2b11858a",
+  "captured_at": "2026-12-30T05:56:25Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-050_openalex_api_building_canada_strong_act_bill.json"
+}

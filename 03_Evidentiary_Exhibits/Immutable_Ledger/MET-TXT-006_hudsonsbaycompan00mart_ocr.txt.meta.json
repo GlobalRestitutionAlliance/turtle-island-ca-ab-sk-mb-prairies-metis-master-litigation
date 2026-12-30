@@ -1,0 +1,16 @@
+{
+  "source_id": "MET-TXT-006",
+  "ia_identifier": "hudsonsbaycompan00mart",
+  "year": "1898",
+  "title": "Archer Martin \u2014 HBC Land Tenures and the Occupation of Assiniboia",
+  "linked_vector": "MET-VEC-0036",
+  "requested_url": "https://archive.org/download/hudsonsbaycompan00mart/hudsonsbaycompan00mart_djvu.txt",
+  "final_url": "https://dn760107.eu.archive.org/0/items/hudsonsbaycompan00mart/hudsonsbaycompan00mart_djvu.txt",
+  "http_status": 200,
+  "bytes": 618034,
+  "truncated_at_cap": false,
+  "sha256": "b911fdb4aeebb0d7e87e175ce1b82dc25956ec8dcac02ba3351149b39807c383",
+  "captured_at": "2026-12-30T05:57:46Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-006_hudsonsbaycompan00mart_ocr.txt"
+}

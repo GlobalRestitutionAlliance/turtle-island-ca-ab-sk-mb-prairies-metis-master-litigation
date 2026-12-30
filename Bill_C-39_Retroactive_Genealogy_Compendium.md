@@ -62,7 +62,22 @@ Every structural lever inside Bill C-39 maps directly onto an earlier Canadian/B
 
 ---
 
-## III. Evidentiary Verification Action Items (Phase F/G)
-- Obtain official *Statutes of Canada 2026, c. 36* Royal Assent PDF from `laws-lois.justice.gc.ca` / `parl.ca` once published, compute SHA-256, and map exact section numbers of every amended statute.
+## III. Verified Enacted-Text Findings (`MET-ALT-002`, 1,628,774 B, SHA-256 `248698538bce130e…`)
+
+Extracted deterministically from the **full Royal Assent HTML** of `S.C. 2026, c. 36` captured directly from `parl.ca/DocumentViewer` (`00_Master_Knowledge_Base/Captured_Primary_Evidence_Digest.md`):
+
+- **Exact Statutory Term Counts (Tag-Normalized):** `Indigenous` = **64** · `Constitution Act, 1982` = **14** · `section 35` = **34** (incl. cross-Act refs) · `consult*` = **79** · `exempt*` = **36** · `National Interest` = **53** · `one year` = **9** · **`Métis` = 0** · **`United Nations` / `UNDRIP` = 0** · **`accommodat*` = 0** · **`free, prior and informed` = 0**.
+- **Critical Newly Verified Clauses & Consequential Amendments:**
+  - **Creates a *"Crown consultation hub"*** coordinating Indigenous consultations across designated projects (`Part 1, Div. 1 & Div. 3`).
+  - ***Building Canada Act* (`Part 1, Div. 2`)** — establishes `"region of national interest"` pathway mirroring national-interest projects.
+  - ***Federal Courts Act* (`cl. 114`)** — consequential amendment tied to `Part 1, Div. 2`.
+  - ***Northern Pipeline Act* (`s. 7(1)`)** — expands designated officer powers under `CER Act`.
+  - ***Nuclear Safety and Control Act* (`Part 1, Div. 1`)** — nuclear/uranium assessment coordination/delegation.
+  - ***Canadian Navigable Waters Act* (`Part 1, Div. 4`)** — requires Minister of Transport to weigh **"feasibility of the terms and conditions"** and shifts powers from Governor in Council to Minister.
+  - ***Access to Information Act* (`cl. 291`)** — consequential amendment tied to `Part 2, Div. 6` repeal.
+  - ***Enabling Digital Trade Act* (`Part 2, Div. 8`)**, ***Department of Transport Act***, ***Canada Transportation Act***, ***Canada Marine Act***, ***Marine Liability Act***, ***Safeguarding Canada's Seas and Skies Act***, ***Coasting Trade Act***, ***International Bridges and Tunnels Act***.
+
+## IV. Remaining Evidentiary Verification Action Items (Phase F/G)
 - Retrieve House Legislative Committee `CC39` evidence transcripts and Special Senate Committee witness briefs from MNC, MNO, Otipemisiwak Métis Government, AFN, and federal officials.
 - Retrieve any *Building Canada Act* / Major Projects Office "Regions of National Interest" Gazette Orders-in-Council affecting Manitoba, Saskatchewan, or Alberta Métis harvesting and cultural territories.
+- Complete human verification in browser for blocked `decisions.scc-csc.ca` PDFs (*Powley*, *MMF*, *Daniels*, *Mikisew Cree*, *Shot Both Sides*, etc.) or obtain certified SCC copies.

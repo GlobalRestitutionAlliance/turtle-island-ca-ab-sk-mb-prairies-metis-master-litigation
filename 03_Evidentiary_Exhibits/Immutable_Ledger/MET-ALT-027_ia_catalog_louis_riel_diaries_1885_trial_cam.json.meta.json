@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-027",
+  "maps_to": "MET-VEC-0097",
+  "title": "IA Catalog: Louis Riel Diaries / 1885 Trial / Campbell Memo / Manitoba Act / Scrip",
+  "portal_name": "Internet Archive Search API",
+  "source_family": "data_archive_index",
+  "era": "1816-1996",
+  "requested_url": "https://archive.org/advancedsearch.php?q=%28%22louis+riel%22+OR+%22half-breed+scrip%22+OR+%22manitoba+act%22+OR+%22ewing+commission%22+OR+%22red+river+settlement%22+OR+%22coltman%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&fl%5B%5D=subject&sort%5B%5D=downloads+desc&rows=100&output=json",
+  "final_url": "https://archive.org/advancedsearch.php?q=%28%22louis+riel%22+OR+%22half-breed+scrip%22+OR+%22manitoba+act%22+OR+%22ewing+commission%22+OR+%22red+river+settlement%22+OR+%22coltman%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&fl%5B%5D=subject&sort%5B%5D=downloads+desc&rows=100&output=json",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 158989,
+  "truncated_at_cap": false,
+  "sha256": "6fd3278d1749e01e75318f598fb9cb0b6c6870f94fc123fa74cac79614405abb",
+  "captured_at": "2026-12-30T05:55:51Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-027_ia_catalog_louis_riel_diaries_1885_trial_cam.json"
+}

@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-031",
+  "maps_to": "MET-SRC-030",
+  "title": "MMF Homepage — Red River Metis Treaty & Governance Links",
+  "portal_name": "Manitoba Metis Federation (MMF)",
+  "source_family": "metis_governance",
+  "era": "2024-2026",
+  "requested_url": "https://www.mmf.mb.ca/",
+  "final_url": "https://www.mmf.mb.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 99215,
+  "truncated_at_cap": false,
+  "sha256": "6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535",
+  "captured_at": "2026-12-30T05:56:16Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-031_mmf_homepage_red_river_metis_treaty_governan.html"
+}

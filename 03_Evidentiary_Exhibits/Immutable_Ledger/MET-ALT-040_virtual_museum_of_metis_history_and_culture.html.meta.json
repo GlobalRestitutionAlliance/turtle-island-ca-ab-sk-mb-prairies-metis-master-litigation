@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-040",
+  "maps_to": "MET-VEC-0003",
+  "title": "Virtual Museum of Metis History and Culture Homepage",
+  "portal_name": "Virtual Museum of Metis History (GDI)",
+  "source_family": "metis_governance",
+  "era": "1816-1990",
+  "requested_url": "https://www.metismuseum.ca/",
+  "final_url": "https://www.metismuseum.ca/",
+  "http_status": 200,
+  "content_type": "text/html;;charset=UTF-8",
+  "bytes": 10856,
+  "truncated_at_cap": false,
+  "sha256": "42e53055552ba2cda07b480c719750551eaede3ef48aa2773699eebd6c61e45f",
+  "captured_at": "2026-12-30T05:56:20Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-040_virtual_museum_of_metis_history_and_culture.html"
+}

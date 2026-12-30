@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-007",
+  "maps_to": "MET-SRC-010",
+  "title": "Bill C-38 (41-1) Royal Assent Full Text — Jobs, Growth and Long-term Prosperity Act",
+  "portal_name": "Parliament of Canada DocumentViewer",
+  "source_family": "parliamentary_bill_text",
+  "era": "2012",
+  "requested_url": "https://www.parl.ca/DocumentViewer/en/41-1/bill/C-38/royal-assent",
+  "final_url": "https://www.parl.ca/DocumentViewer/en/41-1/bill/C-38/royal-assent",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 86777,
+  "truncated_at_cap": false,
+  "sha256": "182190842e7191a284955d05735de01b2f87152969ae555affb6a80e7141d53a",
+  "captured_at": "2026-12-30T05:55:45Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-007_bill_c_38_41_1_royal_assent_full_text_jobs_g.html"
+}

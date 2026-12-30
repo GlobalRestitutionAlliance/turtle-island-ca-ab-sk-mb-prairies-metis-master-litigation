@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-009",
+  "maps_to": "MET-SRC-008",
+  "title": "British North America Act 1867 (Constitution Act, 1867, 30 & 31 Vict. c. 3)",
+  "portal_name": "UK National Archives (legislation.gov.uk)",
+  "source_family": "imperial_statute",
+  "era": "1867",
+  "requested_url": "https://www.legislation.gov.uk/ukpga/Vict/30-31/3/enacted",
+  "final_url": "https://www.legislation.gov.uk/ukpga/Vict/30-31/3/enacted",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 181301,
+  "truncated_at_cap": false,
+  "sha256": "8f3ae0bcfab8725f050952b8b559bf37840ffe8b1b26bc1f3ac77c100a60a411",
+  "captured_at": "2026-12-30T05:55:47Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-009_british_north_america_act_1867_constitution.html"
+}

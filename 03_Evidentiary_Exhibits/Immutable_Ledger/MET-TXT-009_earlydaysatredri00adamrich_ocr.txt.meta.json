@@ -1,0 +1,16 @@
+{
+  "source_id": "MET-TXT-009",
+  "ia_identifier": "earlydaysatredri00adamrich",
+  "year": "1894",
+  "title": "Ann Adams \u2014 Early Days at Red River Settlement, 1821-1829 (first-hand reminiscence)",
+  "linked_vector": "MET-VEC-0034",
+  "requested_url": "https://archive.org/download/earlydaysatredri00adamrich/earlydaysatredri00adamrich_djvu.txt",
+  "final_url": "https://dn760104.eu.archive.org/0/items/earlydaysatredri00adamrich/earlydaysatredri00adamrich_djvu.txt",
+  "http_status": 200,
+  "bytes": 81721,
+  "truncated_at_cap": false,
+  "sha256": "054d2b950f6ef289909bbefccc84fb990cc8706b84ccff5d045b15421212eedc",
+  "captured_at": "2026-12-30T05:57:57Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-009_earlydaysatredri00adamrich_ocr.txt"
+}

@@ -1,0 +1,16 @@
+{
+  "source_id": "MET-TXT-011",
+  "ia_identifier": "cihm_39318",
+  "year": "1874",
+  "title": "US Dept. of the Interior \u2014 Half-Breed Scrip, Chippewas of Lake Superior (comparative)",
+  "linked_vector": "MET-VEC-0003",
+  "requested_url": "https://archive.org/download/cihm_39318/cihm_39318_djvu.txt",
+  "final_url": "https://dn790001.ca.archive.org/0/items/cihm_39318/cihm_39318_djvu.txt",
+  "http_status": 200,
+  "bytes": 1416304,
+  "truncated_at_cap": false,
+  "sha256": "d9100b61079d7381dcd21830f1e996a227e4228ae523df1089f912888b540205",
+  "captured_at": "2026-12-30T05:58:02Z",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-TXT-011_cihm_39318_ocr.txt"
+}

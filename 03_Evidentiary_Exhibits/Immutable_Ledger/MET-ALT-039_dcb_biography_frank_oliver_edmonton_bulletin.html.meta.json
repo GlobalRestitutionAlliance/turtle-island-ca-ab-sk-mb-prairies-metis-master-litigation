@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-039",
+  "maps_to": "MET-VEC-0074",
+  "title": "DCB Biography: Frank Oliver — Edmonton Bulletin & Interior Minister",
+  "portal_name": "Dictionary of Canadian Biography",
+  "source_family": "biographical_archive",
+  "era": "1853-1933",
+  "requested_url": "https://www.biographi.ca/en/bio/oliver_frank_16E.html",
+  "final_url": "https://www.biographi.ca/en/bio/oliver_frank_16E.html",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 135963,
+  "truncated_at_cap": false,
+  "sha256": "2c022130f55852b97766bd2e4e9c4bc41eac7954f92c15ff9c22c784a626ae2a",
+  "captured_at": "2026-12-30T05:56:20Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-039_dcb_biography_frank_oliver_edmonton_bulletin.html"
+}

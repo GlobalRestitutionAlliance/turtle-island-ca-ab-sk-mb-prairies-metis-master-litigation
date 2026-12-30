@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-013",
+  "maps_to": "MET-SRC-006",
+  "title": "Canada Act 1982 (c. 11) incl. Schedule B Constitution Act, 1982 (s. 35)",
+  "portal_name": "UK National Archives (legislation.gov.uk)",
+  "source_family": "imperial_statute",
+  "era": "1982",
+  "requested_url": "https://www.legislation.gov.uk/ukpga/1982/11/enacted",
+  "final_url": "https://www.legislation.gov.uk/ukpga/1982/11/enacted",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 234468,
+  "truncated_at_cap": false,
+  "sha256": "2b016b8235aea043c5a58b3b2a1f944d5fc743c610ae70f37ece996c8ca7ce0b",
+  "captured_at": "2026-12-30T05:55:47Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-013_canada_act_1982_c_11_incl_schedule_b_constit.html"
+}

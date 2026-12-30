@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-041",
+  "maps_to": "MET-SRC-001",
+  "title": "Standing Senate Committee / Aboriginal Peoples Studies Portal (OpenParliament Bills)",
+  "portal_name": "Senate of Canada / Academic Scrip Record",
+  "source_family": "parliamentary_committee",
+  "era": "1921",
+  "requested_url": "https://openparliament.ca/bills/45-1/C-39/",
+  "final_url": "https://openparliament.ca/bills/45-1/C-39/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 119912,
+  "truncated_at_cap": false,
+  "sha256": "30f165b1d6f07dbfa40f6f3426b5b3bd28a19e7a4654e66f811b26c999e50060",
+  "captured_at": "2026-12-30T05:56:21Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-041_standing_senate_committee_aboriginal_peoples.html"
+}

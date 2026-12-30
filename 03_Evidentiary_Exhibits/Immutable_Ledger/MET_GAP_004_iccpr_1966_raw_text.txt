@@ -1,0 +1,20 @@
+{{header
+ | title      = International Covenant on Civil and Political Rights
+ | author     = |override_author=United Nations
+ | translator = 
+ | section    = 
+ | previous   = 
+ | next       = [[Optional Protocol to the International Covenant on Civil and Political Rights]]
+ | year = 1966
+ | portal = United Nations
+ | wikipedia = International Covenant on Civil and Political Rights
+ | notes      = Adopted and opened for signature, ratification and accession by General Assembly resolution 2200A (XXI) of 16 December 1966 entry into force 23 March 1976, in accordance with Article 49 status of ratifications declarations and reservations
+}}
+<pages index="UN Treaty Series - vol 999.pdf" from=180 to=194  />
+
+{{rule|10em|align=left}}
+{{smallrefs}}
+
+{{PD-UN}}
+[[Category:UN General Assembly Resolutions]]
+[[Category:Human rights]]

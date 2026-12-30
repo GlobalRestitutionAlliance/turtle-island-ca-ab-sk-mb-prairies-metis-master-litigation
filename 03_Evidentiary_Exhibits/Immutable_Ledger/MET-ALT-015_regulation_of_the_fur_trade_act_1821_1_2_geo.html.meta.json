@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-015",
+  "maps_to": "MET-VEC-0034",
+  "title": "Regulation of the Fur Trade Act 1821 (1 & 2 Geo. 4 c. 66)",
+  "portal_name": "UK National Archives (legislation.gov.uk)",
+  "source_family": "imperial_statute",
+  "era": "1821",
+  "requested_url": "https://www.legislation.gov.uk/ukpga/Geo4/1-2/66/enacted",
+  "final_url": "https://www.legislation.gov.uk/ukpga/Geo4/1-2/66/enacted",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 20302,
+  "truncated_at_cap": false,
+  "sha256": "63030de99883500d10e9b1fc6a03c94d9cabd98e25c9bf7b83088e50d6dd9d04",
+  "captured_at": "2026-12-30T05:55:47Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-015_regulation_of_the_fur_trade_act_1821_1_2_geo.html"
+}

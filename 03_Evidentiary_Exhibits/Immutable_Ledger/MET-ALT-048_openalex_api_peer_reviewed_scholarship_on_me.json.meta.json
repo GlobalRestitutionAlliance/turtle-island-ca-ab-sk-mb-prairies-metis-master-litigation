@@ -1,0 +1,19 @@
+{
+  "source_id": "MET-ALT-048",
+  "maps_to": "MET-VEC-0003",
+  "title": "OpenAlex API: Peer-reviewed scholarship on Metis scrip fraud & S.C. 1921 c. 25",
+  "portal_name": "OpenAlex Scholarly API",
+  "source_family": "academic_database",
+  "era": "1990-2026",
+  "requested_url": "https://api.openalex.org/works?search=%22Metis+scrip%22+OR+%22half-breed+scrip%22&per-page=50&sort=cited_by_count:desc",
+  "final_url": "https://api.openalex.org/works?search=%22Metis+scrip%22+OR+%22half-breed+scrip%22&per-page=50&sort=cited_by_count:desc",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 816969,
+  "truncated_at_cap": false,
+  "sha256": "3521d989be90eafd96c0d5977aed1e4fadc7294bbadd575e187b0cad845c2ae8",
+  "captured_at": "2026-12-30T05:56:24Z",
+  "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
+  "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_filename": "MET-ALT-048_openalex_api_peer_reviewed_scholarship_on_me.json"
+}
