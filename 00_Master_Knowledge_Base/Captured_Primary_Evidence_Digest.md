@@ -112,7 +112,7 @@
 
 - **Total clean hashed artifacts in `Immutable_Ledger/`:** **`266`** (see `Honest_Gaps_and_Archival_Worklist.md` §4 for live byte/prefix totals).
 - **House `CC39` Bill C-39 Briefs Asymmetry Matrix:** `CC39_Briefs_Asymmetry_Matrix.{csv,md}` (**`23`** official PDF briefs quantified; `0` MMF/MN-S briefs in `CC39`).
-- **Senate `CSCF` Bill C-39 Briefs:** **42** unique Indigenous/Métis/FN/IBA/IUOE/Kwasniak PDFs (`MET-GAP-112`–`155`, 2 duplicate downloads relocated to `X:\scratch\`) + `MET-GAP-156` (158-org DOM index).
+- **Senate `CSCF` Bill C-39 Briefs:** **42** unique Indigenous/Métis/FN/IBA/IUOE/Kwasniak PDFs (`MET-GAP-112`–`155`, 2 duplicate downloads relocated to `[scratch]\`) + `MET-GAP-156` (158-org DOM index).
 - **Primary-Text Actor & Mechanism Co-Occurrence Web:** `Primary_Text_Actor_Cooccurrence_Web.{csv,md}` (**`115`** core primary texts/judgments/commissions mined across **`42`** actors/institutions/mechanisms).
 - **Extracted Quantities, Acreage, Statutory & Archival Refs:** `Extracted_Quantities_and_Instruments_Index.csv` (**`802`** raw pin-cited entries, all `EXTRACTED_RAW_PENDING_COUNSEL_REVIEW`; restitution pool remains **`UNQUANTIFIED`**).
 

@@ -330,7 +330,7 @@ def main() -> int:
             "",
             f"- **Total clean hashed artifacts in `Immutable_Ledger/`:** **`{len(metas)}`** (see `Honest_Gaps_and_Archival_Worklist.md` §4 for live byte/prefix totals).",
             f"- **House `CC39` Bill C-39 Briefs Asymmetry Matrix:** `CC39_Briefs_Asymmetry_Matrix.{{csv,md}}` (**`{len(cc39_rows)}`** official PDF briefs quantified; `0` MMF/MN-S briefs in `CC39`).",
-            f"- **Senate `CSCF` Bill C-39 Briefs:** **42** unique Indigenous/Métis/FN/IBA/IUOE/Kwasniak PDFs (`MET-GAP-112`–`155`, 2 duplicate downloads relocated to `X:\\scratch\\`) + `MET-GAP-156` (158-org DOM index).",
+            f"- **Senate `CSCF` Bill C-39 Briefs:** **42** unique Indigenous/Métis/FN/IBA/IUOE/Kwasniak PDFs (`MET-GAP-112`–`155`, 2 duplicate downloads relocated to `[scratch]\\`) + `MET-GAP-156` (158-org DOM index).",
             f"- **Primary-Text Actor & Mechanism Co-Occurrence Web:** `Primary_Text_Actor_Cooccurrence_Web.{{csv,md}}` (**`{scanned_docs}`** core primary texts/judgments/commissions mined across **`{len(co_rows)}`** actors/institutions/mechanisms).",
             f"- **Extracted Quantities, Acreage, Statutory & Archival Refs:** `Extracted_Quantities_and_Instruments_Index.csv` (**`{len(qty_rows)}`** raw pin-cited entries, all `EXTRACTED_RAW_PENDING_COUNSEL_REVIEW`; restitution pool remains **`UNQUANTIFIED`**).",
             "",

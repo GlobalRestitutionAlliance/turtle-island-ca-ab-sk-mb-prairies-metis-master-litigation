@@ -14,7 +14,7 @@
 | `MET-GAP-160` | `MET-GAP-160_Bill_C45_Jobs_and_Growth_Act_2012_SC_2012_c31.html` | 48,976 | `3aa92eb40c55fafb` | `MET-VEC-0189` | Official `parl.ca` Bill C-45 (`41-1`) Royal Assent page. |
 | `MET-GAP-161` | `MET-GAP-161_Saskatchewan_First_Act_SS_2023_c9_FAOLEX.pdf` | 193,185 | `fa53bff72963c199` | `MET-VEC-0217` | 10-pp PDF of *The Saskatchewan First Act*, `S.S. 2023, c. 9`. |
 | `MET-GAP-162` | `MET-GAP-162_Alberta_Sovereignty_Act_SA_2022_cA33p8.html` | 48,844 | `9038bcacbbba081d` | `MET-VEC-0217` | Official `alberta.ca` overview (`kings-printer.alberta.ca` PDF returned `403`, tracked in `PROV_EXH_04`). |
-| `MET-GAP-163` | `MET-GAP-163_TMX_Approval_PC_2019_0820.html` | 424,404 | `49001d3731df9501` | `MET-VEC-0202` | TMX secondary mirror referencing `P.C. 2019-0820` (official OIC PDF tracked in `PROV_EXH_04`; initial wrong-ID `attach=38162` `P.C. 2019-0834` relocated to `X:\scratch\metis_f8_wrong_oic_relocation_20261230_062249`). |
+| `MET-GAP-163` | `MET-GAP-163_TMX_Approval_PC_2019_0820.html` | 424,404 | `49001d3731df9501` | `MET-VEC-0202` | TMX secondary mirror referencing `P.C. 2019-0820` (official OIC PDF tracked in `PROV_EXH_04`; initial wrong-ID `attach=38162` `P.C. 2019-0834` relocated to `[scratch]\metis_f8_wrong_oic_relocation_20261230_062249`). |
 | `MET-GAP-164` | `MET-GAP-164_Bill_C45_Jobs_and_Growth_Act_2012_41-1_C-45_3.pdf` | 1,752,841 | `9f9344d0c41adef4` | `MET-VEC-0189` | Full 430-pp official Parliament of Canada PDF of Bill C-45 (`C-45_3.PDF`). |
 | `MET-TXT-051` | `MET-TXT-051_P000079_IA_OCR.txt` | 64,221 | `5bcbda0fe8b9b36a` | `MET-VEC-0025` | J.B. Tyrrell, *Journeys of David Thompson* (IA OCR). |
 | `MET-TXT-052` | `MET-TXT-052_voyagesfrommont00mackgoog_IA_OCR.txt` | 505,050 | `8ab6696137fbecdc` | `MET-VEC-0027` | Alexander Mackenzie, *Voyages from Montreal* (IA OCR). |
@@ -26,7 +26,7 @@
 | `MET-TXT-059` | `MET-TXT-059_P001777_IA_OCR.txt` | 384,853 | `fee191780a604001` | `MET-VEC-0048`, `0062` | *Short History of Surveys — Dominion Lands System, 1869–1889* (1892 Sessional Papers No. 13, Peel IA OCR). |
 
 ## 2. Wrong-ID Relocation Receipt (File Retention Policy — Zero Deletions)
-- Initial `MET-GAP-163` (`orders-in-council.canada.ca/attachment.php?attach=38162`) returned `P.C. 2019-0834` instead of TMX `P.C. 2019-0820`. Moved (never deleted) with `.meta.json` to `X:\scratch\metis_f8_wrong_oic_relocation_20261230_062249` with `README.md`, `restore.ps1`, and `X:\scratch\MANIFEST.jsonl` line.
+- Initial `MET-GAP-163` (`orders-in-council.canada.ca/attachment.php?attach=38162`) returned `P.C. 2019-0834` instead of TMX `P.C. 2019-0820`. Moved (never deleted) with `.meta.json` to `[scratch]\metis_f8_wrong_oic_relocation_20261230_062249` with `README.md`, `restore.ps1`, and `[scratch]\MANIFEST.jsonl` line.
 
 ## 3. Pending-Evidence Hub & Sister-Repo Alignment
 - Built **`02_Discovery_and_Evidentiary/PENDING_RESEARCH_AND_OPEN_ITEMS/`** (Cuba baseline: `00_README_PENDING_AND_MISSING_EVIDENCE_HUB.md`, `PENDING_VECTORS_RESEARCH_WORKLIST.csv`, `OPEN_PORTAL_ERRORS_AND_BLOCKED_CAPTURES.csv`, and `Provisional_Written_Reference_Exhibits/PROV_EXH_01..06`).

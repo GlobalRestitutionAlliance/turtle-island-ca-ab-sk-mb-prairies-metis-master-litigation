@@ -19,7 +19,7 @@
 | `MET-TXT-066` | `MET-TXT-066_crs-r43870.13_IA_OCR.txt` | 67,818 | `d80e582d9b59645c` | `MET-VEC-0191` | U.S. CRS `R43870` (June 7, 2019) — *Congressional Roll Call Votes on the Keystone XL Pipeline*. |
 
 ## 2. Noisy Keyword Relocations (File Retention Policy — Zero Deletions)
-- `MET-TXT-061` (1893 *Brandon Mail*), `MET-TXT-062` (FCPP *Tides Foundation*), and `MET-TXT-063` (1915 *Blairmore Enterprise*) plus `.meta.json` sidecars were **moved** (never deleted) to `X:\scratch\metis_f9_noisy_ia_relocation_20261230_063322` with `README.md`, `restore.ps1`, and `X:\scratch\MANIFEST.jsonl` line.
+- `MET-TXT-061` (1893 *Brandon Mail*), `MET-TXT-062` (FCPP *Tides Foundation*), and `MET-TXT-063` (1915 *Blairmore Enterprise*) plus `.meta.json` sidecars were **moved** (never deleted) to `[scratch]\metis_f9_noisy_ia_relocation_20261230_063322` with `README.md`, `restore.ps1`, and `[scratch]\MANIFEST.jsonl` line.
 
 ## 3. Blocked / Persistent Failures (Logged in Pending Hub — Zero Bypass)
 - `en.wikipedia.org` returned `HTTP 429` robot-policy rate limits (`MET-GAP-172`–`176` probes); `oas.org/en/iachr/reports/country.asp` returned `HTTP 403`; `aer.ca` news path returned `HTTP 404`; `cecmanitoba.ca` paths redirected to `404.html`; `archive.org` had no clean match for *Treaty of Ryswick (1697)* (`MET-TXT-060`) or *Brady/Norris* (`MET-TXT-065`).
