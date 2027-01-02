@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:50Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-025_icescr_international_covenant_on_economic_so.html"
+  "artifact_filename": "MET-ALT-025_icescr_international_covenant_on_economic_so.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "2b78fdbdd1269a6fb4f4fc6580ffaa9219c930ab14eda001c28186c0465c25a2",
+  "cas_rel": "objects/2b/78/2b78fdbdd1269a6fb4f4fc6580ffaa9219c930ab14eda001c28186c0465c25a2.html",
+  "cas_bytes": 136632,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

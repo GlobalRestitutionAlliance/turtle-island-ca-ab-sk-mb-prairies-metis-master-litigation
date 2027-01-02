@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39/CSCF Briefs & Open-Archive Completion)",
-  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF) complete briefs index (45-1)."
+  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF) complete briefs index (45-1).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "2fbb8d3c125d8ebac472f8ba83e51a7d8d0409c3761a9039265603f006451cfb",
+  "cas_rel": "objects/2f/bb/2fbb8d3c125d8ebac472f8ba83e51a7d8d0409c3761a9039265603f006451cfb.html",
+  "cas_bytes": 63838,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

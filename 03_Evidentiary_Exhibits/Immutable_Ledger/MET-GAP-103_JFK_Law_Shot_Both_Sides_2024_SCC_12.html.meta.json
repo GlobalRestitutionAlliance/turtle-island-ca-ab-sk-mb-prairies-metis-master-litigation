@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "JFK Law commentary on Shot Both Sides v. Canada, 2024 SCC 12 (secondary_historiography for MET-VEC-0207)."
+  "notes": "JFK Law commentary on Shot Both Sides v. Canada, 2024 SCC 12 (secondary_historiography for MET-VEC-0207).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "833c3a8b816796502fa4b75331b77867c38226c68a4bcf9cb77b882e0cf99ae0",
+  "cas_rel": "objects/83/3c/833c3a8b816796502fa4b75331b77867c38226c68a4bcf9cb77b882e0cf99ae0.html",
+  "cas_bytes": 284048,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

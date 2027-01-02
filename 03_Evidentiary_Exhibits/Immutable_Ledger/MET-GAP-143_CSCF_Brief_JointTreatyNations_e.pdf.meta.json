@@ -8,5 +8,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Browser Session Ingest — JAED/Erudit Tough 2013 & 40 Senate CSCF Briefs)",
-  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF, 45-1) Indigenous/Metis brief: JointTreatyNations_e.pdf"
+  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF, 45-1) Indigenous/Metis brief: JointTreatyNations_e.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "2a87542cca6fed4b0a546f8a668299c78eeb0f8f727cea5798946fa666083a1d",
+  "cas_rel": "objects/2a/87/2a87542cca6fed4b0a546f8a668299c78eeb0f8f727cea5798946fa666083a1d.pdf",
+  "cas_bytes": 778116,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

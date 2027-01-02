@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "La mission de Saint-Albert, O.M.I. / Albert Lacombe (1919, IA OCR) — Oblate archive."
+  "notes": "La mission de Saint-Albert, O.M.I. / Albert Lacombe (1919, IA OCR) — Oblate archive.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "109279570772d50e0a6674ec47330a59f76be72aab7adacd14f71614622d13d1",
+  "cas_rel": "objects/10/92/109279570772d50e0a6674ec47330a59f76be72aab7adacd14f71614622d13d1.txt",
+  "cas_bytes": 12788,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

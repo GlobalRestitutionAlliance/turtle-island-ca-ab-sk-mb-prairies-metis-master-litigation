@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "House of Commons Legislative Committee on Bill C-39 (CC39) Report 1."
+  "notes": "House of Commons Legislative Committee on Bill C-39 (CC39) Report 1.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6",
+  "cas_rel": "objects/bd/34/bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6.html",
+  "cas_bytes": 105350,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

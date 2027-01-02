@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Samuel de Champlain Voyages (1608 Quebec founding & interior kinship — binds MET-VEC-0004/0005). [IA:bwb_T5-CWR-505 - voyages of samuel de champlain]"
+  "notes": "Samuel de Champlain Voyages (1608 Quebec founding & interior kinship — binds MET-VEC-0004/0005). [IA:bwb_T5-CWR-505 - voyages of samuel de champlain]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "581f42f1db8bc35739424964dd42521173dc325ccfd778196868d4726713ca3c",
+  "cas_rel": "objects/58/1f/581f42f1db8bc35739424964dd42521173dc325ccfd778196868d4726713ca3c.txt",
+  "cas_bytes": 802868,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

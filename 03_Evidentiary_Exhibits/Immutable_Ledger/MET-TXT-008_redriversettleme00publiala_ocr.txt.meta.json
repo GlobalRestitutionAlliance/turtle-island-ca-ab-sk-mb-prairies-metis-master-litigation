@@ -2,7 +2,7 @@
   "source_id": "MET-TXT-008",
   "ia_identifier": "redriversettleme00publiala",
   "year": "1910",
-  "title": "Public Archives of Canada \u2014 Red River Settlement Papers",
+  "title": "Public Archives of Canada — Red River Settlement Papers",
   "linked_vector": "MET-VEC-0030",
   "requested_url": "https://archive.org/download/redriversettleme00publiala/redriversettleme00publiala_djvu.txt",
   "final_url": "https://ia600602.us.archive.org/2/items/redriversettleme00publiala/redriversettleme00publiala_djvu.txt",
@@ -12,5 +12,11 @@
   "sha256": "1ebd746715bf214c8f4f5ad13fa6fe7eaba9863134f79f346150232a54ed5375",
   "captured_at": "2026-12-30T05:57:55Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-008_redriversettleme00publiala_ocr.txt"
+  "artifact_filename": "MET-TXT-008_redriversettleme00publiala_ocr.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "1ebd746715bf214c8f4f5ad13fa6fe7eaba9863134f79f346150232a54ed5375",
+  "cas_rel": "objects/1e/bd/1ebd746715bf214c8f4f5ad13fa6fe7eaba9863134f79f346150232a54ed5375.txt",
+  "cas_bytes": 54685,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (Genuine Gap Closure — Official Courts/Treaty/Statutes)",
-  "notes": "Court-approved Ile-a-la-Crosse Abuse Compensation Protocol (EN)."
+  "notes": "Court-approved Ile-a-la-Crosse Abuse Compensation Protocol (EN).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "c9d09c7ddabd96d53289da6c8fd38e28cc2271bc49ab6124f25ed432c62a976c",
+  "cas_rel": "objects/c9/d0/c9d09c7ddabd96d53289da6c8fd38e28cc2271bc49ab6124f25ed432c62a976c.pdf",
+  "cas_bytes": 135638,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

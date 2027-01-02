@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (Genuine Gap Closure — Academic/RCMR Scrip)",
-  "notes": "Metis Nation of Alberta / Rupertsland Centre for Metis Research (RCMR) Scrip Booklet (2018)."
+  "notes": "Metis Nation of Alberta / Rupertsland Centre for Metis Research (RCMR) Scrip Booklet (2018).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27",
+  "cas_rel": "objects/16/a1/16a1df4d8f87ea5625330fc8b9ba9db70bd9ff300e270f71894c4fe49df02f27.pdf",
+  "cas_bytes": 4778154,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

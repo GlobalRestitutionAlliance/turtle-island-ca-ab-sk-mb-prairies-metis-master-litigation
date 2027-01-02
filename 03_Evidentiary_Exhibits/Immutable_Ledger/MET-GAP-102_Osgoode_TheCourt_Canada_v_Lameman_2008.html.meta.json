@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Osgoode Hall Law School TheCourt.ca commentary on Canada (AG) v. Lameman, 2008 SCC 14 (secondary_historiography for MET-VEC-0180)."
+  "notes": "Osgoode Hall Law School TheCourt.ca commentary on Canada (AG) v. Lameman, 2008 SCC 14 (secondary_historiography for MET-VEC-0180).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "b8e4fdbd454bb5aa5c1e422def215ab75bb0762db1f6b9a148df0e8d25926c47",
+  "cas_rel": "objects/b8/e4/b8e4fdbd454bb5aa5c1e422def215ab75bb0762db1f6b9a148df0e8d25926c47.html",
+  "cas_bytes": 72841,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -2,12 +2,18 @@
   "source_id": "MET-TXT-015",
   "ia_identifier": "ministersontrial00blak",
   "year": "1886",
-  "title": "Edward Blake (1886) \u2014 Ministers on Trial: Was the Execution of Riel Necessary or Proper?",
+  "title": "Edward Blake (1886) — Ministers on Trial: Was the Execution of Riel Necessary or Proper?",
   "linked_vector": "MET-VEC-0098",
   "requested_url": "https://dn790009.ca.archive.org/0/items/ministersontrial00blak/ministersontrial00blak_djvu.txt",
   "bytes": 312582,
   "sha256": "295001b99ef52f8696adbfa718f6127eb885894e15c44460e5c066ff58f83ef9",
   "captured_at": "2026-12-30T06:05:47Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-015_ministersontrial00blak_ocr.txt"
+  "artifact_filename": "MET-TXT-015_ministersontrial00blak_ocr.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "295001b99ef52f8696adbfa718f6127eb885894e15c44460e5c066ff58f83ef9",
+  "cas_rel": "objects/29/50/295001b99ef52f8696adbfa718f6127eb885894e15c44460e5c066ff58f83ef9.txt",
+  "cas_bytes": 312582,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

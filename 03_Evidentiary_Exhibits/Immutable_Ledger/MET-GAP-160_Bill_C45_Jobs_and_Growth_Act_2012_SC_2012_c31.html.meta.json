@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Bill C-45 (41-1), Jobs and Growth Act, 2012 (S.C. 2012, c. 31) Royal Assent official text — Parliament of Canada."
+  "notes": "Bill C-45 (41-1), Jobs and Growth Act, 2012 (S.C. 2012, c. 31) Royal Assent official text — Parliament of Canada.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3aa92eb40c55fafbf1f25186f58048f7790f7532e9af999f00eb4d51f234db47",
+  "cas_rel": "objects/3a/a9/3aa92eb40c55fafbf1f25186f58048f7790f7532e9af999f00eb4d51f234db47.html",
+  "cas_bytes": 48976,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

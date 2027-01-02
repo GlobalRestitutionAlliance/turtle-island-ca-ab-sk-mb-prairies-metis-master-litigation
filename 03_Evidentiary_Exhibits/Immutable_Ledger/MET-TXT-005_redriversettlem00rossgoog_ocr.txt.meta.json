@@ -2,7 +2,7 @@
   "source_id": "MET-TXT-005",
   "ia_identifier": "redriversettlem00rossgoog",
   "year": "1856",
-  "title": "Alexander Ross \u2014 The Red River Settlement (eyewitness Sayer Trial account)",
+  "title": "Alexander Ross — The Red River Settlement (eyewitness Sayer Trial account)",
   "linked_vector": "MET-VEC-0038",
   "requested_url": "https://archive.org/download/redriversettlem00rossgoog/redriversettlem00rossgoog_djvu.txt",
   "final_url": "https://dn710809.ca.archive.org/0/items/redriversettlem00rossgoog/redriversettlem00rossgoog_djvu.txt",
@@ -12,5 +12,11 @@
   "sha256": "3d175d6c0d969405ed925ef49755705abcf3940e105b2c7f58f0b3e8bd1856e6",
   "captured_at": "2026-12-30T05:57:43Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-005_redriversettlem00rossgoog_ocr.txt"
+  "artifact_filename": "MET-TXT-005_redriversettlem00rossgoog_ocr.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3d175d6c0d969405ed925ef49755705abcf3940e105b2c7f58f0b3e8bd1856e6",
+  "cas_rel": "objects/3d/17/3d175d6c0d969405ed925ef49755705abcf3940e105b2c7f58f0b3e8bd1856e6.txt",
+  "cas_bytes": 814533,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

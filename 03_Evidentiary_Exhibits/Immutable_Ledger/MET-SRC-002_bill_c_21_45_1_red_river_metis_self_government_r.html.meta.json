@@ -19,5 +19,11 @@
     "Date": "Wed, 30 Dec 2026 05:38:51 GMT",
     "Content-Type": "text/html; charset=utf-8",
     "Server": "Kestrel"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a",
+  "cas_rel": "objects/69/5b/695b01071fe7f15e9aa22c3900ba7a290ed51ba60480d5e6dae3b8e920ec6a1a.html",
+  "cas_bytes": 43701,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

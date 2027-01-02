@@ -10,5 +10,11 @@
   "sha256": "41e3e56a9dcde778763af80133a7f927f03cc94f2014be129f8190e74fcaa27e",
   "captured_at": "2026-12-30T05:58:52Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET_GAP_009_royal_proclamation_of_1763_raw_text.txt"
+  "artifact_filename": "MET_GAP_009_royal_proclamation_of_1763_raw_text.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "41e3e56a9dcde778763af80133a7f927f03cc94f2014be129f8190e74fcaa27e",
+  "cas_rel": "objects/41/e3/41e3e56a9dcde778763af80133a7f927f03cc94f2014be129f8190e74fcaa27e.txt",
+  "cas_bytes": 15003,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

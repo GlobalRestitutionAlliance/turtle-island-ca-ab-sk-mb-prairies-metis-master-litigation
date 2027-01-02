@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Early North-West Mounted Police primary history/report (1873-1905 — binds MET-VEC-0066/0101). [IA:ridersoftheplain009801mbp - The Riders Of The Plains Adventure And Romance With The North-West Mounted Polic]"
+  "notes": "Early North-West Mounted Police primary history/report (1873-1905 — binds MET-VEC-0066/0101). [IA:ridersoftheplain009801mbp - The Riders Of The Plains Adventure And Romance With The North-West Mounted Polic]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fc26dcd72f8f930c96db8cfcd5fd4a90866942b8fdbdf966332520be4c8111df",
+  "cas_rel": "objects/fc/26/fc26dcd72f8f930c96db8cfcd5fd4a90866942b8fdbdf966332520be4c8111df.txt",
+  "cas_bytes": 702367,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

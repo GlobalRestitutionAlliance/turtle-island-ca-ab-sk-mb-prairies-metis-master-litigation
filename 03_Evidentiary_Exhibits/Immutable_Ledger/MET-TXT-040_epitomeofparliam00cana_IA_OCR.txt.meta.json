@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "1886 Sessional Papers: Trials & Parliamentary Documents on the 1885 North-West Rebellion (Poundmaker, Big Bear, Frog Lake, Cut Knife — binds MET-VEC-0088/0091/0093/0094). [IA:epitomeofparliam00cana - Epitome of parliamentary documents in connection with the North-West Rebellion, ]"
+  "notes": "1886 Sessional Papers: Trials & Parliamentary Documents on the 1885 North-West Rebellion (Poundmaker, Big Bear, Frog Lake, Cut Knife — binds MET-VEC-0088/0091/0093/0094). [IA:epitomeofparliam00cana - Epitome of parliamentary documents in connection with the North-West Rebellion, ]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "b71cc8d5296430d88c8e964b33be6b56af8b7aa5cfe8c0aab6b55db2852dcbbb",
+  "cas_rel": "objects/b7/1c/b71cc8d5296430d88c8e964b33be6b56af8b7aa5cfe8c0aab6b55db2852dcbbb.txt",
+  "cas_bytes": 1631305,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

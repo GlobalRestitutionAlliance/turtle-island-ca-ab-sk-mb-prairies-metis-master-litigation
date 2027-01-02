@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39/CSCF Briefs & Open-Archive Completion)",
-  "notes": "House CC39 Study Activity 13616307 (Bill C-39 hearings/evidence/briefs index)."
+  "notes": "House CC39 Study Activity 13616307 (Bill C-39 hearings/evidence/briefs index).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "727b0775675934dc3bfc24718098170626a2f5c3d137d5b0df737342402eca5e",
+  "cas_rel": "objects/72/7b/727b0775675934dc3bfc24718098170626a2f5c3d137d5b0df737342402eca5e.html",
+  "cas_bytes": 105430,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

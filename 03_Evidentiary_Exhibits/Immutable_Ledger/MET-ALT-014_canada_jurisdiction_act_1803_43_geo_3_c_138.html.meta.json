@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:47Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-014_canada_jurisdiction_act_1803_43_geo_3_c_138.html"
+  "artifact_filename": "MET-ALT-014_canada_jurisdiction_act_1803_43_geo_3_c_138.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "bcef6bc2dfc3759f6c2cdfa2778c092c4914dc279d91df3d3389ff8027efb65e",
+  "cas_rel": "objects/bc/ef/bcef6bc2dfc3759f6c2cdfa2778c092c4914dc279d91df3d3389ff8027efb65e.html",
+  "cas_bytes": 21358,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

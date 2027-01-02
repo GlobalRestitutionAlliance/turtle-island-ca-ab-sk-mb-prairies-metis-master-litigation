@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:50Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-020_constitution_act_1930_nrta_mirror_mb_sk_ab.html"
+  "artifact_filename": "MET-ALT-020_constitution_act_1930_nrta_mirror_mb_sk_ab.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "1679b3060c14f3ed89455fe98bda9fd0734fe2b40d0dbc32e16a158946f512b3",
+  "cas_rel": "objects/16/79/1679b3060c14f3ed89455fe98bda9fd0734fe2b40d0dbc32e16a158946f512b3.html",
+  "cas_bytes": 102935,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:47Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-015_regulation_of_the_fur_trade_act_1821_1_2_geo.html"
+  "artifact_filename": "MET-ALT-015_regulation_of_the_fur_trade_act_1821_1_2_geo.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "63030de99883500d10e9b1fc6a03c94d9cabd98e25c9bf7b83088e50d6dd9d04",
+  "cas_rel": "objects/63/03/63030de99883500d10e9b1fc6a03c94d9cabd98e25c9bf7b83088e50d6dd9d04.html",
+  "cas_bytes": 20302,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

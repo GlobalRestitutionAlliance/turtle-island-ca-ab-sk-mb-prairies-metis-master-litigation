@@ -9,5 +9,11 @@
   "sha256": "ab9af95568a41d0b7571384855ebf36d219e80aa2c5e35ee4689ae573b5b49a4",
   "captured_at": "2026-12-30T06:05:23Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-014_primary.txt"
+  "artifact_filename": "MET-TXT-014_primary.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "ab9af95568a41d0b7571384855ebf36d219e80aa2c5e35ee4689ae573b5b49a4",
+  "cas_rel": "objects/ab/9a/ab9af95568a41d0b7571384855ebf36d219e80aa2c5e35ee4689ae573b5b49a4.txt",
+  "cas_bytes": 46012,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

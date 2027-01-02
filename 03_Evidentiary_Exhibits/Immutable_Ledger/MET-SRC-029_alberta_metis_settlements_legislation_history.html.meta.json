@@ -21,5 +21,11 @@
     "server": "cloudflare",
     "cache-control": "max-age=21600, public, private",
     "last-modified": "Wed, 30 Dec 2026 05:13:25 GMT"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b",
+  "cas_rel": "objects/d1/8b/d18b66fabd3ca0666226391c4450eb68f70fc6341e6f8f5a6a830145d10f6e5b.html",
+  "cas_bytes": 46843,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

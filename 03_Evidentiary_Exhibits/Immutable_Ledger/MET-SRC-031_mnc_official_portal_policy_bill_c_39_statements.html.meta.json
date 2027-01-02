@@ -22,5 +22,11 @@
     "Content-Length": "37561",
     "Last-Modified": "Tue, 29 Dec 2026 20:54:36 GMT",
     "Cache-Control": "max-age=0, s-maxage=2592000"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99",
+  "cas_rel": "objects/e0/48/e0488f729374c26e7d4154e3d6ebf053729d43ee3fb3c39e23fde29a57ef0c99.html",
+  "cas_bytes": 241479,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

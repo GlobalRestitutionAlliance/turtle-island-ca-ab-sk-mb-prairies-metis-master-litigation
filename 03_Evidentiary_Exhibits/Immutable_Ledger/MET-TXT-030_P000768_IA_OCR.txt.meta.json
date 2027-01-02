@@ -8,5 +8,11 @@
   "content_type": "text/plain",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Corporate/BMO/Dominion Lands/1887 Primary Texts)",
-  "notes": "Dominion lands in Manitoba & NWT open for sale/homestead entry (1876, IA OCR)."
+  "notes": "Dominion lands in Manitoba & NWT open for sale/homestead entry (1876, IA OCR).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e5a5b8203b156aaf226ddaf6411da7a8fd91af9779a6f976ee6773582cd30486",
+  "cas_rel": "objects/e5/a5/e5a5b8203b156aaf226ddaf6411da7a8fd91af9779a6f976ee6773582cd30486.txt",
+  "cas_bytes": 81947,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

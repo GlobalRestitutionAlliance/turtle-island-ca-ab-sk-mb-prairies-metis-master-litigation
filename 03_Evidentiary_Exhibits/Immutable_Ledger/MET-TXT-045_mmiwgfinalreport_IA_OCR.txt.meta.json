@@ -8,5 +8,11 @@
   "content_type": "text/plain",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Archive.org Public Acts & MMIWG OCR)",
-  "notes": "MMIWG National Inquiry Final Report (2019, IA OCR — binds MET-VEC-0200)."
+  "notes": "MMIWG National Inquiry Final Report (2019, IA OCR — binds MET-VEC-0200).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "923d9c113cebb1024a31c4cf9c9bbd298e759b7785d133f8f366dbfb33403e35",
+  "cas_rel": "objects/92/3d/923d9c113cebb1024a31c4cf9c9bbd298e759b7785d133f8f366dbfb33403e35.txt",
+  "cas_bytes": 281412,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

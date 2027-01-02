@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:16Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-031_mmf_homepage_red_river_metis_treaty_governan.html"
+  "artifact_filename": "MET-ALT-031_mmf_homepage_red_river_metis_treaty_governan.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535",
+  "cas_rel": "objects/6d/12/6d12b06d1ddbbab8f1fd00d287e824abfec78ac1ed055fe4bc50eab6f1ae7535.html",
+  "cas_bytes": 99215,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

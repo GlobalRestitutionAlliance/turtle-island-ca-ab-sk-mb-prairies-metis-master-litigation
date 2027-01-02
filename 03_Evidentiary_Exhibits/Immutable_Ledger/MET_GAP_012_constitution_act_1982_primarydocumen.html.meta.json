@@ -1,7 +1,7 @@
 {
   "source_id": "MET-GAP-012",
   "maps_to": "MET-SRC-006",
-  "title": "Constitution Act 1982 \u2014 PrimaryDocuments.ca",
+  "title": "Constitution Act 1982 — PrimaryDocuments.ca",
   "requested_url": "https://primarydocuments.ca/constitution-act-1982/",
   "final_url": "https://primarydocuments.ca/constitution-act-1982/",
   "http_status": 200,
@@ -10,5 +10,11 @@
   "sha256": "4e43f42a0eeffbce87275cb2f5ccc1a146e0d3285dbe868ee88775bc4753db56",
   "captured_at": "2026-12-30T05:58:57Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET_GAP_012_constitution_act_1982_primarydocumen.html"
+  "artifact_filename": "MET_GAP_012_constitution_act_1982_primarydocumen.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "4e43f42a0eeffbce87275cb2f5ccc1a146e0d3285dbe868ee88775bc4753db56",
+  "cas_rel": "objects/4e/43/4e43f42a0eeffbce87275cb2f5ccc1a146e0d3285dbe868ee88775bc4753db56.html",
+  "cas_bytes": 142807,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

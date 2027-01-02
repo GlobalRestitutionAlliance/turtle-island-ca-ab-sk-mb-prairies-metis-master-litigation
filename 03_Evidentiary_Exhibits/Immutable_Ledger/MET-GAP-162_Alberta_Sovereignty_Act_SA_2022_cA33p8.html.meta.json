@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Alberta Sovereignty Within a United Canada Act (Bill 1, 2022, S.A. 2022, c. A-33.8) — official/constitutional reference."
+  "notes": "Alberta Sovereignty Within a United Canada Act (Bill 1, 2022, S.A. 2022, c. A-33.8) — official/constitutional reference.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "9038bcacbbba081d2b096021c8bd685fa3b2dc5d3e3cfc8ed6cd9b622c88d92a",
+  "cas_rel": "objects/90/38/9038bcacbbba081d2b096021c8bd685fa3b2dc5d3e3cfc8ed6cd9b622c88d92a.html",
+  "cas_bytes": 48844,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

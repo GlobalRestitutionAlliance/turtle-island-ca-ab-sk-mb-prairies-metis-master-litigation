@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Complete RCAP/TRC/CC39)",
-  "notes": "House CC39 Bill C-39 submitted briefs index (studyActivityId=13616307)."
+  "notes": "House CC39 Bill C-39 submitted briefs index (studyActivityId=13616307).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "512ba67ca932fee56bfbea203f5d3f4b994fe578bb07f6db994f77897673e119",
+  "cas_rel": "objects/51/2b/512ba67ca932fee56bfbea203f5d3f4b994fe578bb07f6db994f77897673e119.html",
+  "cas_bytes": 7961,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

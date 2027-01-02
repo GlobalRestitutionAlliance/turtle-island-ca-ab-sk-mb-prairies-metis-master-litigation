@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "1873 Pacific Scandal Royal Commission Report (binds MET-VEC-0069). [IA:31761116325291 - REPORT OF CANADA ROYAL COMMISSION TO INQUIRE INTO A CERTAIN RESOLUTION MOVED BY ]"
+  "notes": "1873 Pacific Scandal Royal Commission Report (binds MET-VEC-0069). [IA:31761116325291 - REPORT OF CANADA ROYAL COMMISSION TO INQUIRE INTO A CERTAIN RESOLUTION MOVED BY ]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d49aa99cfe8b7a38131f715eeee33969a79253b1da0c558bdc2e4895f32be8f1",
+  "cas_rel": "objects/d4/9a/d49aa99cfe8b7a38131f715eeee33969a79253b1da0c558bdc2e4895f32be8f1.txt",
+  "cas_bytes": 1198003,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

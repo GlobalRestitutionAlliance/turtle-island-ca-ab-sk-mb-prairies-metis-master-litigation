@@ -10,5 +10,11 @@
   "sha256": "dfe8771d20d6355d9874471ee7e609465ddcb3fb9b4c05dafbb88754bdb864b7",
   "captured_at": "2026-12-30T05:58:37Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET_GAP_002_american_declaration_of_the_rights_and.txt"
+  "artifact_filename": "MET_GAP_002_american_declaration_of_the_rights_and.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "dfe8771d20d6355d9874471ee7e609465ddcb3fb9b4c05dafbb88754bdb864b7",
+  "cas_rel": "objects/df/e8/dfe8771d20d6355d9874471ee7e609465ddcb3fb9b4c05dafbb88754bdb864b7.txt",
+  "cas_bytes": 12850,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

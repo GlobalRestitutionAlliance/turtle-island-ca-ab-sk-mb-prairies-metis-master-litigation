@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "North-West Half-Breed Claims Commission (1888, IA OCR) — original Scrip Commission report!"
+  "notes": "North-West Half-Breed Claims Commission (1888, IA OCR) — original Scrip Commission report!",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "c234ecd804f1756b24dbf80731818765655497a2e7d587d3a18ba9b24ec51902",
+  "cas_rel": "objects/c2/34/c234ecd804f1756b24dbf80731818765655497a2e7d587d3a18ba9b24ec51902.txt",
+  "cas_bytes": 14633,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

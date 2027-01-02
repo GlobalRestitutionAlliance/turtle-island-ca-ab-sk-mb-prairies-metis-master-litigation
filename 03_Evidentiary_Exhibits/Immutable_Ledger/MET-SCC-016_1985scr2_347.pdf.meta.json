@@ -9,5 +9,11 @@
   "pdf_magic_verified": true,
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "custodian": "SCC Decisions official PDF via user-verified browser session",
-  "artifact_filename": "MET-SCC-016_1985scr2_347.pdf"
+  "artifact_filename": "MET-SCC-016_1985scr2_347.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8580ed0f9289d42890d862d3a1ea5aba061357a22ae05ac7fd692b7603ff24bb",
+  "cas_rel": "objects/85/80/8580ed0f9289d42890d862d3a1ea5aba061357a22ae05ac7fd692b7603ff24bb.pdf",
+  "cas_bytes": 139893,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

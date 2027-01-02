@@ -9,5 +9,11 @@
   "content_type": "text/html",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Definitive Treaty of Peace (US-UK Treaty of Paris, 1783) — Yale Avalon Project (binds MET-VEC-0026)."
+  "notes": "Definitive Treaty of Peace (US-UK Treaty of Paris, 1783) — Yale Avalon Project (binds MET-VEC-0026).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fb23b09732b7ec9deb70b1377feeeea16f5dd4daeabc1c5974e2bda4af739832",
+  "cas_rel": "objects/fb/23/fb23b09732b7ec9deb70b1377feeeea16f5dd4daeabc1c5974e2bda4af739832.html",
+  "cas_bytes": 18105,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zachary Davis / RCMR Scrip Alternate Capture)",
-  "notes": "Alternate Zachary Davis / MNA / Rupertsland scrip resource (https://www.rupertsland.org/teaching-learning/resources/metis-land-scrip-in-alberta/)."
+  "notes": "Alternate Zachary Davis / MNA / Rupertsland scrip resource (https://www.rupertsland.org/teaching-learning/resources/metis-land-scrip-in-alberta/).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "060d0c1fd5f45b83c4cea5d542ed9125c5504b06c60a27916389356ee8883e46",
+  "cas_rel": "objects/06/0d/060d0c1fd5f45b83c4cea5d542ed9125c5504b06c60a27916389356ee8883e46.html",
+  "cas_bytes": 71306,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

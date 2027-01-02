@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Journals and Letters of Pierre Gaultier de Varennes de La Verendrye (1731-1743 — binds MET-VEC-0016/0017/0019/0020). [IA:cihm_12890 - Le cadet de la Vérendrye ou Le trésor des montagnes de roches [microforme] : épi]"
+  "notes": "Journals and Letters of Pierre Gaultier de Varennes de La Verendrye (1731-1743 — binds MET-VEC-0016/0017/0019/0020). [IA:cihm_12890 - Le cadet de la Vérendrye ou Le trésor des montagnes de roches [microforme] : épi]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "dd749e88735b7e60c92889567c7d7d7f94693f22c62c00152d1b2971abff9d75",
+  "cas_rel": "objects/dd/74/dd749e88735b7e60c92889567c7d7d7f94693f22c62c00152d1b2971abff9d75.txt",
+  "cas_bytes": 215506,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:24Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-048_openalex_api_peer_reviewed_scholarship_on_me.json"
+  "artifact_filename": "MET-ALT-048_openalex_api_peer_reviewed_scholarship_on_me.json",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3521d989be90eafd96c0d5977aed1e4fadc7294bbadd575e187b0cad845c2ae8",
+  "cas_rel": "objects/35/21/3521d989be90eafd96c0d5977aed1e4fadc7294bbadd575e187b0cad845c2ae8.json",
+  "cas_bytes": 816969,
+  "cas_ext": ".json",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

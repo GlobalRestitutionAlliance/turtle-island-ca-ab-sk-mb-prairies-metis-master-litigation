@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:20Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-040_virtual_museum_of_metis_history_and_culture.html"
+  "artifact_filename": "MET-ALT-040_virtual_museum_of_metis_history_and_culture.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "42e53055552ba2cda07b480c719750551eaede3ef48aa2773699eebd6c61e45f",
+  "cas_rel": "objects/42/e5/42e53055552ba2cda07b480c719750551eaede3ef48aa2773699eebd6c61e45f.html",
+  "cas_bytes": 10856,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

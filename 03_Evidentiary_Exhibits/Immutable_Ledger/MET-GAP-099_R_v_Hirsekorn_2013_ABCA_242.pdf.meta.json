@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "R. v. Hirsekorn, 2013 ABCA 242 (Court of Appeal of Alberta decision PDF) — binds MET-VEC-0184."
+  "notes": "R. v. Hirsekorn, 2013 ABCA 242 (Court of Appeal of Alberta decision PDF) — binds MET-VEC-0184.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "62478d5ac2fbef6986630ccaa93d7686f2e9589e66782f0c9ac2461dc935f1d1",
+  "cas_rel": "objects/62/47/62478d5ac2fbef6986630ccaa93d7686f2e9589e66782f0c9ac2461dc935f1d1.pdf",
+  "cas_bytes": 289107,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

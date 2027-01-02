@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (Genuine Gap Closure — Official Courts/Treaty/Statutes)",
-  "notes": "Official executed Ile-a-la-Crosse Settlement Agreement with Canada (2026)."
+  "notes": "Official executed Ile-a-la-Crosse Settlement Agreement with Canada (2026).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "925383a45d5b1807ccdfc0351bcf5ab01b38e27bdf6ba183a1a8d6ac65b2cd42",
+  "cas_rel": "objects/92/53/925383a45d5b1807ccdfc0351bcf5ab01b38e27bdf6ba183a1a8d6ac65b2cd42.pdf",
+  "cas_bytes": 5567490,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -8,5 +8,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Visual Scan Verification — S.C. 1921, c. 25)",
-  "notes": "Full 420-pp scanned PDF of Acts of the Parliament of Canada (1921, 11-12 Geo. V, cc. 1-54). Visually verified p. 121 (PDF p. 155): [Assented to 4th June, 1921.] and p. 128 (PDF p. 162): s. 20 amending Criminal Code s. 1140(1)(a)(iv) (3-year scrip prosecution bar)."
+  "notes": "Full 420-pp scanned PDF of Acts of the Parliament of Canada (1921, 11-12 Geo. V, cc. 1-54). Visually verified p. 121 (PDF p. 155): [Assented to 4th June, 1921.] and p. 128 (PDF p. 162): s. 20 amending Criminal Code s. 1140(1)(a)(iv) (3-year scrip prosecution bar).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12",
+  "cas_rel": "objects/b1/65/b1651c94f2d299d376a586ff809a195fcd1e4938c6bd3590fe4dab7380360d12.pdf",
+  "cas_bytes": 36371010,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

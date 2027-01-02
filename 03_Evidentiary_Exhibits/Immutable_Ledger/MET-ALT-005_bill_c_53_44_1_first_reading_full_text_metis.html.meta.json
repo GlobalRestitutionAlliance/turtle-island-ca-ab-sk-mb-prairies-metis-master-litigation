@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:45Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-005_bill_c_53_44_1_first_reading_full_text_metis.html"
+  "artifact_filename": "MET-ALT-005_bill_c_53_44_1_first_reading_full_text_metis.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "79c8055f7897009f82cfbb2abb6f313b0a76b55ed56a80b32a0711393329bb67",
+  "cas_rel": "objects/79/c8/79c8055f7897009f82cfbb2abb6f313b0a76b55ed56a80b32a0711393329bb67.html",
+  "cas_bytes": 115898,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

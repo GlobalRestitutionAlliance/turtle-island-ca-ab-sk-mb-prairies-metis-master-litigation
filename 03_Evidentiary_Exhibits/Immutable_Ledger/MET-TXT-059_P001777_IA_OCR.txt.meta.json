@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "A short history of the surveys performed under the Dominion lands system, 1869-1889 (1892 — Peel IA OCR)."
+  "notes": "A short history of the surveys performed under the Dominion lands system, 1869-1889 (1892 — Peel IA OCR).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fee191780a604001a39cdcbfe01b97cda9aefac8e696e80ddd029d70ad5198c7",
+  "cas_rel": "objects/fe/e1/fee191780a604001a39cdcbfe01b97cda9aefac8e696e80ddd029d70ad5198c7.txt",
+  "cas_bytes": 384853,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

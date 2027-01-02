@@ -8,5 +8,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "The Saskatchewan First Act, S.S. 2023, c. 9 (official statute PDF mirror via FAOLEX)."
+  "notes": "The Saskatchewan First Act, S.S. 2023, c. 9 (official statute PDF mirror via FAOLEX).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fa53bff72963c199d8495fbd7fc37a70c71ce17a220f04309cbc5e76eeef04bd",
+  "cas_rel": "objects/fa/53/fa53bff72963c199d8495fbd7fc37a70c71ce17a220f04309cbc5e76eeef04bd.pdf",
+  "cas_bytes": 193185,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

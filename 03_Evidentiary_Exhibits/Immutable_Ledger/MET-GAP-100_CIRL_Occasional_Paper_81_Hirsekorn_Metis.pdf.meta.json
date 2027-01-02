@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Canadian Institute of Resources Law Occasional Paper #81 analyzing R. v. Hirsekorn & Metis harvesting proof (secondary_historiography)."
+  "notes": "Canadian Institute of Resources Law Occasional Paper #81 analyzing R. v. Hirsekorn & Metis harvesting proof (secondary_historiography).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "44bd085120e6bf2dc3902690584cc3e4bf4b314dd391683a60e0dacb01c7b1a9",
+  "cas_rel": "objects/44/bd/44bd085120e6bf2dc3902690584cc3e4bf4b314dd391683a60e0dacb01c7b1a9.pdf",
+  "cas_bytes": 2982993,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

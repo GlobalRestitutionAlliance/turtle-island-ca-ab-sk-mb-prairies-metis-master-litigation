@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: Assembly of First Nations."
+  "notes": "House CC39 Bill C-39 brief: Assembly of First Nations.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "4180b4e08a23654af449894e8e1730aeea2874818bf55dd91e164135d476f72f",
+  "cas_rel": "objects/41/80/4180b4e08a23654af449894e8e1730aeea2874818bf55dd91e164135d476f72f.pdf",
+  "cas_bytes": 467598,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

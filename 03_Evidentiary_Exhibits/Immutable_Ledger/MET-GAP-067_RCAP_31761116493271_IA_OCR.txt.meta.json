@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Complete RCAP/TRC/CC39)",
-  "notes": "RCAP Final Report (1996) 31761116493271 — completes all 5 U of T RCAP OCR volumes."
+  "notes": "RCAP Final Report (1996) 31761116493271 — completes all 5 U of T RCAP OCR volumes.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436",
+  "cas_rel": "objects/91/16/9116801495bb41d3985334885bc6ffa4f4c6976b4fece53f3630f2a3ca242436.txt",
+  "cas_bytes": 2068775,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -8,5 +8,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Browser Session Ingest — JAED/Erudit Tough 2013 & 40 Senate CSCF Briefs)",
-  "notes": "Frank J. Tough (2013), 'Full Circle': Theories of Property Rights as Indicated by Two Case Summaries Concerning the Individualization of Collective Indigenous Lands Interests, JAED Vol. 8 No. 2 (DOI 10.29173/jaed331)."
+  "notes": "Frank J. Tough (2013), 'Full Circle': Theories of Property Rights as Indicated by Two Case Summaries Concerning the Individualization of Collective Indigenous Lands Interests, JAED Vol. 8 No. 2 (DOI 10.29173/jaed331).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111",
+  "cas_rel": "objects/c2/94/c294be4ff099f09e2127a33fc2bda12bf2f218ff486254103142db46d55cd111.pdf",
+  "cas_bytes": 128876,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

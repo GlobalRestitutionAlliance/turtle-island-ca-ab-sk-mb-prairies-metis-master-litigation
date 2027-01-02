@@ -8,5 +8,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "R. v. Goodon, 2008 MBPC 59 (Manitoba Provincial Court, Judge John Combs) — full judgment PDF mirrored on caid.ca (closes MET-VEC-0181 without bypassing CanLII DataDome)."
+  "notes": "R. v. Goodon, 2008 MBPC 59 (Manitoba Provincial Court, Judge John Combs) — full judgment PDF mirrored on caid.ca (closes MET-VEC-0181 without bypassing CanLII DataDome).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8f12fd73db90dd345e286a2cbe78957be577c25d8074d78c3dfa08aee2019085",
+  "cas_rel": "objects/8f/12/8f12fd73db90dd345e286a2cbe78957be577c25d8074d78c3dfa08aee2019085.pdf",
+  "cas_bytes": 77735,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

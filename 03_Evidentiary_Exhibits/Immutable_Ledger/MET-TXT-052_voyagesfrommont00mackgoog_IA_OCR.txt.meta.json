@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Alexander Mackenzie, Voyages from Montreal (NWC/XY era fur-trade primary account, IA OCR). | IA title: Voyages from Montreal Through the Continent of North America to the Frozen and Pacific Oceans in ... (1902) | id=voyagesfrommont00mackgoog"
+  "notes": "Alexander Mackenzie, Voyages from Montreal (NWC/XY era fur-trade primary account, IA OCR). | IA title: Voyages from Montreal Through the Continent of North America to the Frozen and Pacific Oceans in ... (1902) | id=voyagesfrommont00mackgoog",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8ab6696137fbecdc43a4ece6cddb09bf5c51e0b08bc2bad2c87f6209c1f7f080",
+  "cas_rel": "objects/8a/b6/8ab6696137fbecdc43a4ece6cddb09bf5c51e0b08bc2bad2c87f6209c1f7f080.txt",
+  "cas_bytes": 505050,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

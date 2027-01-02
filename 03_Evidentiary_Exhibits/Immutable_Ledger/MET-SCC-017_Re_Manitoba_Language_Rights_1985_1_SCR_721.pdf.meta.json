@@ -10,5 +10,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (SCC Complete 17/17)",
-  "notes": "Official Supreme Court of Canada PDF retrieved via built-in browser from direct item URL item/60; completes main June 13, 1985 opinion alongside Nov 4, 1985 Order (MET-SCC-016)."
+  "notes": "Official Supreme Court of Canada PDF retrieved via built-in browser from direct item URL item/60; completes main June 13, 1985 opinion alongside Nov 4, 1985 Order (MET-SCC-016).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "cb1eb3e1afc32e2005963e0729f36704d1dc20b16d195685b7c81e0fa1861559",
+  "cas_rel": "objects/cb/1e/cb1eb3e1afc32e2005963e0729f36704d1dc20b16d195685b7c81e0fa1861559.pdf",
+  "cas_bytes": 4192766,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

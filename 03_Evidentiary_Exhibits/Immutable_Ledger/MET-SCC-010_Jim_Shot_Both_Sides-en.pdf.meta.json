@@ -9,5 +9,11 @@
   "pdf_magic_verified": true,
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "custodian": "SCC Decisions official PDF via user-verified browser session",
-  "artifact_filename": "MET-SCC-010_Jim_Shot_Both_Sides-en.pdf"
+  "artifact_filename": "MET-SCC-010_Jim_Shot_Both_Sides-en.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8",
+  "cas_rel": "objects/84/e8/84e89e199e1589847359781e515429eef477542b5c00c9a7a9df4914d6e6eec8.pdf",
+  "cas_bytes": 547133,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

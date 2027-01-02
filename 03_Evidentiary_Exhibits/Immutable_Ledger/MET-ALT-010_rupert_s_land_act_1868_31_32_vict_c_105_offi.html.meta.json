@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:47Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-010_rupert_s_land_act_1868_31_32_vict_c_105_offi.html"
+  "artifact_filename": "MET-ALT-010_rupert_s_land_act_1868_31_32_vict_c_105_offi.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "4e372d5458c3723adb302b2b1135fcd04f8755c154e4e4bdc47f56b06f1e9337",
+  "cas_rel": "objects/4e/37/4e372d5458c3723adb302b2b1135fcd04f8755c154e4e4bdc47f56b06f1e9337.html",
+  "cas_bytes": 20293,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

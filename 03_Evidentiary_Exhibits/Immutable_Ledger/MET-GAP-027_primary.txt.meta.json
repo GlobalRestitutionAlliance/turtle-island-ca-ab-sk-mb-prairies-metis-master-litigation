@@ -9,5 +9,11 @@
   "sha256": "7da1e116e1aa1815a737dda5479ce520e178f0d7557e0d7b639460dc0f9eec79",
   "captured_at": "2026-12-30T06:05:23Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-GAP-027_primary.txt"
+  "artifact_filename": "MET-GAP-027_primary.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "7da1e116e1aa1815a737dda5479ce520e178f0d7557e0d7b639460dc0f9eec79",
+  "cas_rel": "objects/7d/a1/7da1e116e1aa1815a737dda5479ce520e178f0d7557e0d7b639460dc0f9eec79.txt",
+  "cas_bytes": 39099,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

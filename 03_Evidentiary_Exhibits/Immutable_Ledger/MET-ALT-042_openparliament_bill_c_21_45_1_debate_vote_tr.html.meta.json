@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:22Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-042_openparliament_bill_c_21_45_1_debate_vote_tr.html"
+  "artifact_filename": "MET-ALT-042_openparliament_bill_c_21_45_1_debate_vote_tr.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa",
+  "cas_rel": "objects/c5/88/c5887737f331bcb35028cc04cc7c5269994b938a35686da7913fb82fccc708aa.html",
+  "cas_bytes": 132175,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

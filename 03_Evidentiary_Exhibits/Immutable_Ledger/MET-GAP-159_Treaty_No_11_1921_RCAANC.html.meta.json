@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Treaty No. 11 (1921) official full text — RCAANC."
+  "notes": "Treaty No. 11 (1921) official full text — RCAANC.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "a1f6a4dbd1fed721313b9f2e5d3ab38d15f35101f69f1594fc25dffbf29a6077",
+  "cas_rel": "objects/a1/f6/a1f6a4dbd1fed721313b9f2e5d3ab38d15f35101f69f1594fc25dffbf29a6077.html",
+  "cas_bytes": 47431,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

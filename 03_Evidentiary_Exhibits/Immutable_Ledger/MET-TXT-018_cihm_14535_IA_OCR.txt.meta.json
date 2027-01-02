@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Report of the CPR Royal Commission Vol. I: Evidence (1882, IA OCR) — CPKC archive."
+  "notes": "Report of the CPR Royal Commission Vol. I: Evidence (1882, IA OCR) — CPKC archive.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168",
+  "cas_rel": "objects/d0/a6/d0a6fbb0f35f96cad7e891639fcbdd65e58480ad27c7f605c01db28daf6cd168.txt",
+  "cas_bytes": 3557513,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

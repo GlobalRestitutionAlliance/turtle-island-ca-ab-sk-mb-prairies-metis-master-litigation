@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF) public brief."
+  "notes": "Special Senate Committee on the Building Canada Strong Act (CSCF) public brief.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "34b5d2d41268e07fa5ed9f7c3a979f808a830854fad772b3ba30f8650ae18cc8",
+  "cas_rel": "objects/34/b5/34b5d2d41268e07fa5ed9f7c3a979f808a830854fad772b3ba30f8650ae18cc8.pdf",
+  "cas_bytes": 103880,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

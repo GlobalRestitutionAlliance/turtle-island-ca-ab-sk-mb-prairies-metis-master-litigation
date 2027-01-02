@@ -8,5 +8,11 @@
   "content_type": "text/plain",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Archive.org Statutory & Inquiry OCR)",
-  "notes": "Acts of the Parliament of Canada 1905 Vol. 1 (4-5 Edw. VII, incl. c. 3 Alberta Act & c. 42 Saskatchewan Act — binds MET-VEC-0117). [IA:actsofparl1905v02cana - Acts of the Parliament of Canada (10th Parliament, 1st Session, Chapter 50-176 )]"
+  "notes": "Acts of the Parliament of Canada 1905 Vol. 1 (4-5 Edw. VII, incl. c. 3 Alberta Act & c. 42 Saskatchewan Act — binds MET-VEC-0117). [IA:actsofparl1905v02cana - Acts of the Parliament of Canada (10th Parliament, 1st Session, Chapter 50-176 )]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "60134e89491b896aecfb6979964f82e1ca79dc863470adb90d5a48088fad57b8",
+  "cas_rel": "objects/60/13/60134e89491b896aecfb6979964f82e1ca79dc863470adb90d5a48088fad57b8.txt",
+  "cas_bytes": 1269292,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

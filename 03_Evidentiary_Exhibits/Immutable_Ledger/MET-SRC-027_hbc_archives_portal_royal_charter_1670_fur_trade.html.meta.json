@@ -20,5 +20,11 @@
     "Last-Modified": "Tue, 17 Nov 2026 20:45:55 GMT",
     "Content-Type": "text/html",
     "Server": "na"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061",
+  "cas_rel": "objects/8a/9c/8a9c6f9f431b5f36556e57be09bdb09b570b4c7da6eac150cb78d2281e933061.html",
+  "cas_bytes": 29110,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

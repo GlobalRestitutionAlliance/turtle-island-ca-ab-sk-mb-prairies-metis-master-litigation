@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "David Thompson's Narrative (1784-1812, smallpox/fur-trade/Prairie primary account, IA OCR). | IA title: A brief narrative of the journeys of David Thompson in North-Western America (1888) | id=P000079"
+  "notes": "David Thompson's Narrative (1784-1812, smallpox/fur-trade/Prairie primary account, IA OCR). | IA title: A brief narrative of the journeys of David Thompson in North-Western America (1888) | id=P000079",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "5bcbda0fe8b9b36a5fecce5491074611d522505a74734a5552f98d6bcf814186",
+  "cas_rel": "objects/5b/cb/5bcbda0fe8b9b36a5fecce5491074611d522505a74734a5552f98d6bcf814186.txt",
+  "cas_bytes": 64221,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

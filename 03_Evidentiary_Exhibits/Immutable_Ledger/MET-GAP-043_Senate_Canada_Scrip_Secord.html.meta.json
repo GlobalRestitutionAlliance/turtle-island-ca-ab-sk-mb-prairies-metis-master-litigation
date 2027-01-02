@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (Genuine Gap Closure — Official Courts/Treaty/Statutes)",
-  "notes": "Senate of Canada record discussing R. v. Richard Secord (1921), Flora Taylor testimony, and 1921 DOJ memo."
+  "notes": "Senate of Canada record discussing R. v. Richard Secord (1921), Flora Taylor testimony, and 1921 DOJ memo.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb",
+  "cas_rel": "objects/cf/7f/cf7f738a02515297bd4aece61bb47405814ce13ef102da39f36a9d3aeabfc1eb.html",
+  "cas_bytes": 107774,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

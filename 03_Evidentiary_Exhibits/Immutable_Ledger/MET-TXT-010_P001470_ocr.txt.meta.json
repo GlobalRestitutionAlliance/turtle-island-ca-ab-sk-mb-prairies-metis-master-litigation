@@ -2,7 +2,7 @@
   "source_id": "MET-TXT-010",
   "ia_identifier": "P001470",
   "year": "1887",
-  "title": "Lt.-Col. W.H. Jackson \u2014 1885 Rebellion Supply, Pay & Transport Report",
+  "title": "Lt.-Col. W.H. Jackson — 1885 Rebellion Supply, Pay & Transport Report",
   "linked_vector": "MET-VEC-0092",
   "requested_url": "https://archive.org/download/P001470/P001470_djvu.txt",
   "final_url": "https://dn721205.ca.archive.org/0/items/P001470/P001470_djvu.txt",
@@ -12,5 +12,11 @@
   "sha256": "6135e15cbad8fbf31de7a513ccf903be5f29aaddbf88b94fa68d4f7e0ae97bff",
   "captured_at": "2026-12-30T05:58:00Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-010_P001470_ocr.txt"
+  "artifact_filename": "MET-TXT-010_P001470_ocr.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6135e15cbad8fbf31de7a513ccf903be5f29aaddbf88b94fa68d4f7e0ae97bff",
+  "cas_rel": "objects/61/35/6135e15cbad8fbf31de7a513ccf903be5f29aaddbf88b94fa68d4f7e0ae97bff.txt",
+  "cas_bytes": 128688,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

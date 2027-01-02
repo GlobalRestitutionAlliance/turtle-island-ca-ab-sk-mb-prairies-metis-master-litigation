@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: Sturgeon Lake Cree Nation."
+  "notes": "House CC39 Bill C-39 brief: Sturgeon Lake Cree Nation.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e52d10c20f113c5b6ae2d221436fa641adc118dd75eb4a2d29f23d8f3c99704f",
+  "cas_rel": "objects/e5/2d/e52d10c20f113c5b6ae2d221436fa641adc118dd75eb4a2d29f23d8f3c99704f.pdf",
+  "cas_bytes": 10725876,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

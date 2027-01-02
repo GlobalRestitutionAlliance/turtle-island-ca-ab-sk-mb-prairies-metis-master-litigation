@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:18Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-036_dcb_biography_louis_riel_red_river_batoche_l.html"
+  "artifact_filename": "MET-ALT-036_dcb_biography_louis_riel_red_river_batoche_l.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90",
+  "cas_rel": "objects/6a/25/6a25378fc1e969358669cb1e8e7cae5d85c7734e96d958269ee43ee4bf230c90.html",
+  "cas_bytes": 281089,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

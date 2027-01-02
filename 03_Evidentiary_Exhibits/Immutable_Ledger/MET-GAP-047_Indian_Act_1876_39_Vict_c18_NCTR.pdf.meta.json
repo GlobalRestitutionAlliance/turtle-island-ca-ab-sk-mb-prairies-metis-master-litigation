@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Indian Act, 1876 (39 Vict., c. 18) official scanned PDF hosted by NCTR — resolves MET-SRC-012 / MET-GAP-014."
+  "notes": "Indian Act, 1876 (39 Vict., c. 18) official scanned PDF hosted by NCTR — resolves MET-SRC-012 / MET-GAP-014.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d2e0fe23b9f7c8ec72a78e98f03ee920fc934af77a7ed922fc9b88bae3d4dba2",
+  "cas_rel": "objects/d2/e0/d2e0fe23b9f7c8ec72a78e98f03ee920fc934af77a7ed922fc9b88bae3d4dba2.pdf",
+  "cas_bytes": 7779439,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

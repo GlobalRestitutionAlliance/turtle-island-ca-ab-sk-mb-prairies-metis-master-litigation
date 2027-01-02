@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-5 (Genuine Gap Closure — Official Courts/Treaty/Statutes)",
-  "notes": "Official Crown-Indigenous Relations and Northern Affairs Canada page on the Red River Metis Treaty."
+  "notes": "Official Crown-Indigenous Relations and Northern Affairs Canada page on the Red River Metis Treaty.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9",
+  "cas_rel": "objects/ea/d9/ead9cdf1c85939f174eb91d1714f6d0b7abbc6a3d214d2164b0e5f3b5c3e66e9.html",
+  "cas_bytes": 23017,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

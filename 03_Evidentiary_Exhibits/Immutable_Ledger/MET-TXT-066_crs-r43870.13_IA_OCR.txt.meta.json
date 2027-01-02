@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "U.S. Congressional Research Service R43870 (June 7, 2019) — Congressional Roll Call Votes on the Keystone XL Pipeline (binds MET-VEC-0191)."
+  "notes": "U.S. Congressional Research Service R43870 (June 7, 2019) — Congressional Roll Call Votes on the Keystone XL Pipeline (binds MET-VEC-0191).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d80e582d9b59645ce99180ca44e9f3674ad4be61dd3553abb6acb10dfef1e361",
+  "cas_rel": "objects/d8/0e/d80e582d9b59645ce99180ca44e9f3674ad4be61dd3553abb6acb10dfef1e361.txt",
+  "cas_bytes": 67818,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

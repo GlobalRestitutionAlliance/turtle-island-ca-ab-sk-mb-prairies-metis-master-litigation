@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Gabriel Dumont Institute Metis Genealogical Research guide (RG 15 / Canadiana microfilm index)."
+  "notes": "Gabriel Dumont Institute Metis Genealogical Research guide (RG 15 / Canadiana microfilm index).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "5be2c17a41bc531255e51293ea9998d2c1c1ecf18f8b5ea7f456b290a3dc3089",
+  "cas_rel": "objects/5b/e2/5be2c17a41bc531255e51293ea9998d2c1c1ecf18f8b5ea7f456b290a3dc3089.pdf",
+  "cas_bytes": 731475,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

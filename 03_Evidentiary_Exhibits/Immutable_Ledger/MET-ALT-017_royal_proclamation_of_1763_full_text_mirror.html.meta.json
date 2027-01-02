@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:49Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-017_royal_proclamation_of_1763_full_text_mirror.html"
+  "artifact_filename": "MET-ALT-017_royal_proclamation_of_1763_full_text_mirror.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945",
+  "cas_rel": "objects/ee/c8/eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945.html",
+  "cas_bytes": 19385,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

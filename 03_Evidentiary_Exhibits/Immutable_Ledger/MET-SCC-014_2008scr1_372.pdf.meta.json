@@ -9,5 +9,11 @@
   "pdf_magic_verified": true,
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "custodian": "SCC Decisions official PDF via user-verified browser session",
-  "artifact_filename": "MET-SCC-014_2008scr1_372.pdf"
+  "artifact_filename": "MET-SCC-014_2008scr1_372.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "ffec334ace5a17ee4174580a07ccca04465a7ec4e4fc1d480a0a283589c891a5",
+  "cas_rel": "objects/ff/ec/ffec334ace5a17ee4174580a07ccca04465a7ec4e4fc1d480a0a283589c891a5.pdf",
+  "cas_bytes": 181756,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

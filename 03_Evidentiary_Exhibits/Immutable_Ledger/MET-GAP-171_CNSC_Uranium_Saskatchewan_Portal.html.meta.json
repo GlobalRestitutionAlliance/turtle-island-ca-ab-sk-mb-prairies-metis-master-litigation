@@ -8,5 +8,11 @@
   "content_type": "text/html",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Canadian Nuclear Safety Commission (CNSC) official Uranium Mines and Mills portal — Athabasca Basin / SK (binds MET-VEC-0214)."
+  "notes": "Canadian Nuclear Safety Commission (CNSC) official Uranium Mines and Mills portal — Athabasca Basin / SK (binds MET-VEC-0214).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "eac1e244bf19705b40d43d8331af16ef4c457e62c76111f34e902bcfe70d04d7",
+  "cas_rel": "objects/ea/c1/eac1e244bf19705b40d43d8331af16ef4c457e62c76111f34e902bcfe70d04d7.html",
+  "cas_bytes": 42138,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

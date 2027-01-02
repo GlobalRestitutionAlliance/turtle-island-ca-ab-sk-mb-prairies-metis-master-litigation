@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: Assembly of Manitoba Chiefs."
+  "notes": "House CC39 Bill C-39 brief: Assembly of Manitoba Chiefs.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "9dce55a7a9a33aa7d224ca851b7d25ea0527a2b47f1de0369a4c3e2450421c3b",
+  "cas_rel": "objects/9d/ce/9dce55a7a9a33aa7d224ca851b7d25ea0527a2b47f1de0369a4c3e2450421c3b.pdf",
+  "cas_bytes": 413917,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

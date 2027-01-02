@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:21Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-041_standing_senate_committee_aboriginal_peoples.html"
+  "artifact_filename": "MET-ALT-041_standing_senate_committee_aboriginal_peoples.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "30f165b1d6f07dbfa40f6f3426b5b3bd28a19e7a4654e66f811b26c999e50060",
+  "cas_rel": "objects/30/f1/30f165b1d6f07dbfa40f6f3426b5b3bd28a19e7a4654e66f811b26c999e50060.html",
+  "cas_bytes": 119912,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

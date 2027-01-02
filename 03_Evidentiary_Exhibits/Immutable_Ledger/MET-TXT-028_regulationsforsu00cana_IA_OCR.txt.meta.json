@@ -8,5 +8,11 @@
   "content_type": "text/plain",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Corporate/BMO/Dominion Lands/1887 Primary Texts)",
-  "notes": "Regulations for survey/disposal of Dominion lands (1890, IA OCR) — Dominion Lands regime."
+  "notes": "Regulations for survey/disposal of Dominion lands (1890, IA OCR) — Dominion Lands regime.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9",
+  "cas_rel": "objects/73/29/732999527d9cc3275e4d80d6cac074c6830ed75d6b8111eb64929834c91832f9.txt",
+  "cas_bytes": 71688,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

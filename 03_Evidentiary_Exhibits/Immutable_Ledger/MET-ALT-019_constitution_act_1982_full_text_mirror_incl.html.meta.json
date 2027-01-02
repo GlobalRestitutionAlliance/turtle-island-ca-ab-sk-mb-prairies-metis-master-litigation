@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:49Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-019_constitution_act_1982_full_text_mirror_incl.html"
+  "artifact_filename": "MET-ALT-019_constitution_act_1982_full_text_mirror_incl.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "7b1dfcf94a0b08df44f17e807eee2e94aed8ee46a2d29d848003363d0913097d",
+  "cas_rel": "objects/7b/1d/7b1dfcf94a0b08df44f17e807eee2e94aed8ee46a2d29d848003363d0913097d.html",
+  "cas_bytes": 60313,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

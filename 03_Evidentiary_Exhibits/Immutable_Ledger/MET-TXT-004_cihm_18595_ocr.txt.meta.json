@@ -2,7 +2,7 @@
   "source_id": "MET-TXT-004",
   "ia_identifier": "cihm_18595",
   "year": "1819",
-  "title": "UK Colonial Office \u2014 Papers Relating to the Red River Settlement (Seven Oaks / Coltman)",
+  "title": "UK Colonial Office — Papers Relating to the Red River Settlement (Seven Oaks / Coltman)",
   "linked_vector": "MET-VEC-0032",
   "requested_url": "https://archive.org/download/cihm_18595/cihm_18595_djvu.txt",
   "final_url": "https://dn790007.ca.archive.org/0/items/cihm_18595/cihm_18595_djvu.txt",
@@ -12,5 +12,11 @@
   "sha256": "d8d68617002f4a3749200d6f1ffdf6ef050377f49f451413a74463b7f7424a76",
   "captured_at": "2026-12-30T05:57:32Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-TXT-004_cihm_18595_ocr.txt"
+  "artifact_filename": "MET-TXT-004_cihm_18595_ocr.txt",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d8d68617002f4a3749200d6f1ffdf6ef050377f49f451413a74463b7f7424a76",
+  "cas_rel": "objects/d8/d6/d8d68617002f4a3749200d6f1ffdf6ef050377f49f451413a74463b7f7424a76.txt",
+  "cas_bytes": 1499755,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

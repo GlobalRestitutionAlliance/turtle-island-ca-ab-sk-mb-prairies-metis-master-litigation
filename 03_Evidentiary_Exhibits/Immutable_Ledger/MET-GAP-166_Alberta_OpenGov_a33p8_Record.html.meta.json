@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Alberta Open Government official publication record for S.A. 2022, c. A-33.8 (links to King's Printer)."
+  "notes": "Alberta Open Government official publication record for S.A. 2022, c. A-33.8 (links to King's Printer).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "82c341218f3d1b022b4831a1e36093365a6e7abc7fe0367212636d3dba3cb6cc",
+  "cas_rel": "objects/82/c3/82c341218f3d1b022b4831a1e36093365a6e7abc7fe0367212636d3dba3cb6cc.html",
+  "cas_bytes": 53210,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

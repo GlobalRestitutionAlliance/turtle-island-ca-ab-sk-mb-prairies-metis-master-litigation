@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Proponent vs Rights-Holder Counter-Briefs + RG15 Index)",
-  "notes": "House CC39 industry beneficiary brief: Mining Association of Canada."
+  "notes": "House CC39 industry beneficiary brief: Mining Association of Canada.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd",
+  "cas_rel": "objects/81/93/8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd.pdf",
+  "cas_bytes": 257027,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

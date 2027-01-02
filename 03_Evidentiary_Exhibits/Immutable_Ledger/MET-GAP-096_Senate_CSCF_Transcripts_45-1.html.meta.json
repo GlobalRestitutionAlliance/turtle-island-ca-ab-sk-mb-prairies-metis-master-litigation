@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Erudit Open-Access + Senate CSCF Witnesses/Transcripts)",
-  "notes": "Special Senate Committee (CSCF, Bill C-39) transcripts & minutes page (45-1)."
+  "notes": "Special Senate Committee (CSCF, Bill C-39) transcripts & minutes page (45-1).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6b28c7968efc8840ac4561323696c136562307f808cbfddcbbe5ca10c8e77daf",
+  "cas_rel": "objects/6b/28/6b28c7968efc8840ac4561323696c136562307f808cbfddcbbe5ca10c8e77daf.html",
+  "cas_bytes": 65091,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

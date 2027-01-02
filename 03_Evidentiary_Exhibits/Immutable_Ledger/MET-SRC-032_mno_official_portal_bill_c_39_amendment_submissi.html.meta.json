@@ -21,5 +21,11 @@
     "Content-Length": "24441",
     "date": "Wed, 30 Dec 2026 05:38:58 GMT",
     "server": "LiteSpeed"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3",
+  "cas_rel": "objects/28/a3/28a32ca4be316b2538872cbdbd361695f46a802fc1e4cc3915ceffcf7cc44fc3.html",
+  "cas_bytes": 103176,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -8,5 +8,11 @@
   "content_type": "text/html",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Official Canada Gazette Part I (Vol. 153, No. 25, June 22, 2019) full entry for Order in Council P.C. 2019-820 / Certificate OC-65 (Trans Mountain Expansion Project — closes PROV_EXH_04 TMX official publication gap!)."
+  "notes": "Official Canada Gazette Part I (Vol. 153, No. 25, June 22, 2019) full entry for Order in Council P.C. 2019-820 / Certificate OC-65 (Trans Mountain Expansion Project — closes PROV_EXH_04 TMX official publication gap!).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125",
+  "cas_rel": "objects/7e/7a/7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125.html",
+  "cas_bytes": 180257,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

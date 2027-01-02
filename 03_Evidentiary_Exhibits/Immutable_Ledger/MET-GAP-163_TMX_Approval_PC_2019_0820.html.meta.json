@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Trans Mountain Expansion (TMX) approval referencing OIC P.C. 2019-0820 (2019-06-18)."
+  "notes": "Trans Mountain Expansion (TMX) approval referencing OIC P.C. 2019-0820 (2019-06-18).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "49001d3731df95012ce8abd9bfe464ecd24aa4786dfe686b32cac28f296b45a5",
+  "cas_rel": "objects/49/00/49001d3731df95012ce8abd9bfe464ecd24aa4786dfe686b32cac28f296b45a5.html",
+  "cas_bytes": 424404,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

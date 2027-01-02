@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Proponent vs Rights-Holder Counter-Briefs + RG15 Index)",
-  "notes": "House CC39 industry beneficiary brief: Business Council of Alberta."
+  "notes": "House CC39 industry beneficiary brief: Business Council of Alberta.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "24e2d4f0857d2e2c1dcd33b488acc81d3bb95a8f17e20016fb29f7b2e1b2077c",
+  "cas_rel": "objects/24/e2/24e2d4f0857d2e2c1dcd33b488acc81d3bb95a8f17e20016fb29f7b2e1b2077c.pdf",
+  "cas_bytes": 179460,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

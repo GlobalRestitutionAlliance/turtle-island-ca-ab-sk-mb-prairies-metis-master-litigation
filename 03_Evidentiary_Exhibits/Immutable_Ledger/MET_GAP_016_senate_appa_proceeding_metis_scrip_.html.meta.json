@@ -10,5 +10,11 @@
   "sha256": "ee5b23a2c55fb8c868bced55ec018626eaf83d04b8af7093722100a255eac28e",
   "captured_at": "2026-12-30T05:59:05Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET_GAP_016_senate_appa_proceeding_metis_scrip_.html"
+  "artifact_filename": "MET_GAP_016_senate_appa_proceeding_metis_scrip_.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "ee5b23a2c55fb8c868bced55ec018626eaf83d04b8af7093722100a255eac28e",
+  "cas_rel": "objects/ee/5b/ee5b23a2c55fb8c868bced55ec018626eaf83d04b8af7093722100a255eac28e.html",
+  "cas_bytes": 63151,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

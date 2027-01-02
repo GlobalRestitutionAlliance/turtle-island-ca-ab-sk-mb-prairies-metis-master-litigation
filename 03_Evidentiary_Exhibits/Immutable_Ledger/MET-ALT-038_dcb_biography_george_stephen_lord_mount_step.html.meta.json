@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:19Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-038_dcb_biography_george_stephen_lord_mount_step.html"
+  "artifact_filename": "MET-ALT-038_dcb_biography_george_stephen_lord_mount_step.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "7850b0fb629330818f86e0804c7c2f7ad19010c54e8ec9b9c915c0d89026b638",
+  "cas_rel": "objects/78/50/7850b0fb629330818f86e0804c7c2f7ad19010c54e8ec9b9c915c0d89026b638.html",
+  "cas_bytes": 123596,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

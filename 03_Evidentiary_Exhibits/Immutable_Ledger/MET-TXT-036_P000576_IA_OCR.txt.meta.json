@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "Capt. G.L. Huyshe / Wolseley, The Red River Expedition (1871 — binds MET-VEC-0047/0054/0055). [IA:P000576 - Report on the Red River expedition of 1870: Presented to both Houses of Parliame]"
+  "notes": "Capt. G.L. Huyshe / Wolseley, The Red River Expedition (1871 — binds MET-VEC-0047/0054/0055). [IA:P000576 - Report on the Red River expedition of 1870: Presented to both Houses of Parliame]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "a3b8de7f7dec8cec56bb1fee6f5f0a49c699432cda8619785283b953d1c2831d",
+  "cas_rel": "objects/a3/b8/a3b8de7f7dec8cec56bb1fee6f5f0a49c699432cda8619785283b953d1c2831d.txt",
+  "cas_bytes": 77252,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

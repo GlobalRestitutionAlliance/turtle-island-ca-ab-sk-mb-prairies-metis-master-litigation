@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:55:47Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-009_british_north_america_act_1867_constitution.html"
+  "artifact_filename": "MET-ALT-009_british_north_america_act_1867_constitution.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8f3ae0bcfab8725f050952b8b559bf37840ffe8b1b26bc1f3ac77c100a60a411",
+  "cas_rel": "objects/8f/3a/8f3ae0bcfab8725f050952b8b559bf37840ffe8b1b26bc1f3ac77c100a60a411.html",
+  "cas_bytes": 181301,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

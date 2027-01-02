@@ -9,5 +9,11 @@
   "content_type": "text/html",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "1969 Statement of the Government of Canada on Indian Policy (White Paper) analysis — UBC (binds MET-VEC-0161)."
+  "notes": "1969 Statement of the Government of Canada on Indian Policy (White Paper) analysis — UBC (binds MET-VEC-0161).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "504cc83e89eb2c85b4bc0475efdd0343638a71ec7c52965a04093f26905e4cc9",
+  "cas_rel": "objects/50/4c/504cc83e89eb2c85b4bc0475efdd0343638a71ec7c52965a04093f26905e4cc9.html",
+  "cas_bytes": 20731,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

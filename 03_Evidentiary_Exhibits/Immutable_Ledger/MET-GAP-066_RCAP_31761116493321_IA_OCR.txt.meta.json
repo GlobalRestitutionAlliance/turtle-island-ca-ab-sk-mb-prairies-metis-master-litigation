@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (TRC Vol. 3, RCAP Full Set, CC39/CSCF Briefs)",
-  "notes": "RCAP Final Report (1996) 31761116493321 (vol=) — IA OCR (replaces publications.gc.ca 202 WAF)."
+  "notes": "RCAP Final Report (1996) 31761116493321 (vol=) — IA OCR (replaces publications.gc.ca 202 WAF).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "c83ddc5c198e2e171048f06862de784cf999467ea0b97175e63665d95507b846",
+  "cas_rel": "objects/c8/3d/c83ddc5c198e2e171048f06862de784cf999467ea0b97175e63665d95507b846.txt",
+  "cas_bytes": 786267,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

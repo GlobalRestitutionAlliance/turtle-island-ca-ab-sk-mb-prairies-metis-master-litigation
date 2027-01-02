@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Canada Gazette Part I, Vol. 153, No. 25 (June 22, 2019) — official publication of TMX OIC P.C. 2019-820 / Certificate OC-65."
+  "notes": "Canada Gazette Part I, Vol. 153, No. 25 (June 22, 2019) — official publication of TMX OIC P.C. 2019-820 / Certificate OC-65.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "de9225b96ef7bbe2965180ba511c203d12ec7590bd3b4b67feb334f13557daff",
+  "cas_rel": "objects/de/92/de9225b96ef7bbe2965180ba511c203d12ec7590bd3b4b67feb334f13557daff.html",
+  "cas_bytes": 20509,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

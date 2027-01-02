@@ -9,5 +9,11 @@
   "pdf_magic_verified": true,
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "custodian": "SCC Decisions official PDF via user-verified browser session",
-  "artifact_filename": "MET-SCC-011_Attorney_General_of_Quebec-en.pdf"
+  "artifact_filename": "MET-SCC-011_Attorney_General_of_Quebec-en.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "0ecbb9212bed648e20cf3bdfd5c1c3d83ffdca7ccc0b84d0ed6c6178aa747e83",
+  "cas_rel": "objects/0e/cb/0ecbb9212bed648e20cf3bdfd5c1c3d83ffdca7ccc0b84d0ed6c6178aa747e83.pdf",
+  "cas_bytes": 754915,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

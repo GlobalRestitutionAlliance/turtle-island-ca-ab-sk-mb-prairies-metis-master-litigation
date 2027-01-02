@@ -8,5 +8,11 @@
   "content_type": "text/html",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Canada Energy Regulator (CER) official project portal — Enbridge Pipelines Inc. Line 3 Replacement Program (OH-002-2015) (binds MET-VEC-0191)."
+  "notes": "Canada Energy Regulator (CER) official project portal — Enbridge Pipelines Inc. Line 3 Replacement Program (OH-002-2015) (binds MET-VEC-0191).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "bd1b0e49dcc29caeb76d5b91de414d27d9306037a8fe03d07d2be68a32602430",
+  "cas_rel": "objects/bd/1b/bd1b0e49dcc29caeb76d5b91de414d27d9306037a8fe03d07d2be68a32602430.html",
+  "cas_bytes": 22599,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

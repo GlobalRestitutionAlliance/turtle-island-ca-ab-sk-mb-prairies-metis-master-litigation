@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Examination of the Charter and Proceedings of the HBC (1849, IA OCR) — HBC archive."
+  "notes": "Examination of the Charter and Proceedings of the HBC (1849, IA OCR) — HBC archive.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "1e2f67dbc60dc803a8d0df93395377092ee97c758a7de8068939ce1040bf9b44",
+  "cas_rel": "objects/1e/2f/1e2f67dbc60dc803a8d0df93395377092ee97c758a7de8068939ce1040bf9b44.txt",
+  "cas_bytes": 434818,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

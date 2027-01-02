@@ -2,7 +2,7 @@
 
 **Remote:** `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` *(live GRA repository; account separation enforced)*  
 **Template baseline:** `latam-us-cu-cuba-master-litigation` (`CUBA_BASELINE_STANDARD.md` — permanent floor)  
-**Status:** Phases A–G Active Corpus (`DRAFT_FOR_COUNSEL_REVIEW` — Phase H qualified counsel sign-off required prior to filing or external reliance) — `Updated: 2026-12-30`  
+**Status:** Phases A–G Active Corpus (`DRAFT_FOR_COUNSEL_REVIEW` — verification and legal sign-off deferred to volunteer counsel prior to filing or external reliance) — `Updated: 2026-12-30`  
 **Track:** hist | **Naming contract:** v2 (`ops-meta-repo-registry`) | **Restitution Pool:** `UNQUANTIFIED`
 
 ---

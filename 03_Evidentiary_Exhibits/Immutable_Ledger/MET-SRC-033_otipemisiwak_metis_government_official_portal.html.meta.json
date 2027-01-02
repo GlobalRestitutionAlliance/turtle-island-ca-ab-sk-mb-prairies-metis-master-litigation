@@ -20,5 +20,11 @@
     "Date": "Wed, 30 Dec 2026 05:38:58 GMT",
     "Content-Type": "text/html; charset=UTF-8",
     "Last-Modified": "Wed, 30 Dec 2026 00:54:50 GMT"
-  }
+  },
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31",
+  "cas_rel": "objects/e7/b0/e7b0e247af1542a4360032e2f326eb0463bd764da1fb1d137daea0bb3e55ae31.html",
+  "cas_bytes": 149275,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

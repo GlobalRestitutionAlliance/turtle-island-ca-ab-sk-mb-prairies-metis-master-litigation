@@ -8,5 +8,11 @@
   "content_type": "text/plain",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Archive.org Public Acts & MMIWG OCR)",
-  "notes": "Acts of the Parliament of Canada 1905 Vol. 1 Public General Acts (4-5 Edw. VII, c. 3 Alberta Act & c. 42 Saskatchewan Act — binds MET-VEC-0117)."
+  "notes": "Acts of the Parliament of Canada 1905 Vol. 1 Public General Acts (4-5 Edw. VII, c. 3 Alberta Act & c. 42 Saskatchewan Act — binds MET-VEC-0117).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "846201cad73ad3ef348ae448aa2e739c0f2b26b585099d34ecc917c936ac91b2",
+  "cas_rel": "objects/84/62/846201cad73ad3ef348ae448aa2e739c0f2b26b585099d34ecc917c936ac91b2.txt",
+  "cas_bytes": 781316,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

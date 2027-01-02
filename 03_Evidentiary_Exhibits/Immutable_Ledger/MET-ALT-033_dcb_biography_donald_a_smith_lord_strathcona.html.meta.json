@@ -15,5 +15,11 @@
   "captured_at": "2026-12-30T05:56:17Z",
   "custodian": "GlobalRestitutionAlliance Phase F-2 alternate open-archive harvester",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET-ALT-033_dcb_biography_donald_a_smith_lord_strathcona.html"
+  "artifact_filename": "MET-ALT-033_dcb_biography_donald_a_smith_lord_strathcona.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "66178580236043fa226556761b6491fdd4bbe429af9527620f75b1b971482c7e",
+  "cas_rel": "objects/66/17/66178580236043fa226556761b6491fdd4bbe429af9527620f75b1b971482c7e.html",
+  "cas_bytes": 181099,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Royal Commission on Dominion-Provincial Relations (Rowell-Sirois, Great Depression relief/fiscal buckling, IA OCR). | IA title: BRIEFS AND SUBMISSIONS TO THE CANADA ROYAL COMMISSION ON DOMINION-PROVINCIAL RELATIONS (None) | id=31761117117317"
+  "notes": "Royal Commission on Dominion-Provincial Relations (Rowell-Sirois, Great Depression relief/fiscal buckling, IA OCR). | IA title: BRIEFS AND SUBMISSIONS TO THE CANADA ROYAL COMMISSION ON DOMINION-PROVINCIAL RELATIONS (None) | id=31761117117317",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "648a33b10c15a75436136d2c0f263c6e1556ff81a2afa46f7ebc60f27927322c",
+  "cas_rel": "objects/64/8a/648a33b10c15a75436136d2c0f263c6e1556ff81a2afa46f7ebc60f27927322c.txt",
+  "cas_bytes": 1161337,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

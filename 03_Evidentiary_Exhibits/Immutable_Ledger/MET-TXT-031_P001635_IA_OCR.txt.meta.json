@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "Detailed report upon all claims to land and right to participate in the North-West half-breed grant (1886, IA OCR) — original Scrip Commission report!"
+  "notes": "Detailed report upon all claims to land and right to participate in the North-West half-breed grant (1886, IA OCR) — original Scrip Commission report!",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7",
+  "cas_rel": "objects/fc/d8/fcd89f197d4487491e2480390e0e8f5bfad1fe5a1a9aba662b75c051b7f837a7.txt",
+  "cas_bytes": 53113,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: Metis Nation of Ontario."
+  "notes": "House CC39 Bill C-39 brief: Metis Nation of Ontario.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "75633189d59a013b0b6cc3d78c1a501455c69731716191a43051205f8e7a10df",
+  "cas_rel": "objects/75/63/75633189d59a013b0b6cc3d78c1a501455c69731716191a43051205f8e7a10df.pdf",
+  "cas_bytes": 261545,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

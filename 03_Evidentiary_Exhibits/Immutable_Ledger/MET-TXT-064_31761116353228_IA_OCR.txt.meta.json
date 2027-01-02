@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "DBS Census of the Prairie Provinces — agricultural mechanization & labour series (IA OCR — binds MET-VEC-0154). | IA title: CENSUS OF THE PRAIRIE PROVINCES, 1946 - FAMILIES BY MOTHER TONGUE SHOWING SIZE AND COMPOSITION (None) | id=31761116353228"
+  "notes": "DBS Census of the Prairie Provinces — agricultural mechanization & labour series (IA OCR — binds MET-VEC-0154). | IA title: CENSUS OF THE PRAIRIE PROVINCES, 1946 - FAMILIES BY MOTHER TONGUE SHOWING SIZE AND COMPOSITION (None) | id=31761116353228",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3addc18a48f7a0bee8e380515596460106cea026a153fafa4e46649ea9ee02d3",
+  "cas_rel": "objects/3a/dd/3addc18a48f7a0bee8e380515596460106cea026a153fafa4e46649ea9ee02d3.txt",
+  "cas_bytes": 208687,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

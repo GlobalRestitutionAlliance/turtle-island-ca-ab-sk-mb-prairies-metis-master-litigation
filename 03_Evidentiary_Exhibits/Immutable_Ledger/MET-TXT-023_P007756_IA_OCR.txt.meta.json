@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "Rapport de Mgr Alex. Tache, Saint-Boniface (1887, IA OCR) — Oblate archive."
+  "notes": "Rapport de Mgr Alex. Tache, Saint-Boniface (1887, IA OCR) — Oblate archive.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "32a6dadbd034c535efc9d44c61c9be5aa0283724d3bfe5286ab1b68ed30f25a0",
+  "cas_rel": "objects/32/a6/32a6dadbd034c535efc9d44c61c9be5aa0283724d3bfe5286ab1b68ed30f25a0.txt",
+  "cas_bytes": 64237,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

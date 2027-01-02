@@ -8,5 +8,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-8 (Open-Archive Alternate Harvest & Pending-Hub Build)",
-  "notes": "Dept. of the Interior, Canada (1877): Correspondence on Hudson's Bay lands & Dominion Lands (Peel IA OCR)."
+  "notes": "Dept. of the Interior, Canada (1877): Correspondence on Hudson's Bay lands & Dominion Lands (Peel IA OCR).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "56d00b4a137f433ae1d0dd315125f618135d14f495e9c7cbf30d09762a342e9d",
+  "cas_rel": "objects/56/d0/56d00b4a137f433ae1d0dd315125f618135d14f495e9c7cbf30d09762a342e9d.txt",
+  "cas_bytes": 49614,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "pdf_magic_verified": true,
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "custodian": "SCC Decisions official PDF via user-verified browser session",
-  "artifact_filename": "MET-SCC-006_2018_SCC-CSC_40.pdf"
+  "artifact_filename": "MET-SCC-006_2018_SCC-CSC_40.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "4d38c7341f4e7edfb2164f348326c39e2e949741aa8e564a160e9ed7c805091b",
+  "cas_rel": "objects/4d/38/4d38c7341f4e7edfb2164f348326c39e2e949741aa8e564a160e9ed7c805091b.pdf",
+  "cas_bytes": 488423,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -23,19 +23,14 @@
 ## 4. Live Ledger Inventory (Auto-Generated)
 
 <!-- AUTO-LEDGER-STATS:START -->
-*Auto-generated from `Immutable_Ledger/*.meta.json` by `build_corpus_matrices.py` (2026-12-30T11:33:16Z). Curated notes outside these markers are never overwritten.*
+*Auto-generated from `Immutable_Ledger/*.meta.json` (2027-01-02T08:18:05Z, `ledger_binding_engine v2.0`). Curated notes outside these markers are never overwritten.*
 
 | Live Metric | Value |
 | :--- | ---: |
 | **Clean Hashed Artifacts** | **266** (`292.10 MB`, `306,291,619 B`) |
 | **Historical `*_FAILED.meta.json` Audit Receipts** | 23 |
-| **Official SCC PDFs (`MET-SCC-*.pdf`, `%PDF-` verified)** | 17 |
-| **House `CC39` Bill C-39 Brief PDFs** | 23 |
-| **Primary-Text OCR Captures (`MET-TXT-*`)** | 57 |
-| **RCAP (1996) Volume Captures / TRC Vol. 3 Captures** | 5 / 2 |
 | **Status (`PUBLIC_CAPTURE_UNAUTHENTICATED` / `VERIFIED`)** | `266` / **`0`** |
 | **SHA-256 Mismatches / Missing Files / Non-PDF Headers** | `0` / `0` / `0` |
-| **Vectors Citing `<2` Source Families** | **0 / 240** |
 
 | Artifact Prefix | Clean Count |
 | :--- | ---: |

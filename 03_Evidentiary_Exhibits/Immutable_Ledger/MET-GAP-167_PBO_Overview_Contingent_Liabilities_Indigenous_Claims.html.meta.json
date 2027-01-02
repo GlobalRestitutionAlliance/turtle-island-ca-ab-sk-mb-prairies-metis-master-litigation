@@ -8,5 +8,11 @@
   "content_type": "text/html; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-9 (Final Open-Archive & Official-Portal Sweep)",
-  "notes": "Office of the Parliamentary Budget Officer (PBO) — Supplementary Estimates (A) 2024-25 (covers CIRNAC/ISC Indigenous claims & reconciliation budgetary authorities; binds MET-VEC-0215)."
+  "notes": "Office of the Parliamentary Budget Officer (PBO) — Supplementary Estimates (A) 2024-25 (covers CIRNAC/ISC Indigenous claims & reconciliation budgetary authorities; binds MET-VEC-0215).",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "288c63cb34168aaffa7a3815ce9294529176434fb7a885ffdd9d53cf387a2f81",
+  "cas_rel": "objects/28/8c/288c63cb34168aaffa7a3815ce9294529176434fb7a885ffdd9d53cf387a2f81.html",
+  "cas_bytes": 388232,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "content_type": "text/plain; charset=utf-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-7 (Single-Family Closure & Unbound Vector Primary Harvest)",
-  "notes": "William T. Hornaday (1889), The Extermination of the American Bison (Smithsonian — binds MET-VEC-0024/0070). [IA:exterminationam00horn - The extermination of the American bison]"
+  "notes": "William T. Hornaday (1889), The Extermination of the American Bison (Smithsonian — binds MET-VEC-0024/0070). [IA:exterminationam00horn - The extermination of the American bison]",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "0929c69949dbb69393059bfc21a5b5159925cf781b7e11a3cf645ec0f2499858",
+  "cas_rel": "objects/09/29/0929c69949dbb69393059bfc21a5b5159925cf781b7e11a3cf645ec0f2499858.txt",
+  "cas_bytes": 595988,
+  "cas_ext": ".txt",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

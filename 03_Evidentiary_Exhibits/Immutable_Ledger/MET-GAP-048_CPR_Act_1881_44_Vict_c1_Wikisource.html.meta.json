@@ -9,5 +9,11 @@
   "content_type": "text/html; charset=UTF-8",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (Zero-Skip Alternate Source Harvest)",
-  "notes": "An Act respecting the Canadian Pacific Railway (44 Vict., c. 1, 1881) — resolves MET-GAP-010."
+  "notes": "An Act respecting the Canadian Pacific Railway (44 Vict., c. 1, 1881) — resolves MET-GAP-010.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621",
+  "cas_rel": "objects/3e/19/3e1942bc75265a30e27174d3833d7e093c3def36c8c27e38efbffba53fda6621.html",
+  "cas_bytes": 83400,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

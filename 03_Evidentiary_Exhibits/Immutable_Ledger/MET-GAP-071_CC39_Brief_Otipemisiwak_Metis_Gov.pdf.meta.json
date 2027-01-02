@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: Otipemisiwak Metis Government."
+  "notes": "House CC39 Bill C-39 brief: Otipemisiwak Metis Government.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96",
+  "cas_rel": "objects/9d/8f/9d8f9215cdf9a3187d61c932a891248641e9cb5d9711b8d7ae29ccfca98cdc96.pdf",
+  "cas_bytes": 720228,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

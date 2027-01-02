@@ -1,7 +1,7 @@
 {
   "source_id": "MET-GAP-011",
   "maps_to": "MET-SRC-005",
-  "title": "Manitoba Act 1870 \u2014 PrimaryDocuments.ca",
+  "title": "Manitoba Act 1870 — PrimaryDocuments.ca",
   "requested_url": "https://primarydocuments.ca/manitoba-act-1870/",
   "final_url": "https://primarydocuments.ca/manitoba-act-1870/",
   "http_status": 200,
@@ -10,5 +10,11 @@
   "sha256": "6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4",
   "captured_at": "2026-12-30T05:58:55Z",
   "verification_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
-  "artifact_filename": "MET_GAP_011_manitoba_act_1870_primarydocumentsc.html"
+  "artifact_filename": "MET_GAP_011_manitoba_act_1870_primarydocumentsc.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4",
+  "cas_rel": "objects/6f/16/6f163b58d1651c61d54425c6cf61a2bd2d2b7fd7a7882106f0d1b233aad66ac4.html",
+  "cas_bytes": 98319,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

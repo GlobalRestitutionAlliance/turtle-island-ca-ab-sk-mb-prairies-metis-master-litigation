@@ -9,5 +9,11 @@
   "content_type": "application/pdf",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "phase": "Phase F-6 (CC39 Bill C-39 Indigenous/Metis Briefs & 1886-88 Scrip Commissions)",
-  "notes": "House CC39 Bill C-39 brief: O'Chiese First Nation."
+  "notes": "House CC39 Bill C-39 brief: O'Chiese First Nation.",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "f9710aafaead33086faa2f522a5af2c8b55bbeee5ca429a1e3e1b310cf6d363c",
+  "cas_rel": "objects/f9/71/f9710aafaead33086faa2f522a5af2c8b55bbeee5ca429a1e3e1b310cf6d363c.pdf",
+  "cas_bytes": 239582,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }
