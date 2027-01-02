@@ -145,7 +145,7 @@ def md_to_docx(md_path: Path, docx_path: Path) -> None:
     footer_p = doc.add_paragraph()
     footer_p.paragraph_format.space_before = Pt(12)
     fr = footer_p.add_run(
-        f"Source Markdown: {md_path.name} | GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation | "
+        f"Source Markdown: {md_path.name} | GlobalRestitutionAlliance/turtle-island-ca-mb-prairies-metis-master-litigation | "
         "No docket number, court seal, or counsel signature asserted prior to Phase H review."
     )
     fr.italic = True

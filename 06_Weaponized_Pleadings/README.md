@@ -1,7 +1,7 @@
 # 06_Weaponized_Pleadings — Métis communities of the Prairies (governance lineage pending primary-source verification)
 
 **Status:** `SCAFFOLD` — seed directory only. No filing, no cited instrument, no asserted claim.
-**Repository:** `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`
+**Repository:** `turtle-island-ca-mb-prairies-metis-master-litigation`
 **Updated:** 2026-12-30
 
 ## Purpose

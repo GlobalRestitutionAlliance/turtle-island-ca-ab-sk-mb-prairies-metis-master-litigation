@@ -1,5 +1,5 @@
 id: skill-legisinfo-velocity-audit
-campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
+campaign: turtle-island-ca-mb-prairies-metis-master-litigation
 status: ACTIVE_SCAFFOLD
 description: Compute verified parliamentary calendar-day velocity differentials from hashed parl.ca HTML.
 generated_at: '2026-12-30T05:49:17Z'

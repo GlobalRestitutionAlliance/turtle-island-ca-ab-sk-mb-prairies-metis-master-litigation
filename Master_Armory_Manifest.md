@@ -4,7 +4,7 @@
 **Status:** Active Counsel-Gated Corpus (`DRAFT_FOR_COUNSEL_REVIEW`) — Phase H human sign-off required prior to filing.
 
 ## Campaign Identity
-- **Repository:** `GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`
+- **Repository:** `GlobalRestitutionAlliance/turtle-island-ca-mb-prairies-metis-master-litigation`
 - **Claimant polity / people:** Métis Nation of the Prairies (Red River, Batoche, Assiniboia, Saskatchewan, Athabasca, Northern Prairies)
 - **Offending nation:** Canada (with documented provincial/colonial/chartered-company historical linkages)
 - **Primary anchor statute:** Bill C-39 — *Building Canada Strong Act* (`S.C. 2026, c. 36`, Royal Assent Dec 16, 2026) traced retroactively to 1608–1670

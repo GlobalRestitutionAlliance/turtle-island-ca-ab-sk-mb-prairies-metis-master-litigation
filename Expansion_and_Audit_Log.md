@@ -1,7 +1,7 @@
 # Expansion and Audit Log: Métis Nation — Canada (Prairies)
 
 ## Inception (2026-12-28)
-- Repository created from candidate batch 2026-12-28 under Naming Contract v2 (`turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`), Cuba baseline Phases A–C + initial Phase D registry scaffold (48 files).
+- Repository created from candidate batch 2026-12-28 under Naming Contract v2 (`turtle-island-ca-mb-prairies-metis-master-litigation`), Cuba baseline Phases A–C + initial Phase D registry scaffold (48 files).
 
 ## Full Cuba-Baseline Bolster & Bill C-39 Retroactive Expansion (2026-12-30)
 - **Pre-expansion backup:** 48 files copied to `99_Archives_and_Manifests/pre_bolster_backup/backup_20261230T053724Z/`.
@@ -22,3 +22,6 @@
 - **Files modified:** `.github/CODEOWNERS` (renumbered canonical paths `03`–`09`), `.github/workflows/integrity-verification.yml` (hermeticity gate, standalone repository validator, tool smoke test), `.github/workflows/mirror-sync.yml` (comment points at the repository-local vendored standard), `GOVERNANCE.md` (§4 accounts/authorization/registry, §5 canonical numbering `03`–`09`, §6 evidence status tokens, §7 standalone validation), `00_Master_Knowledge_Base/RESEARCH_PROTOCOL.md` (workspace-root reference replaced); retired directory shorthand tokens replaced and compiled caches removed.
 - **Rationale:** G02 (vendor pinned standard; remove workshop-root references), G03 (repo-local `.opencode/` pipeline tooling), G04 (`06_Weaponized_Pleadings` seed directory), G08 (renumbered directory references).
 - **Validation:** `python .opencode/pipeline/validate_repo.py` → `RESULT: FAIL (2 check groups)` (full suite green after batches 3–4 close the README/dossier corrections; see Batch 7 record).
+
+## 2027-01-02 — Homogenized 1-Code Turtle Island Rename (`turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` → `turtle-island-ca-mb-prairies-metis-master-litigation`)
+- Aligned slug to 100% US↔CA Turtle Island naming grammar and Pan-Americas 1-Nation-Per-Offending-Country standard; GitHub 301 redirect preserved.

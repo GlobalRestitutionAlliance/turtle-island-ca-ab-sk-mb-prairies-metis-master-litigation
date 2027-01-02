@@ -295,7 +295,7 @@ def main() -> int:
 
     # 6. Write sister-repo root TODO_PENDING_SOURCES/README.md
     todo_md = [
-        "# Pending Primary Sources — turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+        "# Pending Primary Sources — turtle-island-ca-mb-prairies-metis-master-litigation",
         "",
         f"> Volunteer research & archival capture queue (updated `{NOW_ISO}`). Mirrors the `TODO_PENDING_SOURCES/` convention used across `US_TURTLE_ISLAND_NATIVES` sister repositories and cross-links to the full Cuba-baseline hub in [`02_Discovery_and_Evidentiary/PENDING_RESEARCH_AND_OPEN_ITEMS/`](../02_Discovery_and_Evidentiary/PENDING_RESEARCH_AND_OPEN_ITEMS/00_README_PENDING_AND_MISSING_EVIDENCE_HUB.md). Every `PENDING_PRIMARY_SOURCE` vector upgrades only with a locally hashed primary artifact (`PUBLIC_CAPTURE_UNAUTHENTICATED`) and later Phase H counsel sign-off (`VERIFIED`).",
         "",

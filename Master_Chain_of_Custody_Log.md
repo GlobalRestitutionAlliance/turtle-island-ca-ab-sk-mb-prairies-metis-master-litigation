@@ -1,7 +1,7 @@
 # Master Chain of Custody Log: Métis Nation — Canada (Prairies)
 
 > **Custodian:** Global Restitution Alliance Maintainer Council  
-> **Remote:** `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`  
+> **Remote:** `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-mb-prairies-metis-master-litigation`  
 > **Hash Standard:** SHA-256 (NIST FIPS 180-4)  
 > **Line Endings:** Strict Unix LF (`\n`)
 

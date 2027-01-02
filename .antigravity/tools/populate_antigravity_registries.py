@@ -209,7 +209,7 @@ def main() -> int:
     for aid, scope in AGENTS:
         write_yaml(AG / "agents" / f"{aid}.yaml", {
             "id": aid,
-            "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+            "campaign": "turtle-island-ca-mb-prairies-metis-master-litigation",
             "status": "ACTIVE_SCAFFOLD",
             "scope": scope,
             "verification_gate": "Phase H qualified counsel review required before external legal reliance",
@@ -217,7 +217,7 @@ def main() -> int:
         })
         ag_reg.append({"id": aid, "status": "ACTIVE_SCAFFOLD", "scope": scope, "spec_file": f"{aid}.yaml"})
     write_yaml(AG / "agents" / "agent-registry.yaml", {
-        "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+        "campaign": "turtle-island-ca-mb-prairies-metis-master-litigation",
         "generated_at": NOW,
         "count": len(ag_reg),
         "status_note": "All entries ACTIVE_SCAFFOLD; honest count matching YAML spec files on disk.",
@@ -229,14 +229,14 @@ def main() -> int:
     for sid, desc in SKILLS:
         write_yaml(AG / "skills" / f"{sid}.yaml", {
             "id": sid,
-            "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+            "campaign": "turtle-island-ca-mb-prairies-metis-master-litigation",
             "status": "ACTIVE_SCAFFOLD",
             "description": desc,
             "generated_at": NOW,
         })
         sk_reg.append({"id": sid, "status": "ACTIVE_SCAFFOLD", "description": desc, "spec_file": f"{sid}.yaml"})
     write_yaml(AG / "skills" / "skill-registry.yaml", {
-        "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+        "campaign": "turtle-island-ca-mb-prairies-metis-master-litigation",
         "generated_at": NOW,
         "count": len(sk_reg),
         "status_note": "All entries ACTIVE_SCAFFOLD; honest count matching YAML spec files on disk.",

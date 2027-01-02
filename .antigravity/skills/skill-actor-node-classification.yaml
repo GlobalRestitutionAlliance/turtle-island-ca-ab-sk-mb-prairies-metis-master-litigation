@@ -1,5 +1,5 @@
 id: skill-actor-node-classification
-campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
+campaign: turtle-island-ca-mb-prairies-metis-master-litigation
 status: ACTIVE_SCAFFOLD
 description: Extract and categorize Tier-1/Tier-2 actor nodes with occurrence counts and spans.
 generated_at: '2026-12-30T05:49:17Z'

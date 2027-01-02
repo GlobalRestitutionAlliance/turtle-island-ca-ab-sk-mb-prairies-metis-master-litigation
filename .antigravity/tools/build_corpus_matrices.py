@@ -509,7 +509,7 @@ def main() -> int:
             vec_to_shard[cv["vector_id"]] = fname
         payload = {
             "vector_index": {
-                "campaign": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+                "campaign": "turtle-island-ca-mb-prairies-metis-master-litigation",
                 "file_range": frange,
                 "total_vectors": len(chunk),
                 "last_updated": NOW_ISO,

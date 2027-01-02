@@ -1,5 +1,5 @@
 id: skill-docx-counsel-bundle-build
-campaign: turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
+campaign: turtle-island-ca-mb-prairies-metis-master-litigation
 status: ACTIVE_SCAFFOLD
 description: Compile counsel-gated Markdown filings into formatted DOCX review bundles.
 generated_at: '2026-12-30T05:49:17Z'
